@@ -32,6 +32,13 @@ def normalize(label: str) -> str:
     return _TRAILING_PROGRAMMING.sub("", text)
 
 
+_SYMBOLS = (("c++", "c plus plus"), ("c#", "c sharp"), ("f#", "f sharp"), (".net", "dot net"), ("+", " plus "), ("#", " sharp "))
+
+
 def slugify(label: str) -> str:
-    """IRI-safe local name for our own skill concepts: 'Data Analysis' -> 'data-analysis'."""
-    return re.sub(r"[^a-z0-9]+", "-", normalize(label)).strip("-")
+    """IRI-safe local name from the LABEL itself (not the matching key, which drops words):
+    'Python (computer programming)' -> 'python-computer-programming', 'C++' -> 'c-plus-plus', 'C#' -> 'c-sharp'."""
+    text = _SPACES.sub(" ", label.lower().replace("&", " and ")).strip()
+    for symbol, word in _SYMBOLS:
+        text = text.replace(symbol, word)
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")

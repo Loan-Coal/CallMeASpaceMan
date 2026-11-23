@@ -13,7 +13,7 @@ Difficulties addressed (each one is a report line):
    The dataset mixes 4 kinds (learn / specializations / projects / professional certificates) and the same
    name can exist under two kinds, so the name alone is NOT unique: the IRI uses {kind}/{name}.
    (Two separate columns: RML templates percent-encode a "/" inside a value.)
-Outputs: data/clean/courses.csv, data/clean/course_skill.csv
+Outputs: data/clean/courses.csv, data/clean/course_skill_raw.csv (input of build_thesaurus.py)
 """
 
 from __future__ import annotations
@@ -102,7 +102,7 @@ def main() -> None:
     CLEAN.mkdir(parents=True, exist_ok=True)
     keep = ["kind", "name", "title", "url", "provider", "provider_slug", "level", "rating", "reviews", "duration", "category"]
     courses[keep].to_csv(CLEAN / "courses.csv", index=False)
-    skills.to_csv(CLEAN / "course_skill.csv", index=False)
+    skills.to_csv(CLEAN / "course_skill_raw.csv", index=False)
     print(f"raw rows {len(raw):,} -> courses {len(courses):,}")
     print(f"courses without skills: {(courses['skills'] == '').sum():,}")
     print(f"kinds: {courses['kind'].value_counts().to_dict()}")

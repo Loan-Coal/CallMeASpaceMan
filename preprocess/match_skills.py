@@ -1,4 +1,7 @@
-"""Step C — measure how Coursera skills align with ESCO (the decision gate).
+"""Step C — measure how Coursera skills align with ESCO (the decision gate). REPORT ONLY: writes nothing.
+
+Gate result (23/11): exact kept (21.4% of mentions, ~19/20 correct); fuzzy-to-groups REJECTED (~9/20 correct).
+The numbers printed here go into the report; the actual merge is done by build_thesaurus.py.
 
 Usage:  .venv/Scripts/python preprocess/match_skills.py [--threshold 90]
 
@@ -9,7 +12,6 @@ Matching policy ("precision grows with specificity"):
 - group   : otherwise, fuzzy match (rapidfuzz WRatio >= threshold) against ESCO *skill-group* labels
             -> a weak "same area" link. A wrong guess on a broad group costs little.
 - none    : kept as our own skill concept.
-Writes data/clean/course_skill.csv back with: exact_uris, group_uri, group_label, group_score.
 Prints coverage + random sample pairs to check by hand.
 """
 
@@ -87,11 +89,9 @@ def main() -> None:
     parser.add_argument("--threshold", type=int, default=90)
     args = parser.parse_args()
     exact, groups, labels = load_esco()
-    cs = pd.read_csv(CLEAN / "course_skill.csv", dtype=str, keep_default_na=False)
-    cs = cs[["kind", "name", "raw_skill", "norm_skill", "skill_slug"]]
+    cs = pd.read_csv(CLEAN / "course_skill_raw.csv", dtype=str, keep_default_na=False)
     matched = match_distinct(cs["norm_skill"], exact, groups, args.threshold)
     cs = cs.merge(matched, on="norm_skill", how="left")
-    cs.to_csv(CLEAN / "course_skill.csv", index=False)
     print(f"fuzzy threshold: {args.threshold}")
     report(cs, labels)
 

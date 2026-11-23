@@ -418722,6 +418722,7 @@
  "groups": [
   {
    "uri": "http://data.europa.eu/esco/isced-f/00",
+   "code": "00",
    "label": "generic programmes and qualifications",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -418729,6 +418730,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/000",
+   "code": "000",
    "label": "generic programmes and qualifications not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/00"
@@ -418736,6 +418738,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0000",
+   "code": "0000",
    "label": "generic programmes and qualifications not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/000"
@@ -418743,6 +418746,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/001",
+   "code": "001",
    "label": "basic programmes and qualifications",
    "broader": [
     "http://data.europa.eu/esco/isced-f/00"
@@ -418750,6 +418754,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0011",
+   "code": "0011",
    "label": "basic programmes and qualifications",
    "broader": [
     "http://data.europa.eu/esco/isced-f/001"
@@ -418757,6 +418762,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/002",
+   "code": "002",
    "label": "literacy and numeracy",
    "broader": [
     "http://data.europa.eu/esco/isced-f/00"
@@ -418764,6 +418770,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0021",
+   "code": "0021",
    "label": "literacy and numeracy",
    "broader": [
     "http://data.europa.eu/esco/isced-f/002"
@@ -418771,6 +418778,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/003",
+   "code": "003",
    "label": "personal skills and development",
    "broader": [
     "http://data.europa.eu/esco/isced-f/00"
@@ -418778,6 +418786,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0031",
+   "code": "0031",
    "label": "personal skills and development",
    "broader": [
     "http://data.europa.eu/esco/isced-f/003"
@@ -418785,6 +418794,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/009",
+   "code": "009",
    "label": "generic programmes and qualifications not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/00"
@@ -418792,6 +418802,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0099",
+   "code": "0099",
    "label": "generic programmes and qualifications not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/009"
@@ -418799,6 +418810,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/01",
+   "code": "01",
    "label": "education",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -418806,6 +418818,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/011",
+   "code": "011",
    "label": "education",
    "broader": [
     "http://data.europa.eu/esco/isced-f/01"
@@ -418813,6 +418826,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0110",
+   "code": "0110",
    "label": "education not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/011"
@@ -418820,6 +418834,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0111",
+   "code": "0111",
    "label": "education science",
    "broader": [
     "http://data.europa.eu/esco/isced-f/011"
@@ -418827,6 +418842,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0112",
+   "code": "0112",
    "label": "training for pre-school teachers",
    "broader": [
     "http://data.europa.eu/esco/isced-f/011"
@@ -418834,6 +418850,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0113",
+   "code": "0113",
    "label": "teacher training without subject specialisation",
    "broader": [
     "http://data.europa.eu/esco/isced-f/011"
@@ -418841,6 +418858,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0114",
+   "code": "0114",
    "label": "teacher training with subject specialisation",
    "broader": [
     "http://data.europa.eu/esco/isced-f/011"
@@ -418848,6 +418866,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0119",
+   "code": "0119",
    "label": "education not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/011"
@@ -418855,6 +418874,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/018",
+   "code": "018",
    "label": "inter-disciplinary programmes and qualifications involving education",
    "broader": [
     "http://data.europa.eu/esco/isced-f/01"
@@ -418862,6 +418882,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0188",
+   "code": "0188",
    "label": "inter-disciplinary programmes and qualifications involving education",
    "broader": [
     "http://data.europa.eu/esco/isced-f/018"
@@ -418869,6 +418890,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/02",
+   "code": "02",
    "label": "arts and humanities",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -418876,6 +418898,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/020",
+   "code": "020",
    "label": "arts and humanities not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/02"
@@ -418883,6 +418906,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0200",
+   "code": "0200",
    "label": "arts and humanities not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/020"
@@ -418890,6 +418914,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/021",
+   "code": "021",
    "label": "arts",
    "broader": [
     "http://data.europa.eu/esco/isced-f/02"
@@ -418897,6 +418922,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0210",
+   "code": "0210",
    "label": "arts not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/021"
@@ -418904,6 +418930,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0211",
+   "code": "0211",
    "label": "audio-visual techniques and media production",
    "broader": [
     "http://data.europa.eu/esco/isced-f/021"
@@ -418911,6 +418938,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0212",
+   "code": "0212",
    "label": "fashion, interior and industrial design",
    "broader": [
     "http://data.europa.eu/esco/isced-f/021"
@@ -418918,6 +418946,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0213",
+   "code": "0213",
    "label": "fine arts",
    "broader": [
     "http://data.europa.eu/esco/isced-f/021"
@@ -418925,6 +418954,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0214",
+   "code": "0214",
    "label": "handicrafts",
    "broader": [
     "http://data.europa.eu/esco/isced-f/021"
@@ -418932,6 +418962,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0215",
+   "code": "0215",
    "label": "music and performing arts",
    "broader": [
     "http://data.europa.eu/esco/isced-f/021"
@@ -418939,6 +418970,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0219",
+   "code": "0219",
    "label": "arts not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/021"
@@ -418946,6 +418978,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/022",
+   "code": "022",
    "label": "humanities (except languages)",
    "broader": [
     "http://data.europa.eu/esco/isced-f/02"
@@ -418953,6 +418986,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0220",
+   "code": "0220",
    "label": "humanities (except languages) not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/022"
@@ -418960,6 +418994,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0221",
+   "code": "0221",
    "label": "religion and theology",
    "broader": [
     "http://data.europa.eu/esco/isced-f/022"
@@ -418967,6 +419002,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0222",
+   "code": "0222",
    "label": "history and archaeology",
    "broader": [
     "http://data.europa.eu/esco/isced-f/022"
@@ -418974,6 +419010,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0223",
+   "code": "0223",
    "label": "philosophy and ethics",
    "broader": [
     "http://data.europa.eu/esco/isced-f/022"
@@ -418981,6 +419018,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0228",
+   "code": "0228",
    "label": "inter-disciplinary programmes and qualifications involving humanities",
    "broader": [
     "http://data.europa.eu/esco/isced-f/022"
@@ -418988,6 +419026,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0229",
+   "code": "0229",
    "label": "humanities (except languages) not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/022"
@@ -418995,6 +419034,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/023",
+   "code": "023",
    "label": "languages",
    "broader": [
     "http://data.europa.eu/esco/isced-f/02"
@@ -419002,6 +419042,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0230",
+   "code": "0230",
    "label": "languages not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/023"
@@ -419009,6 +419050,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0231",
+   "code": "0231",
    "label": "language acquisition",
    "broader": [
     "http://data.europa.eu/esco/isced-f/023"
@@ -419016,6 +419058,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0232",
+   "code": "0232",
    "label": "literature and linguistics",
    "broader": [
     "http://data.europa.eu/esco/isced-f/023"
@@ -419023,6 +419066,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0239",
+   "code": "0239",
    "label": "languages not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/023"
@@ -419030,6 +419074,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/028",
+   "code": "028",
    "label": "inter-disciplinary programmes and qualifications involving arts and humanities",
    "broader": [
     "http://data.europa.eu/esco/isced-f/02"
@@ -419037,6 +419082,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0288",
+   "code": "0288",
    "label": "inter-disciplinary programmes and qualifications involving arts and humanities",
    "broader": [
     "http://data.europa.eu/esco/isced-f/028"
@@ -419044,6 +419090,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/029",
+   "code": "029",
    "label": "arts and humanities not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/02"
@@ -419051,6 +419098,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0299",
+   "code": "0299",
    "label": "arts and humanities not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/029"
@@ -419058,6 +419106,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/03",
+   "code": "03",
    "label": "social sciences, journalism and information",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -419065,6 +419114,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/030",
+   "code": "030",
    "label": "social sciences, journalism and information not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/03"
@@ -419072,6 +419122,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0300",
+   "code": "0300",
    "label": "social sciences, journalism and information not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/030"
@@ -419079,6 +419130,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/031",
+   "code": "031",
    "label": "social and behavioural sciences",
    "broader": [
     "http://data.europa.eu/esco/isced-f/03"
@@ -419086,6 +419138,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0310",
+   "code": "0310",
    "label": "social and behavioural sciences not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/031"
@@ -419093,6 +419146,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0311",
+   "code": "0311",
    "label": "economics",
    "broader": [
     "http://data.europa.eu/esco/isced-f/031"
@@ -419100,6 +419154,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0312",
+   "code": "0312",
    "label": "political sciences and civics",
    "broader": [
     "http://data.europa.eu/esco/isced-f/031"
@@ -419107,6 +419162,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0313",
+   "code": "0313",
    "label": "psychology",
    "broader": [
     "http://data.europa.eu/esco/isced-f/031"
@@ -419114,6 +419170,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0314",
+   "code": "0314",
    "label": "sociology and cultural studies",
    "broader": [
     "http://data.europa.eu/esco/isced-f/031"
@@ -419121,6 +419178,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0319",
+   "code": "0319",
    "label": "social and behavioural sciences not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/031"
@@ -419128,6 +419186,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/032",
+   "code": "032",
    "label": "journalism and information",
    "broader": [
     "http://data.europa.eu/esco/isced-f/03"
@@ -419135,6 +419194,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0320",
+   "code": "0320",
    "label": "journalism and information not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/032"
@@ -419142,6 +419202,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0321",
+   "code": "0321",
    "label": "journalism and reporting",
    "broader": [
     "http://data.europa.eu/esco/isced-f/032"
@@ -419149,6 +419210,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0322",
+   "code": "0322",
    "label": "library, information and archival studies",
    "broader": [
     "http://data.europa.eu/esco/isced-f/032"
@@ -419156,6 +419218,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0329",
+   "code": "0329",
    "label": "journalism and information not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/032"
@@ -419163,6 +419226,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/038",
+   "code": "038",
    "label": "inter-disciplinary programmes and qualifications involving social sciences, journalism and information",
    "broader": [
     "http://data.europa.eu/esco/isced-f/03"
@@ -419170,6 +419234,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0388",
+   "code": "0388",
    "label": "inter-disciplinary programmes and qualifications involving social sciences, journalism and information",
    "broader": [
     "http://data.europa.eu/esco/isced-f/038"
@@ -419177,6 +419242,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/039",
+   "code": "039",
    "label": "social sciences, journalism and information not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/03"
@@ -419184,6 +419250,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0399",
+   "code": "0399",
    "label": "social sciences, journalism and information not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/039"
@@ -419191,6 +419258,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/04",
+   "code": "04",
    "label": "business, administration and law",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -419198,6 +419266,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/040",
+   "code": "040",
    "label": "business, administration and law not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/04"
@@ -419205,6 +419274,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0400",
+   "code": "0400",
    "label": "business, administration and law not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/040"
@@ -419212,6 +419282,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/041",
+   "code": "041",
    "label": "business and administration",
    "broader": [
     "http://data.europa.eu/esco/isced-f/04"
@@ -419219,6 +419290,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0410",
+   "code": "0410",
    "label": "business and administration not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/041"
@@ -419226,6 +419298,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0411",
+   "code": "0411",
    "label": "accounting and taxation",
    "broader": [
     "http://data.europa.eu/esco/isced-f/041"
@@ -419233,6 +419306,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0412",
+   "code": "0412",
    "label": "finance, banking and insurance",
    "broader": [
     "http://data.europa.eu/esco/isced-f/041"
@@ -419240,6 +419314,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0413",
+   "code": "0413",
    "label": "management and administration",
    "broader": [
     "http://data.europa.eu/esco/isced-f/041"
@@ -419247,6 +419322,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0414",
+   "code": "0414",
    "label": "marketing and advertising",
    "broader": [
     "http://data.europa.eu/esco/isced-f/041"
@@ -419254,6 +419330,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0415",
+   "code": "0415",
    "label": "secretarial and office work",
    "broader": [
     "http://data.europa.eu/esco/isced-f/041"
@@ -419261,6 +419338,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0416",
+   "code": "0416",
    "label": "wholesale and retail sales",
    "broader": [
     "http://data.europa.eu/esco/isced-f/041"
@@ -419268,6 +419346,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0417",
+   "code": "0417",
    "label": "work skills",
    "broader": [
     "http://data.europa.eu/esco/isced-f/041"
@@ -419275,6 +419354,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0419",
+   "code": "0419",
    "label": "business and administration not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/041"
@@ -419282,6 +419362,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/042",
+   "code": "042",
    "label": "law",
    "broader": [
     "http://data.europa.eu/esco/isced-f/04"
@@ -419289,6 +419370,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0421",
+   "code": "0421",
    "label": "law",
    "broader": [
     "http://data.europa.eu/esco/isced-f/042"
@@ -419296,6 +419378,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/048",
+   "code": "048",
    "label": "inter-disciplinary programmes and qualifications involving business, administration and law",
    "broader": [
     "http://data.europa.eu/esco/isced-f/04"
@@ -419303,6 +419386,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0488",
+   "code": "0488",
    "label": "inter-disciplinary programmes and qualifications involving business, administration and law",
    "broader": [
     "http://data.europa.eu/esco/isced-f/048"
@@ -419310,6 +419394,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/049",
+   "code": "049",
    "label": "business, administration and law not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/04"
@@ -419317,6 +419402,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0499",
+   "code": "0499",
    "label": "business, administration and law not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/049"
@@ -419324,6 +419410,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/05",
+   "code": "05",
    "label": "natural sciences, mathematics and statistics",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -419331,6 +419418,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/050",
+   "code": "050",
    "label": "natural sciences, mathematics and statistics not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/05"
@@ -419338,6 +419426,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0500",
+   "code": "0500",
    "label": "natural sciences, mathematics and statistics not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/050"
@@ -419345,6 +419434,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/051",
+   "code": "051",
    "label": "biological and related sciences",
    "broader": [
     "http://data.europa.eu/esco/isced-f/05"
@@ -419352,6 +419442,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0510",
+   "code": "0510",
    "label": "biological and related sciences not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/051"
@@ -419359,6 +419450,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0511",
+   "code": "0511",
    "label": "biology",
    "broader": [
     "http://data.europa.eu/esco/isced-f/051"
@@ -419366,6 +419458,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0512",
+   "code": "0512",
    "label": "biochemistry",
    "broader": [
     "http://data.europa.eu/esco/isced-f/051"
@@ -419373,6 +419466,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0519",
+   "code": "0519",
    "label": "biological and related sciences not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/051"
@@ -419380,6 +419474,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/052",
+   "code": "052",
    "label": "environment",
    "broader": [
     "http://data.europa.eu/esco/isced-f/05"
@@ -419387,6 +419482,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0520",
+   "code": "0520",
    "label": "environment not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/052"
@@ -419394,6 +419490,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0521",
+   "code": "0521",
    "label": "environmental sciences",
    "broader": [
     "http://data.europa.eu/esco/isced-f/052"
@@ -419401,6 +419498,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0522",
+   "code": "0522",
    "label": "natural environments and wildlife",
    "broader": [
     "http://data.europa.eu/esco/isced-f/052"
@@ -419408,6 +419506,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0529",
+   "code": "0529",
    "label": "environment not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/052"
@@ -419415,6 +419514,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/053",
+   "code": "053",
    "label": "physical sciences",
    "broader": [
     "http://data.europa.eu/esco/isced-f/05"
@@ -419422,6 +419522,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0530",
+   "code": "0530",
    "label": "physical sciences not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/053"
@@ -419429,6 +419530,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0531",
+   "code": "0531",
    "label": "chemistry",
    "broader": [
     "http://data.europa.eu/esco/isced-f/053"
@@ -419436,6 +419538,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0532",
+   "code": "0532",
    "label": "earth sciences",
    "broader": [
     "http://data.europa.eu/esco/isced-f/053"
@@ -419443,6 +419546,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0533",
+   "code": "0533",
    "label": "physics",
    "broader": [
     "http://data.europa.eu/esco/isced-f/053"
@@ -419450,6 +419554,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0539",
+   "code": "0539",
    "label": "physical sciences not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/053"
@@ -419457,6 +419562,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/054",
+   "code": "054",
    "label": "mathematics and statistics",
    "broader": [
     "http://data.europa.eu/esco/isced-f/05"
@@ -419464,6 +419570,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0540",
+   "code": "0540",
    "label": "mathematics and statistics not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/054"
@@ -419471,6 +419578,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0541",
+   "code": "0541",
    "label": "mathematics",
    "broader": [
     "http://data.europa.eu/esco/isced-f/054"
@@ -419478,6 +419586,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0542",
+   "code": "0542",
    "label": "statistics",
    "broader": [
     "http://data.europa.eu/esco/isced-f/054"
@@ -419485,6 +419594,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/058",
+   "code": "058",
    "label": "inter-disciplinary programmes and qualifications involving natural sciences, mathematics and statistics",
    "broader": [
     "http://data.europa.eu/esco/isced-f/05"
@@ -419492,6 +419602,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0588",
+   "code": "0588",
    "label": "inter-disciplinary programmes and qualifications involving natural sciences, mathematics and statistics",
    "broader": [
     "http://data.europa.eu/esco/isced-f/058"
@@ -419499,6 +419610,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/059",
+   "code": "059",
    "label": "natural sciences, mathematics and statistics not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/05"
@@ -419506,6 +419618,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0599",
+   "code": "0599",
    "label": "natural sciences, mathematics and statistics not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/059"
@@ -419513,6 +419626,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/06",
+   "code": "06",
    "label": "information and communication technologies (icts)",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -419520,6 +419634,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/061",
+   "code": "061",
    "label": "information and communication technologies (icts)",
    "broader": [
     "http://data.europa.eu/esco/isced-f/06"
@@ -419527,6 +419642,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0610",
+   "code": "0610",
    "label": "information and communication technologies (icts) not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/061"
@@ -419534,6 +419650,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0611",
+   "code": "0611",
    "label": "computer use",
    "broader": [
     "http://data.europa.eu/esco/isced-f/061"
@@ -419541,6 +419658,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0612",
+   "code": "0612",
    "label": "database and network design and administration",
    "broader": [
     "http://data.europa.eu/esco/isced-f/061"
@@ -419548,6 +419666,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0613",
+   "code": "0613",
    "label": "software and applications development and analysis",
    "broader": [
     "http://data.europa.eu/esco/isced-f/061"
@@ -419555,6 +419674,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0619",
+   "code": "0619",
    "label": "information and communication technologies not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/061"
@@ -419562,6 +419682,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/068",
+   "code": "068",
    "label": "inter-disciplinary programmes and qualifications involving information and communication technologies (icts)",
    "broader": [
     "http://data.europa.eu/esco/isced-f/06"
@@ -419569,6 +419690,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0688",
+   "code": "0688",
    "label": "inter-disciplinary programmes and qualifications involving information and communication technologies (icts)",
    "broader": [
     "http://data.europa.eu/esco/isced-f/068"
@@ -419576,6 +419698,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/07",
+   "code": "07",
    "label": "engineering, manufacturing and construction",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -419583,6 +419706,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/070",
+   "code": "070",
    "label": "engineering, manufacturing and construction not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/07"
@@ -419590,6 +419714,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0700",
+   "code": "0700",
    "label": "engineering, manufacturing and construction not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/070"
@@ -419597,6 +419722,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/071",
+   "code": "071",
    "label": "engineering and engineering trades",
    "broader": [
     "http://data.europa.eu/esco/isced-f/07"
@@ -419604,6 +419730,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0710",
+   "code": "0710",
    "label": "engineering and engineering trades not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/071"
@@ -419611,6 +419738,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0711",
+   "code": "0711",
    "label": "chemical engineering and processes",
    "broader": [
     "http://data.europa.eu/esco/isced-f/071"
@@ -419618,6 +419746,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0712",
+   "code": "0712",
    "label": "environmental protection technology",
    "broader": [
     "http://data.europa.eu/esco/isced-f/071"
@@ -419625,6 +419754,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0713",
+   "code": "0713",
    "label": "electricity and energy",
    "broader": [
     "http://data.europa.eu/esco/isced-f/071"
@@ -419632,6 +419762,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0714",
+   "code": "0714",
    "label": "electronics and automation",
    "broader": [
     "http://data.europa.eu/esco/isced-f/071"
@@ -419639,6 +419770,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0715",
+   "code": "0715",
    "label": "mechanics and metal trades",
    "broader": [
     "http://data.europa.eu/esco/isced-f/071"
@@ -419646,6 +419778,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0716",
+   "code": "0716",
    "label": "motor vehicles, ships and aircraft",
    "broader": [
     "http://data.europa.eu/esco/isced-f/071"
@@ -419653,6 +419786,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0719",
+   "code": "0719",
    "label": "engineering and engineering trades not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/071"
@@ -419660,6 +419794,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/072",
+   "code": "072",
    "label": "manufacturing and processing",
    "broader": [
     "http://data.europa.eu/esco/isced-f/07"
@@ -419667,6 +419802,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0720",
+   "code": "0720",
    "label": "manufacturing and processing not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/072"
@@ -419674,6 +419810,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0721",
+   "code": "0721",
    "label": "food processing",
    "broader": [
     "http://data.europa.eu/esco/isced-f/072"
@@ -419681,6 +419818,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0722",
+   "code": "0722",
    "label": "materials (glass, paper, plastic and wood)",
    "broader": [
     "http://data.europa.eu/esco/isced-f/072"
@@ -419688,6 +419826,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0723",
+   "code": "0723",
    "label": "textiles (clothes, footwear and leather)",
    "broader": [
     "http://data.europa.eu/esco/isced-f/072"
@@ -419695,6 +419834,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0724",
+   "code": "0724",
    "label": "mining and extraction",
    "broader": [
     "http://data.europa.eu/esco/isced-f/072"
@@ -419702,6 +419842,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0729",
+   "code": "0729",
    "label": "manufacturing and processing not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/072"
@@ -419709,6 +419850,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/073",
+   "code": "073",
    "label": "architecture and construction",
    "broader": [
     "http://data.europa.eu/esco/isced-f/07"
@@ -419716,6 +419858,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0730",
+   "code": "0730",
    "label": "architecture and construction not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/073"
@@ -419723,6 +419866,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0731",
+   "code": "0731",
    "label": "architecture and town planning",
    "broader": [
     "http://data.europa.eu/esco/isced-f/073"
@@ -419730,6 +419874,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0732",
+   "code": "0732",
    "label": "building and civil engineering",
    "broader": [
     "http://data.europa.eu/esco/isced-f/073"
@@ -419737,6 +419882,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/078",
+   "code": "078",
    "label": "inter-disciplinary programmes and qualifications involving engineering, manufacturing and construction",
    "broader": [
     "http://data.europa.eu/esco/isced-f/07"
@@ -419744,6 +419890,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0788",
+   "code": "0788",
    "label": "inter-disciplinary programmes and qualifications involving engineering, manufacturing and construction",
    "broader": [
     "http://data.europa.eu/esco/isced-f/078"
@@ -419751,6 +419898,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/079",
+   "code": "079",
    "label": "engineering, manufacturing and construction not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/07"
@@ -419758,6 +419906,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0799",
+   "code": "0799",
    "label": "engineering, manufacturing and construction not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/079"
@@ -419765,6 +419914,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/08",
+   "code": "08",
    "label": "agriculture, forestry, fisheries and veterinary",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -419772,6 +419922,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/080",
+   "code": "080",
    "label": "agriculture, forestry, fisheries and veterinary not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/08"
@@ -419779,6 +419930,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0800",
+   "code": "0800",
    "label": "agriculture, forestry, fisheries and veterinary not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/080"
@@ -419786,6 +419938,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/081",
+   "code": "081",
    "label": "agriculture",
    "broader": [
     "http://data.europa.eu/esco/isced-f/08"
@@ -419793,6 +419946,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0810",
+   "code": "0810",
    "label": "agriculture not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/081"
@@ -419800,6 +419954,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0811",
+   "code": "0811",
    "label": "crop and livestock production",
    "broader": [
     "http://data.europa.eu/esco/isced-f/081"
@@ -419807,6 +419962,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0812",
+   "code": "0812",
    "label": "horticulture",
    "broader": [
     "http://data.europa.eu/esco/isced-f/081"
@@ -419814,6 +419970,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0819",
+   "code": "0819",
    "label": "agriculture not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/081"
@@ -419821,6 +419978,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/082",
+   "code": "082",
    "label": "forestry",
    "broader": [
     "http://data.europa.eu/esco/isced-f/08"
@@ -419828,6 +419986,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0821",
+   "code": "0821",
    "label": "forestry",
    "broader": [
     "http://data.europa.eu/esco/isced-f/082"
@@ -419835,6 +419994,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/083",
+   "code": "083",
    "label": "fisheries",
    "broader": [
     "http://data.europa.eu/esco/isced-f/08"
@@ -419842,6 +420002,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0831",
+   "code": "0831",
    "label": "fisheries",
    "broader": [
     "http://data.europa.eu/esco/isced-f/083"
@@ -419849,6 +420010,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/084",
+   "code": "084",
    "label": "veterinary",
    "broader": [
     "http://data.europa.eu/esco/isced-f/08"
@@ -419856,6 +420018,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0841",
+   "code": "0841",
    "label": "veterinary",
    "broader": [
     "http://data.europa.eu/esco/isced-f/084"
@@ -419863,6 +420026,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/088",
+   "code": "088",
    "label": "inter-disciplinary programmes and qualifications involving agriculture, forestry, fisheries and veterinary",
    "broader": [
     "http://data.europa.eu/esco/isced-f/08"
@@ -419870,6 +420034,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0888",
+   "code": "0888",
    "label": "inter-disciplinary programmes and qualifications involving agriculture, forestry, fisheries and veterinary",
    "broader": [
     "http://data.europa.eu/esco/isced-f/088"
@@ -419877,6 +420042,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/089",
+   "code": "089",
    "label": "agriculture, forestry, fisheries and veterinary not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/08"
@@ -419884,6 +420050,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0899",
+   "code": "0899",
    "label": "agriculture, forestry, fisheries and veterinary not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/089"
@@ -419891,6 +420058,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/09",
+   "code": "09",
    "label": "health and welfare",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -419898,6 +420066,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/090",
+   "code": "090",
    "label": "health and welfare not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/09"
@@ -419905,6 +420074,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0900",
+   "code": "0900",
    "label": "health and welfare not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/090"
@@ -419912,6 +420082,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/091",
+   "code": "091",
    "label": "health",
    "broader": [
     "http://data.europa.eu/esco/isced-f/09"
@@ -419919,6 +420090,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0910",
+   "code": "0910",
    "label": "health not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/091"
@@ -419926,6 +420098,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0911",
+   "code": "0911",
    "label": "dental studies",
    "broader": [
     "http://data.europa.eu/esco/isced-f/091"
@@ -419933,6 +420106,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0912",
+   "code": "0912",
    "label": "medicine",
    "broader": [
     "http://data.europa.eu/esco/isced-f/091"
@@ -419940,6 +420114,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0913",
+   "code": "0913",
    "label": "nursing and midwifery",
    "broader": [
     "http://data.europa.eu/esco/isced-f/091"
@@ -419947,6 +420122,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0914",
+   "code": "0914",
    "label": "medical diagnostic and treatment technology",
    "broader": [
     "http://data.europa.eu/esco/isced-f/091"
@@ -419954,6 +420130,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0915",
+   "code": "0915",
    "label": "therapy and rehabilitation",
    "broader": [
     "http://data.europa.eu/esco/isced-f/091"
@@ -419961,6 +420138,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0916",
+   "code": "0916",
    "label": "pharmacy",
    "broader": [
     "http://data.europa.eu/esco/isced-f/091"
@@ -419968,6 +420146,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0917",
+   "code": "0917",
    "label": "traditional and complementary medicine and therapy",
    "broader": [
     "http://data.europa.eu/esco/isced-f/091"
@@ -419975,6 +420154,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0919",
+   "code": "0919",
    "label": "health not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/091"
@@ -419982,6 +420162,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/092",
+   "code": "092",
    "label": "welfare",
    "broader": [
     "http://data.europa.eu/esco/isced-f/09"
@@ -419989,6 +420170,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0920",
+   "code": "0920",
    "label": "welfare not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/092"
@@ -419996,6 +420178,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0921",
+   "code": "0921",
    "label": "care of the elderly and of disabled adults",
    "broader": [
     "http://data.europa.eu/esco/isced-f/092"
@@ -420003,6 +420186,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0922",
+   "code": "0922",
    "label": "child care and youth services",
    "broader": [
     "http://data.europa.eu/esco/isced-f/092"
@@ -420010,6 +420194,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0923",
+   "code": "0923",
    "label": "social work and counselling",
    "broader": [
     "http://data.europa.eu/esco/isced-f/092"
@@ -420017,6 +420202,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0929",
+   "code": "0929",
    "label": "welfare not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/092"
@@ -420024,6 +420210,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/098",
+   "code": "098",
    "label": "inter-disciplinary programmes and qualifications involving health and welfare",
    "broader": [
     "http://data.europa.eu/esco/isced-f/09"
@@ -420031,6 +420218,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0988",
+   "code": "0988",
    "label": "inter-disciplinary programmes and qualifications involving health and welfare",
    "broader": [
     "http://data.europa.eu/esco/isced-f/098"
@@ -420038,6 +420226,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/099",
+   "code": "099",
    "label": "health and welfare not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/09"
@@ -420045,6 +420234,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/0999",
+   "code": "0999",
    "label": "health and welfare not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/099"
@@ -420052,6 +420242,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/10",
+   "code": "10",
    "label": "services",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -420059,6 +420250,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/100",
+   "code": "100",
    "label": "services not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/10"
@@ -420066,6 +420258,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1000",
+   "code": "1000",
    "label": "services not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/100"
@@ -420073,6 +420266,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/101",
+   "code": "101",
    "label": "personal services",
    "broader": [
     "http://data.europa.eu/esco/isced-f/10"
@@ -420080,6 +420274,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1010",
+   "code": "1010",
    "label": "personal services not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/101"
@@ -420087,6 +420282,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1011",
+   "code": "1011",
    "label": "domestic services",
    "broader": [
     "http://data.europa.eu/esco/isced-f/101"
@@ -420094,6 +420290,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1012",
+   "code": "1012",
    "label": "hair and beauty services",
    "broader": [
     "http://data.europa.eu/esco/isced-f/101"
@@ -420101,6 +420298,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1013",
+   "code": "1013",
    "label": "hotel, restaurants and catering",
    "broader": [
     "http://data.europa.eu/esco/isced-f/101"
@@ -420108,6 +420306,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1014",
+   "code": "1014",
    "label": "sports",
    "broader": [
     "http://data.europa.eu/esco/isced-f/101"
@@ -420115,6 +420314,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1015",
+   "code": "1015",
    "label": "travel, tourism and leisure",
    "broader": [
     "http://data.europa.eu/esco/isced-f/101"
@@ -420122,6 +420322,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1019",
+   "code": "1019",
    "label": "personal services not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/101"
@@ -420129,6 +420330,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/102",
+   "code": "102",
    "label": "hygiene and occupational health services",
    "broader": [
     "http://data.europa.eu/esco/isced-f/10"
@@ -420136,6 +420338,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1020",
+   "code": "1020",
    "label": "hygiene and occupational health services not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/102"
@@ -420143,6 +420346,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1021",
+   "code": "1021",
    "label": "community sanitation",
    "broader": [
     "http://data.europa.eu/esco/isced-f/102"
@@ -420150,6 +420354,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1022",
+   "code": "1022",
    "label": "occupational health and safety",
    "broader": [
     "http://data.europa.eu/esco/isced-f/102"
@@ -420157,6 +420362,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1029",
+   "code": "1029",
    "label": "hygiene and occupational health services not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/102"
@@ -420164,6 +420370,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/103",
+   "code": "103",
    "label": "security services",
    "broader": [
     "http://data.europa.eu/esco/isced-f/10"
@@ -420171,6 +420378,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1030",
+   "code": "1030",
    "label": "security services not further defined",
    "broader": [
     "http://data.europa.eu/esco/isced-f/103"
@@ -420178,6 +420386,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1031",
+   "code": "1031",
    "label": "military and defence",
    "broader": [
     "http://data.europa.eu/esco/isced-f/103"
@@ -420185,6 +420394,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1032",
+   "code": "1032",
    "label": "protection of persons and property",
    "broader": [
     "http://data.europa.eu/esco/isced-f/103"
@@ -420192,6 +420402,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1039",
+   "code": "1039",
    "label": "security services not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/103"
@@ -420199,6 +420410,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/104",
+   "code": "104",
    "label": "transport services",
    "broader": [
     "http://data.europa.eu/esco/isced-f/10"
@@ -420206,6 +420418,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1041",
+   "code": "1041",
    "label": "transport services",
    "broader": [
     "http://data.europa.eu/esco/isced-f/104"
@@ -420213,6 +420426,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/108",
+   "code": "108",
    "label": "inter-disciplinary programmes and qualifications involving services",
    "broader": [
     "http://data.europa.eu/esco/isced-f/10"
@@ -420220,6 +420434,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1088",
+   "code": "1088",
    "label": "inter-disciplinary programmes and qualifications involving services",
    "broader": [
     "http://data.europa.eu/esco/isced-f/108"
@@ -420227,6 +420442,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/109",
+   "code": "109",
    "label": "services not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/10"
@@ -420234,6 +420450,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/1099",
+   "code": "1099",
    "label": "services not elsewhere classified",
    "broader": [
     "http://data.europa.eu/esco/isced-f/109"
@@ -420241,6 +420458,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/99",
+   "code": "99",
    "label": "field unknown",
    "broader": [
     "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22"
@@ -420248,6 +420466,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/999",
+   "code": "999",
    "label": "field unknown",
    "broader": [
     "http://data.europa.eu/esco/isced-f/99"
@@ -420255,6 +420474,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/isced-f/9999",
+   "code": "9999",
    "label": "field unknown",
    "broader": [
     "http://data.europa.eu/esco/isced-f/999"
@@ -420262,6 +420482,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/00d5d1d2-c521-4c58-9df5-2939c0ce9adb",
+   "code": "S3.4.2",
    "label": "accompanying and welcoming people",
    "broader": [
     "http://data.europa.eu/esco/skill/e1746275-6d4e-4b02-b526-eeebf3052b6d"
@@ -420269,6 +420490,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0101f8a4-4243-4e67-813b-3e2a6274f7e2",
+   "code": "S2.9",
    "label": "monitoring developments in area of expertise",
    "broader": [
     "http://data.europa.eu/esco/skill/0a2d70ee-d435-4965-9e96-702b2fb65740"
@@ -420276,6 +420498,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/021a23e1-907e-4627-b05a-555f889cbb65",
+   "code": "T3",
    "label": "self-management skills and competences",
    "broader": [
     "http://data.europa.eu/esco/skill/04a13491-b58c-4d33-8b59-8fad0d55fe9e"
@@ -420283,6 +420506,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/02208098-ee91-4df0-8581-5c1a04d8fe0a",
+   "code": "S8.7",
    "label": "installing, maintaining and repairing mechanical equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/9b8bb484-dcba-49af-8ae0-cfe8b6e9ed45"
@@ -420290,6 +420514,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/036afa6e-cdde-4b38-a53a-8e7910a840e1",
+   "code": "T4.3",
    "label": "collaborating in teams and networks",
    "broader": [
     "http://data.europa.eu/esco/skill/552c4f35-a2d1-49c2-8fda-afe26695c44a"
@@ -420297,6 +420522,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/03961960-e729-4768-ab0a-49886132f17a",
+   "code": "S1.15.1",
    "label": "using foreign languages",
    "broader": [
     "http://data.europa.eu/esco/skill/8bbdf1f1-e943-45fc-af2f-1446cbd88245"
@@ -420304,6 +420530,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec",
+   "code": "S6",
    "label": "handling and moving",
    "broader": [
     "http://data.europa.eu/esco/skill/335228d2-297d-4e0e-a6ee-bc6a8dc110d9"
@@ -420311,6 +420538,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/03efa398-a1cc-4589-9c10-84bf10f8d42d",
+   "code": "S8.7.0",
    "label": "installing, maintaining and repairing mechanical equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/02208098-ee91-4df0-8581-5c1a04d8fe0a"
@@ -420318,6 +420546,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/048812ba-45ff-4801-b04f-b20c03432809",
+   "code": "S3.3",
    "label": "protecting and enforcing",
    "broader": [
     "http://data.europa.eu/esco/skill/c73521be-c039-4e22-b037-3b01b3f6f9d9"
@@ -420325,11 +420554,13 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/04a13491-b58c-4d33-8b59-8fad0d55fe9e",
+   "code": "T",
    "label": "transversal skills and competences",
    "broader": []
   },
   {
    "uri": "http://data.europa.eu/esco/skill/062a9fde-cd91-44f9-9a2f-9e2bc3b281fd",
+   "code": "S1.5.5",
    "label": "advising on environmental issues",
    "broader": [
     "http://data.europa.eu/esco/skill/24ad2ffb-dece-4704-8155-63ea9428d038"
@@ -420337,6 +420568,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/06769591-b8cf-46b2-b1d3-6602b1cf440e",
+   "code": "S8.4.6",
    "label": "operating wood processing and papermaking machinery",
    "broader": [
     "http://data.europa.eu/esco/skill/2198d7a0-6eca-4795-b877-98a19064e61a"
@@ -420344,6 +420576,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/06fdd94c-292d-49e3-9c78-bbcbc2088232",
+   "code": "S2.2.5",
    "label": "maintaining operational records",
    "broader": [
     "http://data.europa.eu/esco/skill/325a3d29-a235-4182-9128-782c0f4b2dcc"
@@ -420351,6 +420584,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0779d482-4154-4fbb-9a22-d9fd89c39d67",
+   "code": "S4.2.0",
    "label": "organising, planning and scheduling work and activities",
    "broader": [
     "http://data.europa.eu/esco/skill/5c26881e-2759-4a38-b136-5e0f6071b524"
@@ -420358,6 +420592,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/07f47dea-587c-40c0-990a-6c092cc3e6a4",
+   "code": "S1.7.1",
    "label": "interviewing",
    "broader": [
     "http://data.europa.eu/esco/skill/6889a21c-837b-49a2-be61-bb6010ab63f4"
@@ -420365,6 +420600,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/08104c27-d4b2-4d40-ae97-dde65e71712f",
+   "code": "S1.5.9",
    "label": "advising on workplace health and safety issues",
    "broader": [
     "http://data.europa.eu/esco/skill/24ad2ffb-dece-4704-8155-63ea9428d038"
@@ -420372,6 +420608,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0a295163-3e17-47ad-99ac-2b507ce30adb",
+   "code": "S1.11",
    "label": "designing systems and products",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -420379,6 +420616,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0a2d70ee-d435-4965-9e96-702b2fb65740",
+   "code": "S2",
    "label": "information skills",
    "broader": [
     "http://data.europa.eu/esco/skill/335228d2-297d-4e0e-a6ee-bc6a8dc110d9"
@@ -420386,6 +420624,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0a400212-8693-4b1f-b0ca-d1f82c321916",
+   "code": "S3.2.0",
    "label": "providing health care or medical treatments",
    "broader": [
     "http://data.europa.eu/esco/skill/7a163630-7536-4748-a259-aa820d3be44b"
@@ -420393,6 +420632,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0a4c5823-8b09-4e6b-95b4-8036ef3b9c4c",
+   "code": "S1.2.4",
    "label": "advocating for individual or community needs",
    "broader": [
     "http://data.europa.eu/esco/skill/b76cd1e5-d5e7-464a-b7bb-4164d3616452"
@@ -420400,6 +420640,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0a88a13f-693a-4dde-b44c-22e6f98fabc6",
+   "code": "S8.6.4",
    "label": "operating communications equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/4d7fb3eb-554a-4cf1-a576-bf6e153bdba2"
@@ -420407,6 +420648,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0ac31705-79ff-4409-a818-c9d0a6388e84",
+   "code": "S3.1.0",
    "label": "counselling",
    "broader": [
     "http://data.europa.eu/esco/skill/6107b01a-3dac-4a03-ac9c-1044e4af0307"
@@ -420414,6 +420656,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0b3930a2-8a13-4932-8a09-4c72ec8af464",
+   "code": "S2.8.10",
    "label": "monitoring quality of products",
    "broader": [
     "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379"
@@ -420421,6 +420664,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0b8d15c9-7b4f-4163-b863-fe5b756d3e7f",
+   "code": "S8.7.1",
    "label": "repairing and installing mechanical equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/02208098-ee91-4df0-8581-5c1a04d8fe0a"
@@ -420428,6 +420672,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0b9968af-72de-470a-98e1-2d19577443fb",
+   "code": "S5.2.3",
    "label": "resolving computer problems",
    "broader": [
     "http://data.europa.eu/esco/skill/75c1ab73-5b00-48a0-818e-93487ebdd7e1"
@@ -420435,6 +420680,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0c92c33c-2859-4705-87ae-4fdd71d0f8f6",
+   "code": "S1.15.0",
    "label": "using more than one language",
    "broader": [
     "http://data.europa.eu/esco/skill/8bbdf1f1-e943-45fc-af2f-1446cbd88245"
@@ -420442,6 +420688,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0d80a782-99ff-4f49-abbe-c72524c6f390",
+   "code": "S1.1.1",
    "label": "negotiating and managing contracts and agreements",
    "broader": [
     "http://data.europa.eu/esco/skill/323b3684-86ec-40fa-81b4-bc52694ef168"
@@ -420449,6 +420696,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0e0a44a8-654c-4e85-986a-fb4386114838",
+   "code": "S2.8.4",
    "label": "monitoring safety or security",
    "broader": [
     "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379"
@@ -420456,6 +420704,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0edd863d-b02d-4714-a1a2-835d6dd23c55",
+   "code": "S7.2.3",
    "label": "installing insulation materials",
    "broader": [
     "http://data.europa.eu/esco/skill/9f6f5c32-2770-4257-bd66-adc29442ff20"
@@ -420463,6 +420712,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0f804e14-001d-4ec0-b3f7-eb6a23ad43cb",
+   "code": "S1.1.0",
    "label": "negotiating",
    "broader": [
     "http://data.europa.eu/esco/skill/323b3684-86ec-40fa-81b4-bc52694ef168"
@@ -420470,6 +420720,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/0f8f9438-8529-41b8-bb7a-4d91121e3192",
+   "code": "S6.6.2",
    "label": "making patterns and templates",
    "broader": [
     "http://data.europa.eu/esco/skill/1d9e5893-d6b2-47b1-80ba-5f1cdcbf5e9a"
@@ -420477,6 +420728,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/1034004c-0347-4765-8794-b65d2c92b379",
+   "code": "S2.2.0",
    "label": "documenting and recording information",
    "broader": [
     "http://data.europa.eu/esco/skill/325a3d29-a235-4182-9128-782c0f4b2dcc"
@@ -420484,6 +420736,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/103af23e-d56c-47ab-b991-55c94dcdef50",
+   "code": "S1.5.0",
    "label": "advising and consulting",
    "broader": [
     "http://data.europa.eu/esco/skill/24ad2ffb-dece-4704-8155-63ea9428d038"
@@ -420491,6 +420744,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/1072f444-8a7d-41c1-aa6f-d536f20d94bf",
+   "code": "S1.13.2",
    "label": "artistic and creative writing",
    "broader": [
     "http://data.europa.eu/esco/skill/2f661409-3e56-46ab-95d7-6ec7786fc1c0"
@@ -420498,6 +420752,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/119a2f5c-3c3e-4b0d-9813-06a553c8860c",
+   "code": "S3.4.4",
    "label": "providing general assistance to people",
    "broader": [
     "http://data.europa.eu/esco/skill/e1746275-6d4e-4b02-b526-eeebf3052b6d"
@@ -420505,6 +420760,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/12022223-8c30-418a-8f83-658396c9fec2",
+   "code": "T5",
    "label": "physical and manual skills and competences",
    "broader": [
     "http://data.europa.eu/esco/skill/04a13491-b58c-4d33-8b59-8fad0d55fe9e"
@@ -420512,6 +420768,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/13d301d0-98cb-414f-a8f9-a3f059228133",
+   "code": "T2.3",
    "label": "dealing with problems",
    "broader": [
     "http://data.europa.eu/esco/skill/8267ecb5-c976-4b6a-809b-4ceecb954967"
@@ -420519,6 +420776,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/14c41899-0224-4cbc-bd8c-e946ada2da87",
+   "code": "T3.1",
    "label": "working efficiently",
    "broader": [
     "http://data.europa.eu/esco/skill/021a23e1-907e-4627-b05a-555f889cbb65"
@@ -420526,6 +420784,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/151bd6ca-74be-47bb-9dab-9c7387114006",
+   "code": "S8.4.2",
    "label": "operating metal processing and finishing machinery",
    "broader": [
     "http://data.europa.eu/esco/skill/2198d7a0-6eca-4795-b877-98a19064e61a"
@@ -420533,6 +420792,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/15dfca7a-5dde-4199-bad3-c00600387258",
+   "code": "S6.13",
    "label": "handling and disposing of waste and hazardous materials",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -420540,6 +420800,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/15fa3879-ac0e-46e6-ae36-609bae9c19c3",
+   "code": "S2.8.2",
    "label": "monitoring operational activities",
    "broader": [
     "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379"
@@ -420547,6 +420808,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/164510d1-1216-4dc0-b9d1-a7f6af19e469",
+   "code": "S4.1.7",
    "label": "developing contingency and emergency response plans",
    "broader": [
     "http://data.europa.eu/esco/skill/6f89dcbe-4315-4533-8801-3aadf9190b86"
@@ -420554,6 +420816,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/173fbafb-d2e0-4b89-be1c-548b1cc47160",
+   "code": "S1.8.6",
    "label": "assisting and supporting co-workers",
    "broader": [
     "http://data.europa.eu/esco/skill/548c3fbe-9eb1-4035-bc54-027fd5bc5315"
@@ -420561,6 +420824,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/185c56ee-098f-46a1-af87-56337085da6f",
+   "code": "S5.2.2",
    "label": "protecting ict devices",
    "broader": [
     "http://data.europa.eu/esco/skill/75c1ab73-5b00-48a0-818e-93487ebdd7e1"
@@ -420568,6 +420832,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/1893b4bc-0eb2-41de-96e3-9c8f1f1eac41",
+   "code": "S2.8.9",
    "label": "inspecting food safety and quality",
    "broader": [
     "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379"
@@ -420575,6 +420840,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/18da3b88-1cd5-4ef3-83d6-664e52afdaba",
+   "code": "S7.1",
    "label": "building and repairing structures",
    "broader": [
     "http://data.europa.eu/esco/skill/2ae39fc8-0f1b-4284-9e73-3f2739471f63"
@@ -420582,6 +420848,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/18f2a44e-28ef-4ae3-8ea2-347e33bd9a4b",
+   "code": "S8.5.0",
    "label": "operating machinery for the manufacture of products",
    "broader": [
     "http://data.europa.eu/esco/skill/2b8a86c4-d063-44d5-863f-a9659024cefe"
@@ -420589,6 +420856,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/190f64e1-b7b6-4c53-b20b-80f9215ef6ca",
+   "code": "S4.2.3",
    "label": "directing, supervising and coordinating projects",
    "broader": [
     "http://data.europa.eu/esco/skill/5c26881e-2759-4a38-b136-5e0f6071b524"
@@ -420596,6 +420864,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/193af349-b20e-4277-94bf-b184e92b8d6a",
+   "code": "S4.3.1",
    "label": "managing budgets or finances",
    "broader": [
     "http://data.europa.eu/esco/skill/9827c329-3492-4e8d-852c-da0894228ff6"
@@ -420603,6 +420872,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/19990cb0-e9d5-41c7-9638-88700b47271e",
+   "code": "S8.1.1",
    "label": "operating earthmoving equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/da94d48b-5036-48e1-ad96-d85cba6ed29c"
@@ -420610,6 +420880,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/1bb32451-7ca4-4fa2-a2c0-2083c426d76c",
+   "code": "S3.5.2",
    "label": "serving food and drinks",
    "broader": [
     "http://data.europa.eu/esco/skill/b85711bc-32d6-42af-ae0f-e2e566d0dfca"
@@ -420617,6 +420888,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/1bc1cf2a-a7f6-4769-a13b-cc26a2214498",
+   "code": "S2.2.3",
    "label": "preparing documentation for contracts, applications, or permits",
    "broader": [
     "http://data.europa.eu/esco/skill/325a3d29-a235-4182-9128-782c0f4b2dcc"
@@ -420624,6 +420896,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/1cc5ff0b-afaa-4993-9de7-ab0d77b6cca2",
+   "code": "S6.2",
    "label": "moving and lifting",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -420631,6 +420904,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/1d4be2e3-ac64-426f-838d-1e7cb8600927",
+   "code": "S4.0.0",
    "label": "management skills",
    "broader": [
     "http://data.europa.eu/esco/skill/c1a13ee0-b00d-4cfa-a22c-20d284e398b0"
@@ -420638,6 +420912,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/1d9e5893-d6b2-47b1-80ba-5f1cdcbf5e9a",
+   "code": "S6.6",
    "label": "making moulds, casts, models and patterns",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -420645,6 +420920,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379",
+   "code": "S2.8",
    "label": "monitoring, inspecting and testing",
    "broader": [
     "http://data.europa.eu/esco/skill/0a2d70ee-d435-4965-9e96-702b2fb65740"
@@ -420652,6 +420928,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/1f2950c0-ef1e-44b4-9a55-125ccd7b78af",
+   "code": "S2.7.0",
    "label": "analysing and evaluating information and data",
    "broader": [
     "http://data.europa.eu/esco/skill/3753e796-121e-46a3-9c27-dee31ce92c80"
@@ -420659,6 +420936,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/20136935-e6a1-417b-81df-9b94d4c2c371",
+   "code": "S2.2.7",
    "label": "reporting incidents and defects",
    "broader": [
     "http://data.europa.eu/esco/skill/325a3d29-a235-4182-9128-782c0f4b2dcc"
@@ -420666,6 +420944,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2198d7a0-6eca-4795-b877-98a19064e61a",
+   "code": "S8.4",
    "label": "operating machinery for the extraction and processing of raw materials",
    "broader": [
     "http://data.europa.eu/esco/skill/9b8bb484-dcba-49af-8ae0-cfe8b6e9ed45"
@@ -420673,6 +420952,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2258cde2-a95b-4b2c-b105-59e84b0a364b",
+   "code": "S4.3.2",
    "label": "managing and administering human resources",
    "broader": [
     "http://data.europa.eu/esco/skill/9827c329-3492-4e8d-852c-da0894228ff6"
@@ -420680,6 +420960,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/22d15a65-7262-4a6d-b981-53671b95ad29",
+   "code": "S6.12.0",
    "label": "washing and maintaining textiles and clothing",
    "broader": [
     "http://data.europa.eu/esco/skill/56c3ea4b-7cea-44da-969c-c21b07a55030"
@@ -420687,6 +420968,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/23cfb269-eec1-4011-8e57-c86203ce9fd7",
+   "code": "S1.8.3",
    "label": "giving feedback",
    "broader": [
     "http://data.europa.eu/esco/skill/548c3fbe-9eb1-4035-bc54-027fd5bc5315"
@@ -420694,6 +420976,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/23d7bd85-d8d5-4455-b64d-3b0998f2425d",
+   "code": "S2.5.1",
    "label": "measuring dimensions and related properties",
    "broader": [
     "http://data.europa.eu/esco/skill/8a57f720-70b3-41de-877c-7d723977dc88"
@@ -420701,6 +420984,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/243eb885-07c7-4b77-ab9c-827551d83dc4",
+   "code": "S5",
    "label": "working with computers",
    "broader": [
     "http://data.europa.eu/esco/skill/335228d2-297d-4e0e-a6ee-bc6a8dc110d9"
@@ -420708,6 +420992,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2486154b-e3fd-4938-8316-029f62afdcb9",
+   "code": "S3.0",
    "label": "assisting and caring",
    "broader": [
     "http://data.europa.eu/esco/skill/c73521be-c039-4e22-b037-3b01b3f6f9d9"
@@ -420715,6 +421000,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/24a39c1b-b8cc-4210-8b74-b388a90e8f59",
+   "code": "S7.1.6",
    "label": "joining parts using soldering, welding or brazing techniques",
    "broader": [
     "http://data.europa.eu/esco/skill/18da3b88-1cd5-4ef3-83d6-664e52afdaba"
@@ -420722,6 +421008,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/24aa32e7-5b7c-42fd-b045-11f0c3d9b6e3",
+   "code": "S5.2.0",
    "label": "setting up and protecting computer systems",
    "broader": [
     "http://data.europa.eu/esco/skill/75c1ab73-5b00-48a0-818e-93487ebdd7e1"
@@ -420729,6 +421016,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/24ad2ffb-dece-4704-8155-63ea9428d038",
+   "code": "S1.5",
    "label": "advising and consulting",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -420736,6 +421024,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/258fea29-09db-4918-8235-0d7d529cd31c",
+   "code": "S5.5.1",
    "label": "browsing, searching and filtering digital data",
    "broader": [
     "http://data.europa.eu/esco/skill/28d2ab6c-38a2-476e-85fe-7982fd242943"
@@ -420743,6 +421032,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/28d2ab6c-38a2-476e-85fe-7982fd242943",
+   "code": "S5.5",
    "label": "accessing and analysing digital data",
    "broader": [
     "http://data.europa.eu/esco/skill/243eb885-07c7-4b77-ab9c-827551d83dc4"
@@ -420750,6 +421040,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/29dcc31e-a8d6-4a62-b3c1-2de81e966e39",
+   "code": "S2.4.1",
    "label": "gathering information from physical or electronic sources",
    "broader": [
     "http://data.europa.eu/esco/skill/587e1cd6-a376-4c8f-8369-187c128d72a3"
@@ -420757,6 +421048,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/29fbde52-e525-4653-96d0-acd59ccb28d8",
+   "code": "S3.1.3",
    "label": "assisting people to access services",
    "broader": [
     "http://data.europa.eu/esco/skill/6107b01a-3dac-4a03-ac9c-1044e4af0307"
@@ -420764,6 +421056,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2ad2ee1c-afc9-402f-91ab-c9c0911b209d",
+   "code": "S6.5.1",
    "label": "fabricating precision instruments or jewellery",
    "broader": [
     "http://data.europa.eu/esco/skill/b8e142fe-e508-42b1-b037-efebcefac3a7"
@@ -420771,6 +421064,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2ae39fc8-0f1b-4284-9e73-3f2739471f63",
+   "code": "S7",
    "label": "constructing",
    "broader": [
     "http://data.europa.eu/esco/skill/335228d2-297d-4e0e-a6ee-bc6a8dc110d9"
@@ -420778,6 +421072,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2b2c3254-7f6c-47e2-84f1-aece946fbfae",
+   "code": "T3.3",
    "label": "maintaining a positive attitude",
    "broader": [
     "http://data.europa.eu/esco/skill/021a23e1-907e-4627-b05a-555f889cbb65"
@@ -420785,6 +421080,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2b6e15f5-dfa0-4e7c-9687-5665b07e56a4",
+   "code": "S3.3.6",
    "label": "protecting privacy and personal data",
    "broader": [
     "http://data.europa.eu/esco/skill/048812ba-45ff-4801-b04f-b20c03432809"
@@ -420792,6 +421088,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2b8a86c4-d063-44d5-863f-a9659024cefe",
+   "code": "S8.5",
    "label": "operating machinery for the manufacture of products",
    "broader": [
     "http://data.europa.eu/esco/skill/9b8bb484-dcba-49af-8ae0-cfe8b6e9ed45"
@@ -420799,6 +421096,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2bf2c727-ee42-4fc5-a4d7-2cd62b880433",
+   "code": "S6.11.0",
    "label": "cleaning",
    "broader": [
     "http://data.europa.eu/esco/skill/821ecf8f-3c2a-4b89-a9f1-b2aa7fb0b625"
@@ -420806,6 +421104,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2c7252b7-59b8-40eb-ac7c-17f78a94f7e7",
+   "code": "S7.2.0",
    "label": "installing interior or exterior infrastructure",
    "broader": [
     "http://data.europa.eu/esco/skill/9f6f5c32-2770-4257-bd66-adc29442ff20"
@@ -420813,6 +421112,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2d02d98c-20c4-4b46-bf44-e5f85a3f03ed",
+   "code": "S4.6",
    "label": "building and developing teams",
    "broader": [
     "http://data.europa.eu/esco/skill/869fc2ce-478f-4420-8766-e1f02cec4fb2"
@@ -420820,6 +421120,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/2f661409-3e56-46ab-95d7-6ec7786fc1c0",
+   "code": "S1.13",
    "label": "writing and composing",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -420827,6 +421128,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/30b280e7-2468-440b-a78f-f1e7f515d60a",
+   "code": "S6.2.4",
    "label": "positioning materials, tools or equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/1cc5ff0b-afaa-4993-9de7-ab0d77b6cca2"
@@ -420834,6 +421136,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/31397e38-43b9-43ba-943f-192b834e6b54",
+   "code": "S1.7.0",
    "label": "obtaining information verbally",
    "broader": [
     "http://data.europa.eu/esco/skill/6889a21c-837b-49a2-be61-bb6010ab63f4"
@@ -420841,6 +421144,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/316df5b7-31c4-4f4e-ae69-aad1b873b995",
+   "code": "S2.1.3",
    "label": "interpreting technical documentation and diagrams",
    "broader": [
     "http://data.europa.eu/esco/skill/c5b71c57-6f78-4c54-b332-ec75848f1095"
@@ -420848,6 +421152,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/323b3684-86ec-40fa-81b4-bc52694ef168",
+   "code": "S1.1",
    "label": "negotiating",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -420855,6 +421160,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/325a3d29-a235-4182-9128-782c0f4b2dcc",
+   "code": "S2.2",
    "label": "documenting and recording information",
    "broader": [
     "http://data.europa.eu/esco/skill/0a2d70ee-d435-4965-9e96-702b2fb65740"
@@ -420862,6 +421168,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/32c017fd-28ab-4051-bf68-74de952c2f77",
+   "code": "S2.3.0",
    "label": "managing information",
    "broader": [
     "http://data.europa.eu/esco/skill/dddd229b-61e1-480d-80d6-d9d9ee9b5f54"
@@ -420869,6 +421176,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/32c854c1-6f1f-4f1c-8e4c-368a68a10db3",
+   "code": "S1.11.3",
    "label": "developing recipes or menus",
    "broader": [
     "http://data.europa.eu/esco/skill/0a295163-3e17-47ad-99ac-2b507ce30adb"
@@ -420876,11 +421184,13 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/335228d2-297d-4e0e-a6ee-bc6a8dc110d9",
+   "code": "S",
    "label": "skills",
    "broader": []
   },
   {
    "uri": "http://data.europa.eu/esco/skill/335be43a-3267-400e-b5cb-c9e234dc7544",
+   "code": "S1.3.1",
    "label": "teaching academic or vocational subjects",
    "broader": [
     "http://data.europa.eu/esco/skill/5770f630-9b25-49f3-9d37-e93ec1799749"
@@ -420888,6 +421198,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3374fb57-056f-49e0-9fc5-000465e13794",
+   "code": "S1.3.2",
    "label": "teaching safety procedures",
    "broader": [
     "http://data.europa.eu/esco/skill/5770f630-9b25-49f3-9d37-e93ec1799749"
@@ -420895,6 +421206,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3399045f-8078-4066-8b46-475b49b260ab",
+   "code": "T1.3",
    "label": "working with digital devices and applications",
    "broader": [
     "http://data.europa.eu/esco/skill/b94686e3-cce5-47a2-a8d8-402a0d0ed44e"
@@ -420902,6 +421214,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/34691a8a-ec8e-4eaa-b6e7-f4dbf144c644",
+   "code": "S1.5.2",
    "label": "providing financial advice",
    "broader": [
     "http://data.europa.eu/esco/skill/24ad2ffb-dece-4704-8155-63ea9428d038"
@@ -420909,6 +421222,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/347aa7ee-b640-41cc-ae7c-3c5eafda9fda",
+   "code": "S2.5.0",
    "label": "measuring physical properties",
    "broader": [
     "http://data.europa.eu/esco/skill/8a57f720-70b3-41de-877c-7d723977dc88"
@@ -420916,6 +421230,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/35045957-e9e4-44b1-801a-9a49f6efaece",
+   "code": "S6.1.2",
    "label": "marking materials or objects for identification",
    "broader": [
     "http://data.europa.eu/esco/skill/f2840c73-9693-4cc0-8dc1-c44942263d5d"
@@ -420923,6 +421238,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/35dc2a23-cdc3-4291-930f-927ba2911949",
+   "code": "S3.3.7",
    "label": "ensuring compliance with legislation",
    "broader": [
     "http://data.europa.eu/esco/skill/048812ba-45ff-4801-b04f-b20c03432809"
@@ -420930,6 +421246,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/36c9717b-e53a-4d16-b7df-b6555eff43f8",
+   "code": "S8.3.0",
    "label": "operating watercraft",
    "broader": [
     "http://data.europa.eu/esco/skill/8427894f-2622-4b97-9366-72234a5fab50"
@@ -420937,6 +421254,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/37272760-957a-4c34-b4f3-780ee285334d",
+   "code": "S4.1.2",
    "label": "developing financial, business or marketing plans",
    "broader": [
     "http://data.europa.eu/esco/skill/6f89dcbe-4315-4533-8801-3aadf9190b86"
@@ -420944,6 +421262,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3753e796-121e-46a3-9c27-dee31ce92c80",
+   "code": "S2.7",
    "label": "analysing and evaluating information and data",
    "broader": [
     "http://data.europa.eu/esco/skill/0a2d70ee-d435-4965-9e96-702b2fb65740"
@@ -420951,6 +421270,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/37f2f637-1f54-4ea1-b677-5ca6cac24993",
+   "code": "S6.5.2",
    "label": "fabricating medical and prosthetic devices",
    "broader": [
     "http://data.europa.eu/esco/skill/b8e142fe-e508-42b1-b037-efebcefac3a7"
@@ -420958,6 +421278,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3926ec7d-64cd-4410-8283-493a1afdd57b",
+   "code": "S3.2.3",
    "label": "providing physical therapies",
    "broader": [
     "http://data.europa.eu/esco/skill/7a163630-7536-4748-a259-aa820d3be44b"
@@ -420965,6 +421286,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/39499028-35bf-4d69-9275-fb98902ed88b",
+   "code": "S5.0.0",
    "label": "working with computers",
    "broader": [
     "http://data.europa.eu/esco/skill/f5328159-dfe9-4f25-b8e7-a03fb0d3a991"
@@ -420972,6 +421294,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/395e42b8-f637-4e7e-96d8-9c1976c05d92",
+   "code": "S1.14.2",
    "label": "performing artistic or cultural activities",
    "broader": [
     "http://data.europa.eu/esco/skill/ac88053e-c9b5-43cf-ace1-f506bcfdc8cb"
@@ -420979,6 +421302,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/39d83364-c86f-4942-96d1-e5df582face9",
+   "code": "S8.5.7",
    "label": "operating metal, plastic or rubber forming equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/2b8a86c4-d063-44d5-863f-a9659024cefe"
@@ -420986,6 +421310,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/39fa260c-4f85-48e3-83ce-e292e696c233",
+   "code": "S1.11.2",
    "label": "designing electrical or electronic systems or equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/0a295163-3e17-47ad-99ac-2b507ce30adb"
@@ -420993,6 +421318,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3afcf547-cefc-493a-8abb-aaa8b7088e4f",
+   "code": "S6.9.4",
    "label": "hunting, trapping and slaughtering animals",
    "broader": [
     "http://data.europa.eu/esco/skill/e5419bb1-38c7-458a-b263-b7e73e02bc7e"
@@ -421000,6 +421326,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3b86c15f-3f66-4e50-abf5-544f2a942a0b",
+   "code": "S6.11.3",
    "label": "cleaning outdoor spaces",
    "broader": [
     "http://data.europa.eu/esco/skill/821ecf8f-3c2a-4b89-a9f1-b2aa7fb0b625"
@@ -421007,6 +421334,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3bf93195-5239-4f73-94a6-349be598d462",
+   "code": "S1.14.0",
    "label": "performing and entertaining",
    "broader": [
     "http://data.europa.eu/esco/skill/ac88053e-c9b5-43cf-ace1-f506bcfdc8cb"
@@ -421014,6 +421342,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3d54fec5-d9cb-45a0-bf8d-ffaf3790a5bb",
+   "code": "T6.1",
    "label": "applying health-related skills and competences",
    "broader": [
     "http://data.europa.eu/esco/skill/4ef78abc-e983-4cc7-84a1-52532a0159dc"
@@ -421021,6 +421350,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3eacdaa9-fe4a-49ba-a085-c798097cf8d4",
+   "code": "S6.5.8",
    "label": "fabricating tobacco products",
    "broader": [
     "http://data.europa.eu/esco/skill/b8e142fe-e508-42b1-b037-efebcefac3a7"
@@ -421028,6 +421358,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3eef7ff2-3ade-41d4-b084-2bd2a3949e1c",
+   "code": "S2.7.1",
    "label": "assessing land or real estate",
    "broader": [
     "http://data.europa.eu/esco/skill/3753e796-121e-46a3-9c27-dee31ce92c80"
@@ -421035,6 +421366,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3f1f77a5-9c2d-4b71-afb3-0328d8cbb05e",
+   "code": "S8.4.0",
    "label": "operating machinery for the extraction and processing of raw materials",
    "broader": [
     "http://data.europa.eu/esco/skill/2198d7a0-6eca-4795-b877-98a19064e61a"
@@ -421042,6 +421374,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/3f641516-9846-4a7f-a7f4-e1274eef6688",
+   "code": "S1.4",
    "label": "presenting information",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -421049,6 +421382,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/418e58f5-c50c-4147-baa0-83aeb43b796a",
+   "code": "S8.5.1",
    "label": "operating painting or coating machinery",
    "broader": [
     "http://data.europa.eu/esco/skill/2b8a86c4-d063-44d5-863f-a9659024cefe"
@@ -421056,6 +421390,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/424cce4d-71c9-47d9-93d6-4068403139f0",
+   "code": "S6.7.2",
    "label": "shaping materials to create products",
    "broader": [
     "http://data.europa.eu/esco/skill/d23b21ca-2ef5-4b5e-b37e-a5311dc2e292"
@@ -421063,6 +421398,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/42f18b92-1c20-46ed-bde0-9bc64ff1e475",
+   "code": "S6.9.5",
    "label": "feeding and grooming animals",
    "broader": [
     "http://data.europa.eu/esco/skill/e5419bb1-38c7-458a-b263-b7e73e02bc7e"
@@ -421070,6 +421406,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/4364e0cd-66ad-4f0c-b96d-0ea6796067cb",
+   "code": "S6.4",
    "label": "tending plants and crops",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -421077,6 +421414,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/43f425aa-f45d-4bb4-a200-6f82fa211b66",
+   "code": "L1",
    "label": "languages",
    "broader": [
     "http://data.europa.eu/esco/skill/e35a5936-091d-4e87-bafe-f264e55bd656"
@@ -421084,6 +421422,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/446a36a5-2376-439f-b46b-4a214ba0acdf",
+   "code": "S5.6.2",
    "label": "using word processing, publishing and presentation software",
    "broader": [
     "http://data.europa.eu/esco/skill/cacc62f3-2df4-4cc3-9d5d-0d014db56bd9"
@@ -421091,6 +421430,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/44c81158-f789-41ad-a988-e8af0884a443",
+   "code": "S8.9.0",
    "label": "operating aircraft",
    "broader": [
     "http://data.europa.eu/esco/skill/d9b1387a-7cad-4b77-8481-7798a3b41714"
@@ -421098,6 +421438,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/44ff6716-7d71-4a16-821b-61d10e9e290d",
+   "code": "T6.6",
    "label": "applying general knowledge",
    "broader": [
     "http://data.europa.eu/esco/skill/4ef78abc-e983-4cc7-84a1-52532a0159dc"
@@ -421105,6 +421446,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/45ce91d6-574f-445e-a3d5-741f89bddb56",
+   "code": "S8.7.2",
    "label": "maintaining mechanical equipment and tools",
    "broader": [
     "http://data.europa.eu/esco/skill/02208098-ee91-4df0-8581-5c1a04d8fe0a"
@@ -421112,6 +421454,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/462f8805-3c0b-43c6-8bef-592b87939763",
+   "code": "S6.3",
    "label": "transforming and blending materials",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -421119,6 +421462,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/4781b6b1-07bc-44be-8c2d-de0fa5db4250",
+   "code": "S1.14.3",
    "label": "conducting gaming activities",
    "broader": [
     "http://data.europa.eu/esco/skill/ac88053e-c9b5-43cf-ace1-f506bcfdc8cb"
@@ -421126,6 +421470,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/47aa582a-3edb-45b5-9ef4-e87813ea327c",
+   "code": "S2.8.11",
    "label": "testing vehicles",
    "broader": [
     "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379"
@@ -421133,6 +421478,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/47b0d855-ea3c-45e9-8dcf-0e12e62261c4",
+   "code": "S2.6.0",
    "label": "calculating and estimating",
    "broader": [
     "http://data.europa.eu/esco/skill/e173eaf8-c99b-405a-b0ac-0e02ce3c268d"
@@ -421140,6 +421486,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/480a0b1b-aae9-4b39-9a4f-1c2b8ddcbc46",
+   "code": "S6.6.1",
    "label": "making production moulds and casts",
    "broader": [
     "http://data.europa.eu/esco/skill/1d9e5893-d6b2-47b1-80ba-5f1cdcbf5e9a"
@@ -421147,6 +421494,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/485b2e3b-f883-46d8-901f-ab521d4f8e58",
+   "code": "S6.1.1",
    "label": "sorting materials or products",
    "broader": [
     "http://data.europa.eu/esco/skill/f2840c73-9693-4cc0-8dc1-c44942263d5d"
@@ -421154,6 +421502,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/494b8057-daf5-46a0-b33b-416e0115c30a",
+   "code": "S5.7.0",
    "label": "using digital tools to control machinery",
    "broader": [
     "http://data.europa.eu/esco/skill/842ebeb2-d252-4bde-98fe-e0463f7009db"
@@ -421161,6 +421510,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/4bbdc5eb-b710-4b76-816d-04926f7ac4a1",
+   "code": "S3.2.4",
    "label": "providing psychological and occupational therapies",
    "broader": [
     "http://data.europa.eu/esco/skill/7a163630-7536-4748-a259-aa820d3be44b"
@@ -421168,6 +421518,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/4d6a48ae-352e-4823-bc3a-3f3e9e2cae86",
+   "code": "S5.5.0",
    "label": "accessing and analysing digital data",
    "broader": [
     "http://data.europa.eu/esco/skill/28d2ab6c-38a2-476e-85fe-7982fd242943"
@@ -421175,6 +421526,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/4d7fb3eb-554a-4cf1-a576-bf6e153bdba2",
+   "code": "S8.6",
    "label": "using precision instrumentation and equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/9b8bb484-dcba-49af-8ae0-cfe8b6e9ed45"
@@ -421182,6 +421534,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/4ef78abc-e983-4cc7-84a1-52532a0159dc",
+   "code": "T6",
    "label": "life skills and competences",
    "broader": [
     "http://data.europa.eu/esco/skill/04a13491-b58c-4d33-8b59-8fad0d55fe9e"
@@ -421189,6 +421542,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/4feed491-dc09-4218-814a-0146e13ef4fe",
+   "code": "S1.9.0",
    "label": "solving problems",
    "broader": [
     "http://data.europa.eu/esco/skill/be7443ff-0747-43b8-8720-8e87fd34e692"
@@ -421196,6 +421550,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/50e42de7-4a5c-4f94-b160-765f547d840c",
+   "code": "S3.2.6",
    "label": "fitting assistive devices",
    "broader": [
     "http://data.europa.eu/esco/skill/7a163630-7536-4748-a259-aa820d3be44b"
@@ -421203,6 +421558,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/51ffd92f-7ff4-4c38-83d4-7350fcfd6968",
+   "code": "S6.7.3",
    "label": "smoothing surfaces of objects or equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/d23b21ca-2ef5-4b5e-b37e-a5311dc2e292"
@@ -421210,6 +421566,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/528c2f16-139f-4a5b-8880-a6f02ed33f2a",
+   "code": "S6.5.6",
    "label": "fabricating garments and textile products",
    "broader": [
     "http://data.europa.eu/esco/skill/b8e142fe-e508-42b1-b037-efebcefac3a7"
@@ -421217,6 +421574,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/548c3fbe-9eb1-4035-bc54-027fd5bc5315",
+   "code": "S1.8",
    "label": "working with others",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -421224,6 +421582,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/54f7432d-a8b6-4ed4-a50e-9ec882320595",
+   "code": "S2.8.0",
    "label": "monitoring, inspecting and testing",
    "broader": [
     "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379"
@@ -421231,6 +421590,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/552c4f35-a2d1-49c2-8fda-afe26695c44a",
+   "code": "T4",
    "label": "social and communication skills and competences",
    "broader": [
     "http://data.europa.eu/esco/skill/04a13491-b58c-4d33-8b59-8fad0d55fe9e"
@@ -421238,6 +421598,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/56c3ea4b-7cea-44da-969c-c21b07a55030",
+   "code": "S6.12",
    "label": "washing and maintaining textiles and clothing",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -421245,6 +421606,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/57216e88-a0d3-4b8c-af6c-b8232b4f48c2",
+   "code": "S6.7.4",
    "label": "using precision hand tools",
    "broader": [
     "http://data.europa.eu/esco/skill/d23b21ca-2ef5-4b5e-b37e-a5311dc2e292"
@@ -421252,6 +421614,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/5770f630-9b25-49f3-9d37-e93ec1799749",
+   "code": "S1.3",
    "label": "teaching and training",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -421259,6 +421622,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/577ce84f-0d21-4f25-8307-99c53f6f8437",
+   "code": "S6.2.0",
    "label": "moving and lifting",
    "broader": [
     "http://data.europa.eu/esco/skill/1cc5ff0b-afaa-4993-9de7-ab0d77b6cca2"
@@ -421266,6 +421630,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/57a45369-afc1-4f5a-b157-6f18de506bab",
+   "code": "S7.0",
    "label": "constructing",
    "broader": [
     "http://data.europa.eu/esco/skill/2ae39fc8-0f1b-4284-9e73-3f2739471f63"
@@ -421273,6 +421638,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/57e6af87-8a6b-4ecb-88e5-7c80b582ddd7",
+   "code": "S8.6.0",
    "label": "using precision instrumentation and equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/4d7fb3eb-554a-4cf1-a576-bf6e153bdba2"
@@ -421280,6 +421646,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/583b1fb5-be8d-41f0-aa81-0b6bef4793c2",
+   "code": "S7.2.2",
    "label": "installing plumbing or piping equipment or systems",
    "broader": [
     "http://data.europa.eu/esco/skill/9f6f5c32-2770-4257-bd66-adc29442ff20"
@@ -421287,6 +421654,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/587e1cd6-a376-4c8f-8369-187c128d72a3",
+   "code": "S2.4",
    "label": "processing information",
    "broader": [
     "http://data.europa.eu/esco/skill/0a2d70ee-d435-4965-9e96-702b2fb65740"
@@ -421294,6 +421662,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/58bd927f-e4cc-4b61-a679-cb91b3f8075a",
+   "code": "S1.8.5",
    "label": "following instructions and procedures",
    "broader": [
     "http://data.europa.eu/esco/skill/548c3fbe-9eb1-4035-bc54-027fd5bc5315"
@@ -421301,6 +421670,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/58beed15-8cf0-4bea-a24a-ad595768bba6",
+   "code": "S7.1.0",
    "label": "building and repairing structures",
    "broader": [
     "http://data.europa.eu/esco/skill/18da3b88-1cd5-4ef3-83d6-664e52afdaba"
@@ -421308,6 +421678,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/58edb789-d085-4e7d-8b6e-b70913bebfca",
+   "code": "S7.1.7",
    "label": "installing and assembling building fixtures",
    "broader": [
     "http://data.europa.eu/esco/skill/18da3b88-1cd5-4ef3-83d6-664e52afdaba"
@@ -421315,6 +421686,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/592525ab-b517-4c55-8c65-17e0f5d99205",
+   "code": "S6.5.3",
    "label": "assembling electrical and electronic products",
    "broader": [
     "http://data.europa.eu/esco/skill/b8e142fe-e508-42b1-b037-efebcefac3a7"
@@ -421322,6 +421694,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/59c46f34-bffd-4859-adf4-3839c2a73821",
+   "code": "S7.0.0",
    "label": "constructing",
    "broader": [
     "http://data.europa.eu/esco/skill/57a45369-afc1-4f5a-b157-6f18de506bab"
@@ -421329,6 +421702,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/5bcec244-3efe-45ac-8891-0ab4a91e9c48",
+   "code": "S3.3.1",
    "label": "complying with health and safety procedures",
    "broader": [
     "http://data.europa.eu/esco/skill/048812ba-45ff-4801-b04f-b20c03432809"
@@ -421336,6 +421710,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/5c26881e-2759-4a38-b136-5e0f6071b524",
+   "code": "S4.2",
    "label": "organising, planning and scheduling work and activities",
    "broader": [
     "http://data.europa.eu/esco/skill/869fc2ce-478f-4420-8766-e1f02cec4fb2"
@@ -421343,6 +421718,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/5c2d5780-23ed-4372-bb8d-c1846ee404ae",
+   "code": "S2.8.3",
    "label": "monitoring financial and economic resources and activity",
    "broader": [
     "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379"
@@ -421350,6 +421726,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/5d1d2d04-5510-4918-a437-7f57d570483a",
+   "code": "S7.1.5",
    "label": "installing roofing",
    "broader": [
     "http://data.europa.eu/esco/skill/18da3b88-1cd5-4ef3-83d6-664e52afdaba"
@@ -421357,6 +421734,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/5dbb69d2-9e1b-4e0f-b8c0-0bac709729cf",
+   "code": "S2.5.2",
    "label": "weighing",
    "broader": [
     "http://data.europa.eu/esco/skill/8a57f720-70b3-41de-877c-7d723977dc88"
@@ -421364,6 +421742,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/5ea47148-5289-49f2-80f8-bb1f54b37de0",
+   "code": "S7.3.3",
    "label": "applying protective or decorative solutions or coatings",
    "broader": [
     "http://data.europa.eu/esco/skill/d5f302db-adff-4bae-b7d4-37293b397193"
@@ -421371,6 +421750,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/5f92ff3e-288b-44aa-864d-5ebb1adb7925",
+   "code": "S3.6.4",
    "label": "styling hair and providing beauty treatments",
    "broader": [
     "http://data.europa.eu/esco/skill/e7a48651-3f68-4762-bf93-57cc1af47016"
@@ -421378,6 +421758,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6107b01a-3dac-4a03-ac9c-1044e4af0307",
+   "code": "S3.1",
    "label": "counselling",
    "broader": [
     "http://data.europa.eu/esco/skill/c73521be-c039-4e22-b037-3b01b3f6f9d9"
@@ -421385,6 +421766,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6115ff80-3d84-4e87-8e2b-6ede7ee004b4",
+   "code": "T6.4",
    "label": "applying cultural skills and competences",
    "broader": [
     "http://data.europa.eu/esco/skill/4ef78abc-e983-4cc7-84a1-52532a0159dc"
@@ -421392,6 +421774,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/61d1dab2-6007-4b7c-9380-cd88207fa30f",
+   "code": "S6.13.2",
    "label": "disposing of non-hazardous waste or debris",
    "broader": [
     "http://data.europa.eu/esco/skill/15dfca7a-5dde-4199-bad3-c00600387258"
@@ -421399,6 +421782,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/62023d5b-22ea-442e-ac46-39eb83c986fb",
+   "code": "S6.5.5",
    "label": "assembling furniture",
    "broader": [
     "http://data.europa.eu/esco/skill/b8e142fe-e508-42b1-b037-efebcefac3a7"
@@ -421406,6 +421790,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/62afcfdd-a2a6-4143-bafb-59c77e15a01c",
+   "code": "S1.5.3",
    "label": "advising on products and services",
    "broader": [
     "http://data.europa.eu/esco/skill/24ad2ffb-dece-4704-8155-63ea9428d038"
@@ -421413,6 +421798,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/64acded2-d944-4f85-a703-cfe9375f706a",
+   "code": "S8.1.2",
    "label": "operating agricultural or forestry equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/da94d48b-5036-48e1-ad96-d85cba6ed29c"
@@ -421420,6 +421806,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/64aeee4d-3791-4448-8ed8-9b49ad04f2fb",
+   "code": "S1.15.2",
    "label": "translating and interpreting",
    "broader": [
     "http://data.europa.eu/esco/skill/8bbdf1f1-e943-45fc-af2f-1446cbd88245"
@@ -421427,6 +421814,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/663d82aa-4c0d-46bc-90f5-03770f068bb1",
+   "code": "S8.2",
    "label": "driving vehicles",
    "broader": [
     "http://data.europa.eu/esco/skill/9b8bb484-dcba-49af-8ae0-cfe8b6e9ed45"
@@ -421434,6 +421822,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/663e753c-2fc4-4bf6-9a06-a6ab2d705238",
+   "code": "S1.6.3",
    "label": "purchasing goods or services",
    "broader": [
     "http://data.europa.eu/esco/skill/b99283cd-b908-4100-baa5-112692ac22b8"
@@ -421441,6 +421830,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/66fdc34c-2326-4baa-b8ff-7a1d1015fe3a",
+   "code": "T2.2",
    "label": "planning and organising",
    "broader": [
     "http://data.europa.eu/esco/skill/8267ecb5-c976-4b6a-809b-4ceecb954967"
@@ -421448,6 +421838,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/682bb7ca-dbe9-4c33-9c7a-1ae56e28516e",
+   "code": "S6.2.1",
    "label": "loading and unloading goods and, materials",
    "broader": [
     "http://data.europa.eu/esco/skill/1cc5ff0b-afaa-4993-9de7-ab0d77b6cca2"
@@ -421455,6 +421846,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6889a21c-837b-49a2-be61-bb6010ab63f4",
+   "code": "S1.7",
    "label": "obtaining information verbally",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -421462,6 +421854,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6a7fc30d-af16-4cc5-a957-29d174bdb61c",
+   "code": "S5.5.2",
    "label": "managing, gathering and storing digital data",
    "broader": [
     "http://data.europa.eu/esco/skill/28d2ab6c-38a2-476e-85fe-7982fd242943"
@@ -421469,6 +421862,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6c4fa8c8-e9e1-49b5-897f-6b61fe649488",
+   "code": "S1.3.3",
    "label": "training on operational procedures",
    "broader": [
     "http://data.europa.eu/esco/skill/5770f630-9b25-49f3-9d37-e93ec1799749"
@@ -421476,6 +421870,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6c6957bf-cf1f-4483-9c7e-1655f251b01a",
+   "code": "T6.5",
    "label": "applying entrepreneurial and financial skills and competences",
    "broader": [
     "http://data.europa.eu/esco/skill/4ef78abc-e983-4cc7-84a1-52532a0159dc"
@@ -421483,6 +421878,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6d0cad66-82dd-4854-a03a-68232942c68d",
+   "code": "S7.1.2",
    "label": "installing wooden and metal components",
    "broader": [
     "http://data.europa.eu/esco/skill/18da3b88-1cd5-4ef3-83d6-664e52afdaba"
@@ -421490,6 +421886,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6d535249-ac7c-4e44-8ada-09305c3a3900",
+   "code": "S6.6.0",
    "label": "making moulds, casts, models and patterns",
    "broader": [
     "http://data.europa.eu/esco/skill/1d9e5893-d6b2-47b1-80ba-5f1cdcbf5e9a"
@@ -421497,6 +421894,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6e62e776-fbfa-486c-a6df-58cd239c86fe",
+   "code": "S1.13.3",
    "label": "technical or academic writing",
    "broader": [
     "http://data.europa.eu/esco/skill/2f661409-3e56-46ab-95d7-6ec7786fc1c0"
@@ -421504,6 +421902,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6ee936b0-4e0c-4e04-97c7-1f4ee9230d67",
+   "code": "S4.1.0",
    "label": "developing objectives and strategies",
    "broader": [
     "http://data.europa.eu/esco/skill/6f89dcbe-4315-4533-8801-3aadf9190b86"
@@ -421511,6 +421910,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6f142deb-03a9-4cd7-94ce-e0f023ae2169",
+   "code": "T4.1",
    "label": "communicating",
    "broader": [
     "http://data.europa.eu/esco/skill/552c4f35-a2d1-49c2-8fda-afe26695c44a"
@@ -421518,6 +421918,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/6f89dcbe-4315-4533-8801-3aadf9190b86",
+   "code": "S4.1",
    "label": "developing objectives and strategies",
    "broader": [
     "http://data.europa.eu/esco/skill/869fc2ce-478f-4420-8766-e1f02cec4fb2"
@@ -421525,6 +421926,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/70ac2c90-656a-4fa3-886c-5b9305db2087",
+   "code": "S2.4.0",
    "label": "processing information",
    "broader": [
     "http://data.europa.eu/esco/skill/587e1cd6-a376-4c8f-8369-187c128d72a3"
@@ -421532,6 +421934,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/7194cdea-bca7-4c4a-8d49-3cb54b89d5a0",
+   "code": "S6.9.7",
    "label": "providing therapy or veterinary treatment for animals",
    "broader": [
     "http://data.europa.eu/esco/skill/e5419bb1-38c7-458a-b263-b7e73e02bc7e"
@@ -421539,6 +421942,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/72fe5d9f-4ec8-4fc4-b1d3-0dd83be0aa1a",
+   "code": "S6.7.1",
    "label": "cutting materials and drilling holes",
    "broader": [
     "http://data.europa.eu/esco/skill/d23b21ca-2ef5-4b5e-b37e-a5311dc2e292"
@@ -421546,6 +421950,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/73dba04a-7c18-439f-8757-b5f60532ba74",
+   "code": "S4.7",
    "label": "recruiting and hiring",
    "broader": [
     "http://data.europa.eu/esco/skill/869fc2ce-478f-4420-8766-e1f02cec4fb2"
@@ -421553,6 +421958,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/73e602a0-f80f-4f56-8e21-3db4fd08709d",
+   "code": "S3.2.1",
    "label": "providing medical, dental and nursing care",
    "broader": [
     "http://data.europa.eu/esco/skill/7a163630-7536-4748-a259-aa820d3be44b"
@@ -421560,6 +421966,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/74052f13-4cae-4600-a4d3-8103004683f3",
+   "code": "S6.7.0",
    "label": "using hand tools",
    "broader": [
     "http://data.europa.eu/esco/skill/d23b21ca-2ef5-4b5e-b37e-a5311dc2e292"
@@ -421567,6 +421974,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/74b7938e-f667-48ff-a26d-faed294ac6c9",
+   "code": "S6.6.3",
    "label": "making models",
    "broader": [
     "http://data.europa.eu/esco/skill/1d9e5893-d6b2-47b1-80ba-5f1cdcbf5e9a"
@@ -421574,6 +421982,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/75c1ab73-5b00-48a0-818e-93487ebdd7e1",
+   "code": "S5.2",
    "label": "setting up and protecting computer systems",
    "broader": [
     "http://data.europa.eu/esco/skill/243eb885-07c7-4b77-ab9c-827551d83dc4"
@@ -421581,6 +421990,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/762f3830-baa8-4a7e-a5de-b49037d80885",
+   "code": "S6.4.0",
    "label": "tending plants and crops",
    "broader": [
     "http://data.europa.eu/esco/skill/4364e0cd-66ad-4f0c-b96d-0ea6796067cb"
@@ -421588,6 +421998,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/775be776-b6ce-4322-a96f-11b2df84ce07",
+   "code": "S1.12.0",
    "label": "creating artistic, visual or instructive materials",
    "broader": [
     "http://data.europa.eu/esco/skill/c85f95ae-34fb-487b-b3d5-10803eee619d"
@@ -421595,6 +422006,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/77a2918f-5969-4545-a632-d3e6a853b2c5",
+   "code": "S6.9.6",
    "label": "training animals",
    "broader": [
     "http://data.europa.eu/esco/skill/e5419bb1-38c7-458a-b263-b7e73e02bc7e"
@@ -421602,6 +422014,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/77e41477-4ecf-425b-8163-b18a5a54e593",
+   "code": "S4.7.0",
    "label": "recruiting and hiring",
    "broader": [
     "http://data.europa.eu/esco/skill/73dba04a-7c18-439f-8757-b5f60532ba74"
@@ -421609,6 +422022,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/77ee8fad-188f-44cf-88ba-4e495a52d604",
+   "code": "S3.6.2",
    "label": "assisting with personal needs",
    "broader": [
     "http://data.europa.eu/esco/skill/e7a48651-3f68-4762-bf93-57cc1af47016"
@@ -421616,6 +422030,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/79f3d574-fcf2-445e-a087-cc774f19b861",
+   "code": "S8.4.3",
    "label": "operating pumping systems or equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/2198d7a0-6eca-4795-b877-98a19064e61a"
@@ -421623,6 +422038,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/7a00c77c-4a1c-4fd6-a83f-004bda65d81a",
+   "code": "S4.8",
    "label": "supervising people",
    "broader": [
     "http://data.europa.eu/esco/skill/869fc2ce-478f-4420-8766-e1f02cec4fb2"
@@ -421630,6 +422046,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/7a163630-7536-4748-a259-aa820d3be44b",
+   "code": "S3.2",
    "label": "providing health care or medical treatments",
    "broader": [
     "http://data.europa.eu/esco/skill/c73521be-c039-4e22-b037-3b01b3f6f9d9"
@@ -421637,6 +422054,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/7a8c9402-0550-4966-9ff6-0d65b0f6b1fb",
+   "code": "S6.11.1",
    "label": "cleaning tools, equipment, workpieces and vehicles",
    "broader": [
     "http://data.europa.eu/esco/skill/821ecf8f-3c2a-4b89-a9f1-b2aa7fb0b625"
@@ -421644,6 +422062,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/7b942071-f688-4600-8d9f-ad4c0306abc7",
+   "code": "S8.8",
    "label": "installing, maintaining and repairing electrical, electronic and precision equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/9b8bb484-dcba-49af-8ae0-cfe8b6e9ed45"
@@ -421651,6 +422070,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/7ca69606-5ffc-4668-ae53-713c1f1612e6",
+   "code": "S8.6.3",
    "label": "operating scientific and laboratory equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/4d7fb3eb-554a-4cf1-a576-bf6e153bdba2"
@@ -421658,6 +422078,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/7de7e3f6-d222-4f08-b3f0-e2deff7ef798",
+   "code": "S3.4.0",
    "label": "providing information and support to the public and clients",
    "broader": [
     "http://data.europa.eu/esco/skill/e1746275-6d4e-4b02-b526-eeebf3052b6d"
@@ -421665,6 +422086,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/7e0b93e0-0de7-4607-b07f-27a6828d3ff0",
+   "code": "S4.1.6",
    "label": "developing educational programmes",
    "broader": [
     "http://data.europa.eu/esco/skill/6f89dcbe-4315-4533-8801-3aadf9190b86"
@@ -421672,6 +422094,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/7e153e1d-2b12-43ad-89f3-0cf82ebc4a30",
+   "code": "S2.7.5",
    "label": "performing risk analysis and management",
    "broader": [
     "http://data.europa.eu/esco/skill/3753e796-121e-46a3-9c27-dee31ce92c80"
@@ -421679,6 +422102,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/7eafec38-621a-4b6e-9298-bfe70ec0b253",
+   "code": "S2.1.1",
    "label": "conducting academic or market research",
    "broader": [
     "http://data.europa.eu/esco/skill/c5b71c57-6f78-4c54-b332-ec75848f1095"
@@ -421686,6 +422110,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/7ec00c15-c9bb-4b74-9b8b-681424e9ea2c",
+   "code": "S8.5.2",
    "label": "operating packaging machinery",
    "broader": [
     "http://data.europa.eu/esco/skill/2b8a86c4-d063-44d5-863f-a9659024cefe"
@@ -421693,6 +422118,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/802deca0-b880-4d1a-b366-e13b27621baf",
+   "code": "S3.3.3",
    "label": "complying with operational procedures",
    "broader": [
     "http://data.europa.eu/esco/skill/048812ba-45ff-4801-b04f-b20c03432809"
@@ -421700,6 +422126,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8064ae65-5d1b-44e1-9aaf-246a4285a9a6",
+   "code": "S3.3.2",
    "label": "complying with environmental protection laws and standards",
    "broader": [
     "http://data.europa.eu/esco/skill/048812ba-45ff-4801-b04f-b20c03432809"
@@ -421707,6 +422134,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8066edda-60e7-4e41-966b-4be09b049ab3",
+   "code": "S6.3.3",
    "label": "preparing industrial materials for processing or use",
    "broader": [
     "http://data.europa.eu/esco/skill/462f8805-3c0b-43c6-8bef-592b87939763"
@@ -421714,6 +422142,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/80cf002a-6586-4db7-9c9a-88325a9a5e1b",
+   "code": "T6.2",
    "label": "applying environmental skills and competences",
    "broader": [
     "http://data.europa.eu/esco/skill/4ef78abc-e983-4cc7-84a1-52532a0159dc"
@@ -421721,6 +422150,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/81d95361-e7dd-4f75-a243-d646a7dd6a28",
+   "code": "S7.3.0",
    "label": "finishing interior or exterior of structures",
    "broader": [
     "http://data.europa.eu/esco/skill/d5f302db-adff-4bae-b7d4-37293b397193"
@@ -421728,6 +422158,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/81f29457-6d0d-4f46-9e0a-7295c7c6f090",
+   "code": "S1.1.3",
    "label": "responding to complaints",
    "broader": [
     "http://data.europa.eu/esco/skill/323b3684-86ec-40fa-81b4-bc52694ef168"
@@ -421735,6 +422166,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/821ecf8f-3c2a-4b89-a9f1-b2aa7fb0b625",
+   "code": "S6.11",
    "label": "cleaning",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -421742,6 +422174,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/82463bb1-85d1-4e99-a4ce-08508fc3b2a3",
+   "code": "T4.2",
    "label": "supporting others",
    "broader": [
     "http://data.europa.eu/esco/skill/552c4f35-a2d1-49c2-8fda-afe26695c44a"
@@ -421749,6 +422182,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8267ecb5-c976-4b6a-809b-4ceecb954967",
+   "code": "T2",
    "label": "thinking skills and competences",
    "broader": [
     "http://data.europa.eu/esco/skill/04a13491-b58c-4d33-8b59-8fad0d55fe9e"
@@ -421756,6 +422190,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/827de17d-3fc1-4ba5-b4e0-850c51e750c8",
+   "code": "S6.5.0",
    "label": "assembling and fabricating products",
    "broader": [
     "http://data.europa.eu/esco/skill/b8e142fe-e508-42b1-b037-efebcefac3a7"
@@ -421763,6 +422198,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/82c084ea-15e9-4d55-98dc-ede0f767baee",
+   "code": "S2.0",
    "label": "information skills",
    "broader": [
     "http://data.europa.eu/esco/skill/0a2d70ee-d435-4965-9e96-702b2fb65740"
@@ -421770,6 +422206,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8369011d-de43-4800-bcce-be12e19828a5",
+   "code": "S1.8.4",
    "label": "accepting feedback",
    "broader": [
     "http://data.europa.eu/esco/skill/548c3fbe-9eb1-4035-bc54-027fd5bc5315"
@@ -421777,6 +422214,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8427894f-2622-4b97-9366-72234a5fab50",
+   "code": "S8.3",
    "label": "operating watercraft",
    "broader": [
     "http://data.europa.eu/esco/skill/9b8bb484-dcba-49af-8ae0-cfe8b6e9ed45"
@@ -421784,6 +422222,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/842ebeb2-d252-4bde-98fe-e0463f7009db",
+   "code": "S5.7",
    "label": "using digital tools to control machinery",
    "broader": [
     "http://data.europa.eu/esco/skill/243eb885-07c7-4b77-ab9c-827551d83dc4"
@@ -421791,6 +422230,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/848c0306-8cbe-4693-a275-d99807c0173c",
+   "code": "S1.2.0",
    "label": "liaising and networking",
    "broader": [
     "http://data.europa.eu/esco/skill/b76cd1e5-d5e7-464a-b7bb-4164d3616452"
@@ -421798,6 +422238,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/85b379e7-e0b7-48b8-baa7-631f50a7cdd5",
+   "code": "S1.0",
    "label": "communication, collaboration and creativity",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -421805,6 +422246,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/869fc2ce-478f-4420-8766-e1f02cec4fb2",
+   "code": "S4",
    "label": "management skills",
    "broader": [
     "http://data.europa.eu/esco/skill/335228d2-297d-4e0e-a6ee-bc6a8dc110d9"
@@ -421812,6 +422254,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/872c0ddb-f056-4f51-afac-fc3d6fae0f5b",
+   "code": "S8.6.1",
    "label": "operating medical equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/4d7fb3eb-554a-4cf1-a576-bf6e153bdba2"
@@ -421819,6 +422262,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/87dff904-fb74-4d59-972e-1c2387579d94",
+   "code": "S4.2.1",
    "label": "directing operational activities",
    "broader": [
     "http://data.europa.eu/esco/skill/5c26881e-2759-4a38-b136-5e0f6071b524"
@@ -421826,6 +422270,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8826b057-0e80-4e3d-9efc-1e179d597f40",
+   "code": "S3.6.1",
    "label": "assisting people with mobility",
    "broader": [
     "http://data.europa.eu/esco/skill/e7a48651-3f68-4762-bf93-57cc1af47016"
@@ -421833,6 +422278,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/883eab8c-d8a6-4e8b-9b11-7d9001e172ab",
+   "code": "S1.11.0",
    "label": "designing systems and products",
    "broader": [
     "http://data.europa.eu/esco/skill/0a295163-3e17-47ad-99ac-2b507ce30adb"
@@ -421840,6 +422286,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/888f286e-272f-4e54-8a3b-9fa391870618",
+   "code": "S6.4.2",
    "label": "planting, pruning and harvesting trees, crops and other plants",
    "broader": [
     "http://data.europa.eu/esco/skill/4364e0cd-66ad-4f0c-b96d-0ea6796067cb"
@@ -421847,6 +422294,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8984a92c-416e-498f-abd3-a9dd819e5c03",
+   "code": "S7.3.4",
    "label": "installing floor and wall coverings",
    "broader": [
     "http://data.europa.eu/esco/skill/d5f302db-adff-4bae-b7d4-37293b397193"
@@ -421854,6 +422302,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/89f8435a-ebc1-42b6-bf5c-496999e99776",
+   "code": "S3.5.1",
    "label": "preparing food and drinks",
    "broader": [
     "http://data.europa.eu/esco/skill/b85711bc-32d6-42af-ae0f-e2e566d0dfca"
@@ -421861,6 +422310,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8a3b45dc-8299-4b67-99db-6542daf79ac3",
+   "code": "S1.2.3",
    "label": "developing professional relationships or networks",
    "broader": [
     "http://data.europa.eu/esco/skill/b76cd1e5-d5e7-464a-b7bb-4164d3616452"
@@ -421868,6 +422318,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8a57f720-70b3-41de-877c-7d723977dc88",
+   "code": "S2.5",
    "label": "measuring physical properties",
    "broader": [
     "http://data.europa.eu/esco/skill/0a2d70ee-d435-4965-9e96-702b2fb65740"
@@ -421875,6 +422326,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8bbdf1f1-e943-45fc-af2f-1446cbd88245",
+   "code": "S1.15",
    "label": "using more than one language",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -421882,6 +422334,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8bde58aa-9d5b-422b-801c-ff9186dd648e",
+   "code": "S6.13.1",
    "label": "handling and disposing of hazardous materials",
    "broader": [
     "http://data.europa.eu/esco/skill/15dfca7a-5dde-4199-bad3-c00600387258"
@@ -421889,6 +422342,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8bf9699c-f964-4e4b-ac3d-55aface09cbc",
+   "code": "S8.4.4",
    "label": "operating energy production or distribution equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/2198d7a0-6eca-4795-b877-98a19064e61a"
@@ -421896,6 +422350,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8c298a9b-e9ea-4396-897d-9aba982df6a0",
+   "code": "S1.5.8",
    "label": "advising on educational or vocational matters",
    "broader": [
     "http://data.europa.eu/esco/skill/24ad2ffb-dece-4704-8155-63ea9428d038"
@@ -421903,6 +422358,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8d80f33a-ab38-429b-a4ed-3b1a6f8f3b4a",
+   "code": "S8.5.5",
    "label": "operating mixing and separating machinery",
    "broader": [
     "http://data.europa.eu/esco/skill/2b8a86c4-d063-44d5-863f-a9659024cefe"
@@ -421910,6 +422366,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8da6cd59-61e1-43c4-8dfc-bc69d283ccc7",
+   "code": "S6.1.3",
    "label": "packaging objects",
    "broader": [
     "http://data.europa.eu/esco/skill/f2840c73-9693-4cc0-8dc1-c44942263d5d"
@@ -421917,6 +422374,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8ddcb295-707e-459c-ba6a-66ffb37835c5",
+   "code": "S8.6.2",
    "label": "operating audio-visual equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/4d7fb3eb-554a-4cf1-a576-bf6e153bdba2"
@@ -421924,6 +422382,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8e77453d-3665-4d00-b887-2e9adb29cd15",
+   "code": "S8.2.3",
    "label": "operating rail vehicles",
    "broader": [
     "http://data.europa.eu/esco/skill/663d82aa-4c0d-46bc-90f5-03770f068bb1"
@@ -421931,6 +422390,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8eb65708-6a1c-4a11-8b51-ed9331962142",
+   "code": "S7.1.8",
    "label": "installing and assembling rigging equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/18da3b88-1cd5-4ef3-83d6-664e52afdaba"
@@ -421938,6 +422398,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8ed41305-4abf-4b54-9f8f-0e043d26feba",
+   "code": "S4.1.4",
    "label": "developing policies and legislation",
    "broader": [
     "http://data.europa.eu/esco/skill/6f89dcbe-4315-4533-8801-3aadf9190b86"
@@ -421945,6 +422406,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8f9f8b20-ff26-4392-b04f-695dcde5b90a",
+   "code": "S1.4.2",
    "label": "presenting research or technical information",
    "broader": [
     "http://data.europa.eu/esco/skill/3f641516-9846-4a7f-a7f4-e1274eef6688"
@@ -421952,6 +422414,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/8fde007e-ea4c-48c2-84c5-752834acd31d",
+   "code": "S2.1.0",
    "label": "conducting studies, investigations and examinations",
    "broader": [
     "http://data.europa.eu/esco/skill/c5b71c57-6f78-4c54-b332-ec75848f1095"
@@ -421959,6 +422422,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/906211b3-afed-4a2b-b5e1-33f2885fee85",
+   "code": "S4.4.3",
    "label": "performing general clerical and administrative tasks",
    "broader": [
     "http://data.europa.eu/esco/skill/f306bf2a-271d-4059-ba7b-e83849cb8960"
@@ -421966,6 +422430,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/91860993-1a8b-4473-91f3-600aa1924bd0",
+   "code": "T3.2",
    "label": "taking a proactive approach",
    "broader": [
     "http://data.europa.eu/esco/skill/021a23e1-907e-4627-b05a-555f889cbb65"
@@ -421973,6 +422438,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/91b0b918-942e-4661-b88c-70b9396529e5",
+   "code": "S1.8.0",
    "label": "working with others",
    "broader": [
     "http://data.europa.eu/esco/skill/548c3fbe-9eb1-4035-bc54-027fd5bc5315"
@@ -421980,6 +422446,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/925af2b5-2f4d-4cce-92cc-79e1ff887c7d",
+   "code": "T4.5",
    "label": "following ethical code of conduct",
    "broader": [
     "http://data.europa.eu/esco/skill/552c4f35-a2d1-49c2-8fda-afe26695c44a"
@@ -421987,6 +422454,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/92fc9726-5b5e-439e-a33c-06a8c63fbb9a",
+   "code": "S4.3.0",
    "label": "allocating and controlling resources",
    "broader": [
     "http://data.europa.eu/esco/skill/9827c329-3492-4e8d-852c-da0894228ff6"
@@ -421994,6 +422462,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/95bf4552-6d5b-41dc-b990-53ace372f705",
+   "code": "S2.2.6",
    "label": "documenting technical designs, procedures, problems or activities",
    "broader": [
     "http://data.europa.eu/esco/skill/325a3d29-a235-4182-9128-782c0f4b2dcc"
@@ -422001,6 +422470,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/969845ce-6895-44a8-a3d2-b8c2d8b5de21",
+   "code": "S3.6.3",
    "label": "caring for children",
    "broader": [
     "http://data.europa.eu/esco/skill/e7a48651-3f68-4762-bf93-57cc1af47016"
@@ -422008,6 +422478,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/97ff8a90-ec21-4f13-9b58-22cc9fc47221",
+   "code": "S7.1.1",
    "label": "installing structural masonry materials",
    "broader": [
     "http://data.europa.eu/esco/skill/18da3b88-1cd5-4ef3-83d6-664e52afdaba"
@@ -422015,6 +422486,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/9827c329-3492-4e8d-852c-da0894228ff6",
+   "code": "S4.3",
    "label": "allocating and controlling resources",
    "broader": [
     "http://data.europa.eu/esco/skill/869fc2ce-478f-4420-8766-e1f02cec4fb2"
@@ -422022,6 +422494,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/98fb499f-9155-412d-a8a0-95ba97126fec",
+   "code": "S5.6.1",
    "label": "using digital tools for collaboration and productivity",
    "broader": [
     "http://data.europa.eu/esco/skill/cacc62f3-2df4-4cc3-9d5d-0d014db56bd9"
@@ -422029,6 +422502,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/9a540c0f-81c0-4687-a14b-e9196d9af6c0",
+   "code": "S1.8.2",
    "label": "giving instructions",
    "broader": [
     "http://data.europa.eu/esco/skill/548c3fbe-9eb1-4035-bc54-027fd5bc5315"
@@ -422036,6 +422510,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/9adca63b-9c75-4804-8dab-d62872540a10",
+   "code": "T1.1",
    "label": "mastering languages",
    "broader": [
     "http://data.europa.eu/esco/skill/b94686e3-cce5-47a2-a8d8-402a0d0ed44e"
@@ -422043,6 +422518,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/9b8bb484-dcba-49af-8ae0-cfe8b6e9ed45",
+   "code": "S8",
    "label": "working with machinery and specialised equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/335228d2-297d-4e0e-a6ee-bc6a8dc110d9"
@@ -422050,6 +422526,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/9bdf8a77-8524-43da-bac6-d15d22e1b7ed",
+   "code": "S2.4.2",
    "label": "entering and transforming information",
    "broader": [
     "http://data.europa.eu/esco/skill/587e1cd6-a376-4c8f-8369-187c128d72a3"
@@ -422057,6 +422534,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/9c17f73f-345c-4c55-8b59-47b445941b7b",
+   "code": "S1.1.2",
    "label": "mediating and resolving disputes",
    "broader": [
     "http://data.europa.eu/esco/skill/323b3684-86ec-40fa-81b4-bc52694ef168"
@@ -422064,6 +422542,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/9d0d6866-cd91-490b-9e3a-d0914ad95a2e",
+   "code": "S6.9.0",
    "label": "handling animals",
    "broader": [
     "http://data.europa.eu/esco/skill/e5419bb1-38c7-458a-b263-b7e73e02bc7e"
@@ -422071,6 +422550,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/9f6f5c32-2770-4257-bd66-adc29442ff20",
+   "code": "S7.2",
    "label": "installing interior or exterior infrastructure",
    "broader": [
     "http://data.europa.eu/esco/skill/2ae39fc8-0f1b-4284-9e73-3f2739471f63"
@@ -422078,6 +422558,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a0ad9ea8-9620-4aba-a836-cbdd16e12880",
+   "code": "S8.5.3",
    "label": "operating machinery for the manufacture and treatment of textiles, fur and leather products",
    "broader": [
     "http://data.europa.eu/esco/skill/2b8a86c4-d063-44d5-863f-a9659024cefe"
@@ -422085,6 +422566,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a19c5139-1250-4a60-9c31-a3243cca06cc",
+   "code": "S1.2.1",
    "label": "communicating with colleagues and clients",
    "broader": [
     "http://data.europa.eu/esco/skill/b76cd1e5-d5e7-464a-b7bb-4164d3616452"
@@ -422092,6 +422574,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a4cf0e8a-54f6-4fd5-8650-1c82ea86cfd2",
+   "code": "S8.0.0",
    "label": "working with machinery and specialised equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/cab71b2a-4b65-4e98-a7a9-0b20c39fc248"
@@ -422099,6 +422582,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a5524d0d-38e5-4cfc-96c4-46c3c6df3dd1",
+   "code": "S8.1.0",
    "label": "operating mobile plant",
    "broader": [
     "http://data.europa.eu/esco/skill/da94d48b-5036-48e1-ad96-d85cba6ed29c"
@@ -422106,6 +422590,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a556a3db-cd48-42a5-825c-f95f6f5ccbfe",
+   "code": "S1.12.1",
    "label": "creating visual displays and decorations",
    "broader": [
     "http://data.europa.eu/esco/skill/c85f95ae-34fb-487b-b3d5-10803eee619d"
@@ -422113,6 +422598,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a60b664f-bb07-4dd1-8dfa-134a0827f8da",
+   "code": "S8.1.3",
    "label": "operating lifting or moving equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/da94d48b-5036-48e1-ad96-d85cba6ed29c"
@@ -422120,6 +422606,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a6b0802f-4c20-4123-8a84-d6c8631fedb1",
+   "code": "S8.8.0",
    "label": "installing, maintaining and repairing electrical, electronic and precision equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/7b942071-f688-4600-8d9f-ad4c0306abc7"
@@ -422127,6 +422614,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a6c3bda0-c759-495e-b2c5-062b3abe2097",
+   "code": "S1.9.2",
    "label": "implementing new procedures or processes",
    "broader": [
     "http://data.europa.eu/esco/skill/be7443ff-0747-43b8-8720-8e87fd34e692"
@@ -422134,6 +422622,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a7065828-10aa-4aba-b7d4-f23a30df5060",
+   "code": "S8.8.1",
    "label": "installing and repairing electrical, electronic and precision equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/7b942071-f688-4600-8d9f-ad4c0306abc7"
@@ -422141,6 +422630,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a7956044-f468-4bc1-a83c-a8821b903a09",
+   "code": "S8.5.8",
    "label": "operating cutting, grinding and smoothing machinery",
    "broader": [
     "http://data.europa.eu/esco/skill/2b8a86c4-d063-44d5-863f-a9659024cefe"
@@ -422148,6 +422638,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a8c3186b-c791-4d57-8f4f-4d12c7a5c6a7",
+   "code": "S5.1.0",
    "label": "programming computer systems",
    "broader": [
     "http://data.europa.eu/esco/skill/d6e4373a-ef2c-4b64-9dc6-4140846f6609"
@@ -422155,6 +422646,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a96b31dd-d72a-4c89-8947-524f14a16f82",
+   "code": "S8.4.1",
    "label": "operating mining, drilling and mineral processing machinery",
    "broader": [
     "http://data.europa.eu/esco/skill/2198d7a0-6eca-4795-b877-98a19064e61a"
@@ -422162,6 +422654,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/a9703c5e-7fef-40d8-8fed-e5b31cc76818",
+   "code": "S8.7.3",
    "label": "maintaining mechanical machinery",
    "broader": [
     "http://data.europa.eu/esco/skill/02208098-ee91-4df0-8581-5c1a04d8fe0a"
@@ -422169,6 +422662,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/aab9f44d-fe0e-46d8-a470-11ce82a64846",
+   "code": "S4.8.1",
    "label": "supervising a team or group",
    "broader": [
     "http://data.europa.eu/esco/skill/7a00c77c-4a1c-4fd6-a83f-004bda65d81a"
@@ -422176,6 +422670,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ab877a24-335d-4676-b366-c5c06651481a",
+   "code": "S1.0.0",
    "label": "communication, collaboration and creativity",
    "broader": [
     "http://data.europa.eu/esco/skill/85b379e7-e0b7-48b8-baa7-631f50a7cdd5"
@@ -422183,6 +422678,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ab99d9a7-62eb-407b-92f2-bf7992a82004",
+   "code": "S1.12.3",
    "label": "creating artistic designs or performances",
    "broader": [
     "http://data.europa.eu/esco/skill/c85f95ae-34fb-487b-b3d5-10803eee619d"
@@ -422190,6 +422686,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ac88053e-c9b5-43cf-ace1-f506bcfdc8cb",
+   "code": "S1.14",
    "label": "performing and entertaining",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -422197,6 +422694,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/aca5081a-ceb0-4028-9cc5-1daafd4f86f9",
+   "code": "S1.9.1",
    "label": "developing solutions",
    "broader": [
     "http://data.europa.eu/esco/skill/be7443ff-0747-43b8-8720-8e87fd34e692"
@@ -422204,6 +422702,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ad326fa7-f2e9-4421-8426-bc0c2e167143",
+   "code": "S1.4.3",
    "label": "presenting information in legal proceedings",
    "broader": [
     "http://data.europa.eu/esco/skill/3f641516-9846-4a7f-a7f4-e1274eef6688"
@@ -422211,6 +422710,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/af84405b-896d-4ed3-9462-077ea9a2a188",
+   "code": "S1.2.5",
    "label": "collaborating and liaising",
    "broader": [
     "http://data.europa.eu/esco/skill/b76cd1e5-d5e7-464a-b7bb-4164d3616452"
@@ -422218,6 +422718,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/afe3d82e-4a40-4aa4-a4e9-a6097c4a391e",
+   "code": "S1.13.0",
    "label": "writing and composing",
    "broader": [
     "http://data.europa.eu/esco/skill/2f661409-3e56-46ab-95d7-6ec7786fc1c0"
@@ -422225,6 +422726,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b036eb5c-6a48-45b9-b2c6-f42f9e336204",
+   "code": "S1.5.7",
    "label": "advising on business or operational matters",
    "broader": [
     "http://data.europa.eu/esco/skill/24ad2ffb-dece-4704-8155-63ea9428d038"
@@ -422232,6 +422734,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b1115b14-fa16-4c1e-be6c-91fd49a1808b",
+   "code": "S5.6.3",
    "label": "using computer aided design and drawing tools",
    "broader": [
     "http://data.europa.eu/esco/skill/cacc62f3-2df4-4cc3-9d5d-0d014db56bd9"
@@ -422239,6 +422742,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b2c688b0-9106-466d-8b88-eafdfe608e7d",
+   "code": "S1.11.4",
    "label": "designing structures or facilities",
    "broader": [
     "http://data.europa.eu/esco/skill/0a295163-3e17-47ad-99ac-2b507ce30adb"
@@ -422246,6 +422750,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b309d4f5-56f5-41c6-b712-92d1ed85b965",
+   "code": "S4.4.0",
    "label": "performing administrative activities",
    "broader": [
     "http://data.europa.eu/esco/skill/f306bf2a-271d-4059-ba7b-e83849cb8960"
@@ -422253,6 +422758,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b32ef8a5-e3f7-40ef-8b40-913c003e1f4e",
+   "code": "S2.2.1",
    "label": "preparing financial documents, records, reports, or budgets",
    "broader": [
     "http://data.europa.eu/esco/skill/325a3d29-a235-4182-9128-782c0f4b2dcc"
@@ -422260,6 +422766,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b590d4e5-7c62-4b4a-abc2-c270b482e0ce",
+   "code": "S1.11.1",
    "label": "designing ict systems or applications",
    "broader": [
     "http://data.europa.eu/esco/skill/0a295163-3e17-47ad-99ac-2b507ce30adb"
@@ -422267,6 +422774,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b593afe4-4179-4a83-9f05-21c8d32d8113",
+   "code": "S3.5.0",
    "label": "preparing and serving food and drinks",
    "broader": [
     "http://data.europa.eu/esco/skill/b85711bc-32d6-42af-ae0f-e2e566d0dfca"
@@ -422274,6 +422782,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b76cd1e5-d5e7-464a-b7bb-4164d3616452",
+   "code": "S1.2",
    "label": "liaising and networking",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -422281,6 +422790,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b7c82b1b-cff9-4641-a62f-e4e28395eade",
+   "code": "S6.4.1",
    "label": "cultivating land and crops",
    "broader": [
     "http://data.europa.eu/esco/skill/4364e0cd-66ad-4f0c-b96d-0ea6796067cb"
@@ -422288,6 +422798,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b7e752ec-7b2e-46e6-ac24-8b1233609c31",
+   "code": "S4.5.0",
    "label": "leading and motivating",
    "broader": [
     "http://data.europa.eu/esco/skill/ce17a874-b476-491d-a7a7-5f05d32ad542"
@@ -422295,6 +422806,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b82b2bad-41dd-40af-8242-e7d59a2ce786",
+   "code": "S6.7.5",
    "label": "hammering, nailing and riveting",
    "broader": [
     "http://data.europa.eu/esco/skill/d23b21ca-2ef5-4b5e-b37e-a5311dc2e292"
@@ -422302,6 +422814,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b84813aa-6c44-4d58-a240-556c2060fb4e",
+   "code": "S3.0.0",
    "label": "assisting and caring",
    "broader": [
     "http://data.europa.eu/esco/skill/2486154b-e3fd-4938-8316-029f62afdcb9"
@@ -422309,6 +422822,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b85711bc-32d6-42af-ae0f-e2e566d0dfca",
+   "code": "S3.5",
    "label": "preparing and serving food and drinks",
    "broader": [
     "http://data.europa.eu/esco/skill/c73521be-c039-4e22-b037-3b01b3f6f9d9"
@@ -422316,6 +422830,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b85caa4a-f04b-4331-80df-11404fd71225",
+   "code": "S7.2.1",
    "label": "installing heating, ventilation and air conditioning equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/9f6f5c32-2770-4257-bd66-adc29442ff20"
@@ -422323,6 +422838,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b88bddd4-210e-405f-bbdf-729bb66605a0",
+   "code": "S3.2.5",
    "label": "prescribing and ordering medical tests, treatments or devices",
    "broader": [
     "http://data.europa.eu/esco/skill/7a163630-7536-4748-a259-aa820d3be44b"
@@ -422330,6 +422846,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b8e142fe-e508-42b1-b037-efebcefac3a7",
+   "code": "S6.5",
    "label": "assembling and fabricating products",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -422337,6 +422854,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b917784a-d7c9-437c-be6e-0de41067fa62",
+   "code": "S2.6.3",
    "label": "estimating resource needs",
    "broader": [
     "http://data.europa.eu/esco/skill/e173eaf8-c99b-405a-b0ac-0e02ce3c268d"
@@ -422344,6 +422862,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b94686e3-cce5-47a2-a8d8-402a0d0ed44e",
+   "code": "T1",
    "label": "core skills and competences",
    "broader": [
     "http://data.europa.eu/esco/skill/04a13491-b58c-4d33-8b59-8fad0d55fe9e"
@@ -422351,6 +422870,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b975836b-d9b9-4724-88da-9a82b856e74b",
+   "code": "S2.2.2",
    "label": "recording legal information",
    "broader": [
     "http://data.europa.eu/esco/skill/325a3d29-a235-4182-9128-782c0f4b2dcc"
@@ -422358,6 +422878,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/b99283cd-b908-4100-baa5-112692ac22b8",
+   "code": "S1.6",
    "label": "promoting, selling and purchasing",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -422365,6 +422886,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ba1f6201-b206-4459-b178-706db34a851d",
+   "code": "S2.7.2",
    "label": "analysing scientific and medical data",
    "broader": [
     "http://data.europa.eu/esco/skill/3753e796-121e-46a3-9c27-dee31ce92c80"
@@ -422372,6 +422894,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/bb99a123-88be-42a2-8758-f5a18e06ccc6",
+   "code": "S4.9",
    "label": "making decisions",
    "broader": [
     "http://data.europa.eu/esco/skill/869fc2ce-478f-4420-8766-e1f02cec4fb2"
@@ -422379,6 +422902,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/bd1242ec-6dd5-4c7d-bf79-8de6be3b3815",
+   "code": "S6.5.4",
    "label": "assembling mechanical products",
    "broader": [
     "http://data.europa.eu/esco/skill/b8e142fe-e508-42b1-b037-efebcefac3a7"
@@ -422386,6 +422910,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/bdf2aa76-360d-429d-a967-bdb691f241fa",
+   "code": "S8.4.7",
    "label": "operating kilns, furnaces and drying equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/2198d7a0-6eca-4795-b877-98a19064e61a"
@@ -422393,6 +422918,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/be7443ff-0747-43b8-8720-8e87fd34e692",
+   "code": "S1.9",
    "label": "solving problems",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -422400,6 +422926,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/bf4196e4-839c-4f5f-b13b-eeed07ede160",
+   "code": "S8.6.5",
    "label": "operating precision industrial equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/4d7fb3eb-554a-4cf1-a576-bf6e153bdba2"
@@ -422407,6 +422934,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/bf4822d3-1f66-499d-afc9-151a9ba33e58",
+   "code": "S6.3.1",
    "label": "preparing mixtures or solutions",
    "broader": [
     "http://data.europa.eu/esco/skill/462f8805-3c0b-43c6-8bef-592b87939763"
@@ -422414,6 +422942,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/bffa732b-12ab-4214-a4b3-498598820b1c",
+   "code": "S4.8.2",
    "label": "assigning work to others",
    "broader": [
     "http://data.europa.eu/esco/skill/7a00c77c-4a1c-4fd6-a83f-004bda65d81a"
@@ -422421,6 +422950,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c098d6c1-dfee-4b02-8ce5-c6d80c98e18b",
+   "code": "S6.3.0",
    "label": "transforming and blending materials",
    "broader": [
     "http://data.europa.eu/esco/skill/462f8805-3c0b-43c6-8bef-592b87939763"
@@ -422428,6 +422958,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c1a13ee0-b00d-4cfa-a22c-20d284e398b0",
+   "code": "S4.0",
    "label": "management skills",
    "broader": [
     "http://data.europa.eu/esco/skill/869fc2ce-478f-4420-8766-e1f02cec4fb2"
@@ -422435,6 +422966,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c1bd0ed6-053c-4703-981e-eaec5e57de18",
+   "code": "S2.2.4",
    "label": "maintaining or preparing medical documentation",
    "broader": [
     "http://data.europa.eu/esco/skill/325a3d29-a235-4182-9128-782c0f4b2dcc"
@@ -422442,6 +422974,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c206d301-14b0-4bea-8028-a3749303a512",
+   "code": "S4.8.3",
    "label": "monitoring and evaluating the performance of individuals",
    "broader": [
     "http://data.europa.eu/esco/skill/7a00c77c-4a1c-4fd6-a83f-004bda65d81a"
@@ -422449,6 +422982,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c20ac175-3aab-4aaa-9b9e-784c2dfb59cd",
+   "code": "S4.4.2",
    "label": "executing financial transactions",
    "broader": [
     "http://data.europa.eu/esco/skill/f306bf2a-271d-4059-ba7b-e83849cb8960"
@@ -422456,6 +422990,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c23e0a2f-f04b-45bc-b0dd-20571f6b502c",
+   "code": "S4.1.3",
    "label": "developing operational policies and procedures",
    "broader": [
     "http://data.europa.eu/esco/skill/6f89dcbe-4315-4533-8801-3aadf9190b86"
@@ -422463,6 +422998,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c34b06c4-d164-4e49-a784-89d47de42ec2",
+   "code": "S1.11.5",
    "label": "designing industrial materials, systems or products",
    "broader": [
     "http://data.europa.eu/esco/skill/0a295163-3e17-47ad-99ac-2b507ce30adb"
@@ -422470,6 +423006,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c4376e35-add7-43a0-8b2e-f5741f0df8fe",
+   "code": "S2.1.4",
    "label": "carrying out forensic and police investigations",
    "broader": [
     "http://data.europa.eu/esco/skill/c5b71c57-6f78-4c54-b332-ec75848f1095"
@@ -422477,11 +423014,13 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22",
+   "code": "K",
    "label": "knowledge",
    "broader": []
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c53a55a1-8b2b-4d2c-b12d-626742a3833a",
+   "code": "S5.6.4",
    "label": "using digital tools for processing sound and images",
    "broader": [
     "http://data.europa.eu/esco/skill/cacc62f3-2df4-4cc3-9d5d-0d014db56bd9"
@@ -422489,6 +423028,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c54a0a94-9d45-4697-b7cb-f7eaef839031",
+   "code": "S8.2.1",
    "label": "driving heavy vehicles",
    "broader": [
     "http://data.europa.eu/esco/skill/663d82aa-4c0d-46bc-90f5-03770f068bb1"
@@ -422496,6 +423036,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c57c0294-9940-4626-8954-08055bc242ba",
+   "code": "S4.8.0",
    "label": "supervising people",
    "broader": [
     "http://data.europa.eu/esco/skill/7a00c77c-4a1c-4fd6-a83f-004bda65d81a"
@@ -422503,6 +423044,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c5b71c57-6f78-4c54-b332-ec75848f1095",
+   "code": "S2.1",
    "label": "conducting studies, investigations and examinations",
    "broader": [
     "http://data.europa.eu/esco/skill/0a2d70ee-d435-4965-9e96-702b2fb65740"
@@ -422510,6 +423052,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c5ff50d7-97d3-401e-90ac-e5ae756a52de",
+   "code": "S2.8.6",
    "label": "monitoring health conditions of humans and animals",
    "broader": [
     "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379"
@@ -422517,6 +423060,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c73521be-c039-4e22-b037-3b01b3f6f9d9",
+   "code": "S3",
    "label": "assisting and caring",
    "broader": [
     "http://data.europa.eu/esco/skill/335228d2-297d-4e0e-a6ee-bc6a8dc110d9"
@@ -422524,6 +423068,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c75655c3-ed29-441e-b403-4dd65bc891a5",
+   "code": "S1.5.4",
    "label": "providing medical advice",
    "broader": [
     "http://data.europa.eu/esco/skill/24ad2ffb-dece-4704-8155-63ea9428d038"
@@ -422531,6 +423076,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c7f96545-46c4-451a-b284-014f4baed5ed",
+   "code": "S4.9.0",
    "label": "making decisions",
    "broader": [
     "http://data.europa.eu/esco/skill/bb99a123-88be-42a2-8758-f5a18e06ccc6"
@@ -422538,6 +423084,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c85f95ae-34fb-487b-b3d5-10803eee619d",
+   "code": "S1.12",
    "label": "creating artistic, visual or instructive materials",
    "broader": [
     "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8"
@@ -422545,6 +423092,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/c8f4aad2-ea23-49a2-9708-a6049c2d28ce",
+   "code": "S8.6.6",
    "label": "using precision measuring equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/4d7fb3eb-554a-4cf1-a576-bf6e153bdba2"
@@ -422552,6 +423100,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ca5b2cf4-0f3e-4c47-b496-12d812a7e5d9",
+   "code": "S6.0.0",
    "label": "handling and moving",
    "broader": [
     "http://data.europa.eu/esco/skill/ff565308-8f29-4f1d-a342-9a29bd8b7446"
@@ -422559,6 +423108,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/cab71b2a-4b65-4e98-a7a9-0b20c39fc248",
+   "code": "S8.0",
    "label": "working with machinery and specialised equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/9b8bb484-dcba-49af-8ae0-cfe8b6e9ed45"
@@ -422566,6 +423116,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/cacc62f3-2df4-4cc3-9d5d-0d014db56bd9",
+   "code": "S5.6",
    "label": "using digital tools for collaboration, content creation and problem solving",
    "broader": [
     "http://data.europa.eu/esco/skill/243eb885-07c7-4b77-ab9c-827551d83dc4"
@@ -422573,6 +423124,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/caede8f1-6658-4d78-9eb4-2ad2c7ebf09b",
+   "code": "S1.3.0",
    "label": "teaching and training",
    "broader": [
     "http://data.europa.eu/esco/skill/5770f630-9b25-49f3-9d37-e93ec1799749"
@@ -422580,6 +423132,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/cbe1b24e-00f3-4b17-94e9-1fcd34a11c3e",
+   "code": "S4.1.1",
    "label": "identifying opportunities",
    "broader": [
     "http://data.europa.eu/esco/skill/6f89dcbe-4315-4533-8801-3aadf9190b86"
@@ -422587,6 +423140,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ccb6db6a-8538-431c-b740-5f241bdb71cf",
+   "code": "T5.1",
    "label": "manipulating and controlling objects and equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/12022223-8c30-418a-8f83-658396c9fec2"
@@ -422594,6 +423148,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/cd9c487e-09ad-4b82-854b-118feb01f2ed",
+   "code": "S2.0.0",
    "label": "information skills",
    "broader": [
     "http://data.europa.eu/esco/skill/82c084ea-15e9-4d55-98dc-ede0f767baee"
@@ -422601,6 +423156,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/cdb2aecd-9dca-48fd-8d56-f0aace3ab5a9",
+   "code": "S1.4.1",
    "label": "presenting general information",
    "broader": [
     "http://data.europa.eu/esco/skill/3f641516-9846-4a7f-a7f4-e1274eef6688"
@@ -422608,6 +423164,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ce17a874-b476-491d-a7a7-5f05d32ad542",
+   "code": "S4.5",
    "label": "leading and motivating",
    "broader": [
     "http://data.europa.eu/esco/skill/869fc2ce-478f-4420-8766-e1f02cec4fb2"
@@ -422615,6 +423172,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ceca8bbe-cd58-49b4-8ef4-9a34a5ac0f75",
+   "code": "S8.5.4",
    "label": "operating food processing machinery",
    "broader": [
     "http://data.europa.eu/esco/skill/2b8a86c4-d063-44d5-863f-a9659024cefe"
@@ -422622,6 +423180,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/cfd5ab8f-ef8a-4877-8243-ddf17ac74604",
+   "code": "S4.2.2",
    "label": "planning events and programmes",
    "broader": [
     "http://data.europa.eu/esco/skill/5c26881e-2759-4a38-b136-5e0f6071b524"
@@ -422629,6 +423188,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d12a1be6-d916-436d-8274-ad97b5f24415",
+   "code": "S1.13.1",
    "label": "composing music",
    "broader": [
     "http://data.europa.eu/esco/skill/2f661409-3e56-46ab-95d7-6ec7786fc1c0"
@@ -422636,6 +423196,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d1815c8a-7755-4fe3-bacf-68bb0b6a0b55",
+   "code": "S1.12.2",
    "label": "developing instructive or promotional materials",
    "broader": [
     "http://data.europa.eu/esco/skill/c85f95ae-34fb-487b-b3d5-10803eee619d"
@@ -422643,6 +423204,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d23b21ca-2ef5-4b5e-b37e-a5311dc2e292",
+   "code": "S6.7",
    "label": "using hand tools",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -422650,6 +423212,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d2e8f452-ac19-4eed-b984-8f55d2a5b763",
+   "code": "S2.8.8",
    "label": "testing and analysing substances",
    "broader": [
     "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379"
@@ -422657,6 +423220,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d3b2c894-33fb-47c4-aff0-27935a082bf6",
+   "code": "S8.4.5",
    "label": "operating petroleum, chemical or water processing systems or equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/2198d7a0-6eca-4795-b877-98a19064e61a"
@@ -422664,6 +423228,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d46193e0-be7d-4a90-91cc-4caba78e19d0",
+   "code": "S1.7.2",
    "label": "engaging with others to identify needs",
    "broader": [
     "http://data.europa.eu/esco/skill/6889a21c-837b-49a2-be61-bb6010ab63f4"
@@ -422671,6 +423236,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d519fadd-85bf-475f-bf14-c53a0290687d",
+   "code": "S2.8.5",
    "label": "monitoring environmental conditions",
    "broader": [
     "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379"
@@ -422678,6 +423244,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d54970ba-d9f2-41ec-a852-bbd1e5796823",
+   "code": "S3.4.1",
    "label": "providing information to the public and clients",
    "broader": [
     "http://data.europa.eu/esco/skill/e1746275-6d4e-4b02-b526-eeebf3052b6d"
@@ -422685,6 +423252,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d5f302db-adff-4bae-b7d4-37293b397193",
+   "code": "S7.3",
    "label": "finishing interior or exterior of structures",
    "broader": [
     "http://data.europa.eu/esco/skill/2ae39fc8-0f1b-4284-9e73-3f2739471f63"
@@ -422692,6 +423260,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d69e45d3-1f3f-4e6a-8933-82e949277811",
+   "code": "S6.11.2",
    "label": "cleaning interior and exterior of buildings",
    "broader": [
     "http://data.europa.eu/esco/skill/821ecf8f-3c2a-4b89-a9f1-b2aa7fb0b625"
@@ -422699,6 +423268,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d6a8a2a4-4e21-4ea6-b267-b5c63e687cfd",
+   "code": "S3.1.1",
    "label": "counselling on personal, family or social issues",
    "broader": [
     "http://data.europa.eu/esco/skill/6107b01a-3dac-4a03-ac9c-1044e4af0307"
@@ -422706,6 +423276,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d6c8dacb-b0c0-4544-b0b7-69b24df41ba1",
+   "code": "S4.2.4",
    "label": "managing transport and logistics activities",
    "broader": [
     "http://data.europa.eu/esco/skill/5c26881e-2759-4a38-b136-5e0f6071b524"
@@ -422713,6 +423284,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d6e4373a-ef2c-4b64-9dc6-4140846f6609",
+   "code": "S5.1",
    "label": "programming computer systems",
    "broader": [
     "http://data.europa.eu/esco/skill/243eb885-07c7-4b77-ab9c-827551d83dc4"
@@ -422720,6 +423292,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d6e97b91-b75d-45f5-8566-667798957b0f",
+   "code": "T6.3",
    "label": "applying civic skills and competences",
    "broader": [
     "http://data.europa.eu/esco/skill/4ef78abc-e983-4cc7-84a1-52532a0159dc"
@@ -422727,6 +423300,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d700aa7a-0ed8-4967-a32c-4cb6075ab3b9",
+   "code": "S2.1.2",
    "label": "diagnosing health conditions",
    "broader": [
     "http://data.europa.eu/esco/skill/c5b71c57-6f78-4c54-b332-ec75848f1095"
@@ -422734,6 +423308,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d7d2a468-587b-4a03-a305-e0a399ba69e6",
+   "code": "S1.7.3",
    "label": "listening and asking questions",
    "broader": [
     "http://data.europa.eu/esco/skill/6889a21c-837b-49a2-be61-bb6010ab63f4"
@@ -422741,6 +423316,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d94e1143-3a3a-4f6a-a881-df93bf56cf23",
+   "code": "S2.7.3",
    "label": "analysing financial and economic data",
    "broader": [
     "http://data.europa.eu/esco/skill/3753e796-121e-46a3-9c27-dee31ce92c80"
@@ -422748,6 +423324,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d9b1387a-7cad-4b77-8481-7798a3b41714",
+   "code": "S8.9",
    "label": "operating aircraft",
    "broader": [
     "http://data.europa.eu/esco/skill/9b8bb484-dcba-49af-8ae0-cfe8b6e9ed45"
@@ -422755,6 +423332,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/d9be4ab0-f7d9-4b27-bd01-6cf1d43d1865",
+   "code": "S7.1.4",
    "label": "installing concrete components",
    "broader": [
     "http://data.europa.eu/esco/skill/18da3b88-1cd5-4ef3-83d6-664e52afdaba"
@@ -422762,6 +423340,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/da230865-9d2a-42d9-a42e-37d89753109e",
+   "code": "S7.3.1",
    "label": "applying material to fill gaps in surfaces",
    "broader": [
     "http://data.europa.eu/esco/skill/d5f302db-adff-4bae-b7d4-37293b397193"
@@ -422769,6 +423348,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/da94d48b-5036-48e1-ad96-d85cba6ed29c",
+   "code": "S8.1",
    "label": "operating mobile plant",
    "broader": [
     "http://data.europa.eu/esco/skill/9b8bb484-dcba-49af-8ae0-cfe8b6e9ed45"
@@ -422776,6 +423356,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/db54693e-bcb0-4dae-8885-a43d510fb71f",
+   "code": "S4.1.5",
    "label": "developing health programmes",
    "broader": [
     "http://data.europa.eu/esco/skill/6f89dcbe-4315-4533-8801-3aadf9190b86"
@@ -422783,6 +423364,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/dbbbe31a-9b8c-4459-a830-84363648f52c",
+   "code": "S8.2.2",
    "label": "driving light vehicles",
    "broader": [
     "http://data.europa.eu/esco/skill/663d82aa-4c0d-46bc-90f5-03770f068bb1"
@@ -422790,6 +423372,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/dc06de9f-dd3a-4f28-b58f-b01b5ae72ab8",
+   "code": "S1",
    "label": "communication, collaboration and creativity",
    "broader": [
     "http://data.europa.eu/esco/skill/335228d2-297d-4e0e-a6ee-bc6a8dc110d9"
@@ -422797,6 +423380,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/dcb9c446-bb08-44de-89b6-851ac2903eaf",
+   "code": "S8.5.6",
    "label": "operating print and photographic production equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/2b8a86c4-d063-44d5-863f-a9659024cefe"
@@ -422804,6 +423388,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/dddd229b-61e1-480d-80d6-d9d9ee9b5f54",
+   "code": "S2.3",
    "label": "managing information",
    "broader": [
     "http://data.europa.eu/esco/skill/0a2d70ee-d435-4965-9e96-702b2fb65740"
@@ -422811,6 +423396,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/de884168-32e7-4500-a227-3f0966f962b6",
+   "code": "S1.4.0",
    "label": "presenting information",
    "broader": [
     "http://data.europa.eu/esco/skill/3f641516-9846-4a7f-a7f4-e1274eef6688"
@@ -422818,6 +423404,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/dfae80db-cf29-41e1-a48c-2bee901afff1",
+   "code": "S4.6.0",
    "label": "building and developing teams",
    "broader": [
     "http://data.europa.eu/esco/skill/2d02d98c-20c4-4b46-bf44-e5f85a3f03ed"
@@ -422825,6 +423412,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e001ce62-78e7-4821-a7df-a08457c295ab",
+   "code": "S3.2.2",
    "label": "performing surgical procedures",
    "broader": [
     "http://data.europa.eu/esco/skill/7a163630-7536-4748-a259-aa820d3be44b"
@@ -422832,6 +423420,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e06f2d35-a160-46c2-89f1-9cae9c93c8b8",
+   "code": "S1.6.1",
    "label": "selling products or services",
    "broader": [
     "http://data.europa.eu/esco/skill/b99283cd-b908-4100-baa5-112692ac22b8"
@@ -422839,6 +423428,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e173eaf8-c99b-405a-b0ac-0e02ce3c268d",
+   "code": "S2.6",
    "label": "calculating and estimating",
    "broader": [
     "http://data.europa.eu/esco/skill/0a2d70ee-d435-4965-9e96-702b2fb65740"
@@ -422846,6 +423436,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e1746275-6d4e-4b02-b526-eeebf3052b6d",
+   "code": "S3.4",
    "label": "providing information and support to the public and clients",
    "broader": [
     "http://data.europa.eu/esco/skill/c73521be-c039-4e22-b037-3b01b3f6f9d9"
@@ -422853,6 +423444,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e2a5e046-3357-493e-bbdc-8d0ef82005cc",
+   "code": "S2.9.0",
    "label": "monitoring developments in area of expertise",
    "broader": [
     "http://data.europa.eu/esco/skill/0101f8a4-4243-4e67-813b-3e2a6274f7e2"
@@ -422860,6 +423452,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e2bdf081-333a-414f-b8ac-93c76290f167",
+   "code": "S1.3.5",
    "label": "coaching and mentoring",
    "broader": [
     "http://data.europa.eu/esco/skill/5770f630-9b25-49f3-9d37-e93ec1799749"
@@ -422867,11 +423460,13 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e35a5936-091d-4e87-bafe-f264e55bd656",
+   "code": "L",
    "label": "language skills and knowledge",
    "broader": []
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e434e71a-f068-44ed-8059-d1af9eb592d7",
+   "code": "L2",
    "label": "classical languages",
    "broader": [
     "http://data.europa.eu/esco/skill/e35a5936-091d-4e87-bafe-f264e55bd656"
@@ -422879,6 +423474,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e4da156d-a6c4-4b29-935b-eff9c9553cf1",
+   "code": "S1.8.1",
    "label": "working in teams",
    "broader": [
     "http://data.europa.eu/esco/skill/548c3fbe-9eb1-4035-bc54-027fd5bc5315"
@@ -422886,6 +423482,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e52389a2-1a05-45b0-8db3-4bda0f0c0b48",
+   "code": "T5.2",
    "label": "responding to physical circumstances",
    "broader": [
     "http://data.europa.eu/esco/skill/12022223-8c30-418a-8f83-658396c9fec2"
@@ -422893,6 +423490,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e52cd6e7-f8dc-4f6f-b988-5554423f53fb",
+   "code": "S6.9.2",
    "label": "tending and breeding aquatic animals",
    "broader": [
     "http://data.europa.eu/esco/skill/e5419bb1-38c7-458a-b263-b7e73e02bc7e"
@@ -422900,6 +423498,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e5419bb1-38c7-458a-b263-b7e73e02bc7e",
+   "code": "S6.9",
    "label": "handling animals",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -422907,6 +423506,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e5e3b8d7-a96d-41f4-acb6-563b0f7f2994",
+   "code": "S6.1.0",
    "label": "sorting and packaging goods and materials",
    "broader": [
     "http://data.europa.eu/esco/skill/f2840c73-9693-4cc0-8dc1-c44942263d5d"
@@ -422914,6 +423514,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e67fd42d-25f1-4124-b0be-3b1e3bfdd70c",
+   "code": "S3.3.4",
    "label": "verifying identities and documentation",
    "broader": [
     "http://data.europa.eu/esco/skill/048812ba-45ff-4801-b04f-b20c03432809"
@@ -422921,6 +423522,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e6e784d0-38a2-4f0c-9fe9-d985a3269fd9",
+   "code": "S7.3.2",
    "label": "appyling textured or masonry coatings",
    "broader": [
     "http://data.europa.eu/esco/skill/d5f302db-adff-4bae-b7d4-37293b397193"
@@ -422928,6 +423530,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e6eeb84c-ad99-42e2-b883-e6ce338aef59",
+   "code": "S4.2.5",
    "label": "planning production processes",
    "broader": [
     "http://data.europa.eu/esco/skill/5c26881e-2759-4a38-b136-5e0f6071b524"
@@ -422935,6 +423538,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e7a48651-3f68-4762-bf93-57cc1af47016",
+   "code": "S3.6",
    "label": "providing general personal care",
    "broader": [
     "http://data.europa.eu/esco/skill/c73521be-c039-4e22-b037-3b01b3f6f9d9"
@@ -422942,6 +423546,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e84d080a-ff6d-41a7-b7b9-133e97c7bf00",
+   "code": "T2.4",
    "label": "thinking creatively and innovatively",
    "broader": [
     "http://data.europa.eu/esco/skill/8267ecb5-c976-4b6a-809b-4ceecb954967"
@@ -422949,6 +423554,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e852a2ed-c32e-4a39-bc4c-65a78ffe6bf2",
+   "code": "S6.2.2",
    "label": "moving or lifting materials, equipment, or supplies",
    "broader": [
     "http://data.europa.eu/esco/skill/1cc5ff0b-afaa-4993-9de7-ab0d77b6cca2"
@@ -422956,6 +423562,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e963cf1f-dc3c-48b2-a0fa-274f5e7f50f6",
+   "code": "S6.2.3",
    "label": "storing goods and materials",
    "broader": [
     "http://data.europa.eu/esco/skill/1cc5ff0b-afaa-4993-9de7-ab0d77b6cca2"
@@ -422963,6 +423570,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/e9eb9c23-c1f4-4ce9-83c9-2f6a211cc536",
+   "code": "S3.3.5",
    "label": "maintaining and enforcing physical security",
    "broader": [
     "http://data.europa.eu/esco/skill/048812ba-45ff-4801-b04f-b20c03432809"
@@ -422970,6 +423578,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/eb6cc4ba-4bb8-4348-9a3b-dc419558f66a",
+   "code": "S1.5.6",
    "label": "advising on design or use of technologies",
    "broader": [
     "http://data.europa.eu/esco/skill/24ad2ffb-dece-4704-8155-63ea9428d038"
@@ -422977,6 +423586,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ec0401f1-f690-46be-934b-f6f5611085f5",
+   "code": "S8.8.2",
    "label": "maintaining electrical, electronic and precision equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/7b942071-f688-4600-8d9f-ad4c0306abc7"
@@ -422984,6 +423594,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ec528c47-65f4-4187-9dc1-5a8889f84a06",
+   "code": "S2.7.4",
    "label": "analysing business operations",
    "broader": [
     "http://data.europa.eu/esco/skill/3753e796-121e-46a3-9c27-dee31ce92c80"
@@ -422991,6 +423602,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/edc72cfe-78a8-4531-b00f-92992a0bb8cb",
+   "code": "T1.2",
    "label": "working with numbers and measures",
    "broader": [
     "http://data.europa.eu/esco/skill/b94686e3-cce5-47a2-a8d8-402a0d0ed44e"
@@ -422998,6 +423610,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/edcfd6ef-1a42-4e0a-97e2-2a2d61cac181",
+   "code": "S6.9.1",
    "label": "tending and breeding animals",
    "broader": [
     "http://data.europa.eu/esco/skill/e5419bb1-38c7-458a-b263-b7e73e02bc7e"
@@ -423005,6 +423618,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ee2576c0-1af5-44b5-8c0c-2002541d1ccc",
+   "code": "S1.3.4",
    "label": "training on health or medical topics",
    "broader": [
     "http://data.europa.eu/esco/skill/5770f630-9b25-49f3-9d37-e93ec1799749"
@@ -423012,6 +423626,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/efb60300-0d55-4b2c-8038-8409587a4727",
+   "code": "S1.6.2",
    "label": "promoting products, services, or programs",
    "broader": [
     "http://data.europa.eu/esco/skill/b99283cd-b908-4100-baa5-112692ac22b8"
@@ -423019,6 +423634,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/efbb3d3b-a41c-4e0a-90a8-8e611eb1db9f",
+   "code": "S1.5.1",
    "label": "advising on legal, regulatory or procedural matters",
    "broader": [
     "http://data.europa.eu/esco/skill/24ad2ffb-dece-4704-8155-63ea9428d038"
@@ -423026,6 +423642,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f0f8ceea-304e-42e8-80cf-ff1535eb7068",
+   "code": "S6.9.3",
    "label": "moving and herding animals",
    "broader": [
     "http://data.europa.eu/esco/skill/e5419bb1-38c7-458a-b263-b7e73e02bc7e"
@@ -423033,6 +423650,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f1612d7a-0338-4b0f-a2a4-86b5168e2596",
+   "code": "S6.3.6",
    "label": "collecting and preparing specimens or materials for testing",
    "broader": [
     "http://data.europa.eu/esco/skill/462f8805-3c0b-43c6-8bef-592b87939763"
@@ -423040,6 +423658,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f2840c73-9693-4cc0-8dc1-c44942263d5d",
+   "code": "S6.1",
    "label": "sorting and packaging goods and materials",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -423047,6 +423666,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f289347f-a76d-4d03-a648-74b53ed1e636",
+   "code": "S6.5.7",
    "label": "fabricating food and related products",
    "broader": [
     "http://data.europa.eu/esco/skill/b8e142fe-e508-42b1-b037-efebcefac3a7"
@@ -423054,6 +423674,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f2cf57fe-d4cb-4b4a-831d-73171cc73909",
+   "code": "S2.7.6",
    "label": "evaluating systems, programmes, equipment and products",
    "broader": [
     "http://data.europa.eu/esco/skill/3753e796-121e-46a3-9c27-dee31ce92c80"
@@ -423061,6 +423682,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f306bf2a-271d-4059-ba7b-e83849cb8960",
+   "code": "S4.4",
    "label": "performing administrative activities",
    "broader": [
     "http://data.europa.eu/esco/skill/869fc2ce-478f-4420-8766-e1f02cec4fb2"
@@ -423068,6 +423690,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f4346da3-f6b2-4389-8a67-7c443b7e1609",
+   "code": "S1.14.1",
    "label": "practising sports",
    "broader": [
     "http://data.europa.eu/esco/skill/ac88053e-c9b5-43cf-ace1-f506bcfdc8cb"
@@ -423075,6 +423698,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f5328159-dfe9-4f25-b8e7-a03fb0d3a991",
+   "code": "S5.0",
    "label": "working with computers",
    "broader": [
     "http://data.europa.eu/esco/skill/243eb885-07c7-4b77-ab9c-827551d83dc4"
@@ -423082,6 +423706,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f55fac09-92a2-4a88-9a96-ee9fb5b18519",
+   "code": "S2.6.2",
    "label": "determining values of goods or services",
    "broader": [
     "http://data.europa.eu/esco/skill/e173eaf8-c99b-405a-b0ac-0e02ce3c268d"
@@ -423089,6 +423714,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f5c9eef3-0495-4747-9519-d71a58d252bd",
+   "code": "T3.4",
    "label": "demonstrating willingness to learn",
    "broader": [
     "http://data.europa.eu/esco/skill/021a23e1-907e-4627-b05a-555f889cbb65"
@@ -423096,6 +423722,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f5f15f9c-6334-4728-8dc5-3a20a00dfc37",
+   "code": "S2.6.1",
    "label": "performing calculations",
    "broader": [
     "http://data.europa.eu/esco/skill/e173eaf8-c99b-405a-b0ac-0e02ce3c268d"
@@ -423103,6 +423730,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f73c2c9e-b097-4fcb-95d1-659ea0bd54a3",
+   "code": "S4.3.3",
    "label": "allocating and controlling physical resources",
    "broader": [
     "http://data.europa.eu/esco/skill/9827c329-3492-4e8d-852c-da0894228ff6"
@@ -423110,6 +423738,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f774131e-8f2d-43b6-8c20-7fe35fa0f0bd",
+   "code": "S5.6.0",
    "label": "using digital tools for collaboration, content creation and problem solving",
    "broader": [
     "http://data.europa.eu/esco/skill/cacc62f3-2df4-4cc3-9d5d-0d014db56bd9"
@@ -423117,6 +423746,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f7c70392-a261-42e9-86a6-fccf3709ac81",
+   "code": "S8.2.0",
    "label": "driving vehicles",
    "broader": [
     "http://data.europa.eu/esco/skill/663d82aa-4c0d-46bc-90f5-03770f068bb1"
@@ -423124,6 +423754,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f7fc7bf8-f41d-44af-81e3-09b88e9779e6",
+   "code": "S2.8.1",
    "label": "testing electrical and mechanical systems or equipment",
    "broader": [
     "http://data.europa.eu/esco/skill/1e95cef2-9c35-4f9f-b6a9-cb458c3e5379"
@@ -423131,6 +423762,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f839b1da-78b6-4466-86f4-a5798821ea20",
+   "code": "S5.2.1",
    "label": "setting up computer systems",
    "broader": [
     "http://data.europa.eu/esco/skill/75c1ab73-5b00-48a0-818e-93487ebdd7e1"
@@ -423138,6 +423770,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f8c676de-c871-424f-9a65-77059d07910a",
+   "code": "S6.13.0",
    "label": "handling and disposing of waste and hazardous materials",
    "broader": [
     "http://data.europa.eu/esco/skill/15dfca7a-5dde-4199-bad3-c00600387258"
@@ -423145,6 +423778,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/f9db77be-eb63-4937-a0d0-b581733e7d2a",
+   "code": "S3.1.2",
    "label": "providing support to resolve problems",
    "broader": [
     "http://data.europa.eu/esco/skill/6107b01a-3dac-4a03-ac9c-1044e4af0307"
@@ -423152,6 +423786,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/fb01d224-882a-4346-99e2-bfd56f52d09c",
+   "code": "S1.6.0",
    "label": "promoting, selling and purchasing",
    "broader": [
     "http://data.europa.eu/esco/skill/b99283cd-b908-4100-baa5-112692ac22b8"
@@ -423159,6 +423794,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/fbb861f7-2386-4d17-84f7-6e340a8e6cd9",
+   "code": "S3.6.0",
    "label": "providing personal care",
    "broader": [
     "http://data.europa.eu/esco/skill/e7a48651-3f68-4762-bf93-57cc1af47016"
@@ -423166,6 +423802,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/fe317a4c-e4e0-45ee-8b0d-204a68014f9e",
+   "code": "S3.3.0",
    "label": "protecting and enforcing",
    "broader": [
     "http://data.europa.eu/esco/skill/048812ba-45ff-4801-b04f-b20c03432809"
@@ -423173,6 +423810,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/fe5eabaa-63f6-4c44-b405-fc3ded8d56cb",
+   "code": "T4.4",
    "label": "leading others",
    "broader": [
     "http://data.europa.eu/esco/skill/552c4f35-a2d1-49c2-8fda-afe26695c44a"
@@ -423180,6 +423818,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/ff565308-8f29-4f1d-a342-9a29bd8b7446",
+   "code": "S6.0",
    "label": "handling and moving",
    "broader": [
     "http://data.europa.eu/esco/skill/03e0b95b-67d1-457a-b3f7-06c407cf6bec"
@@ -423187,6 +423826,7 @@
   },
   {
    "uri": "http://data.europa.eu/esco/skill/fff1d675-c36a-4c12-9cd4-407f21ccd06a",
+   "code": "T2.1",
    "label": "processing information, ideas and concepts",
    "broader": [
     "http://data.europa.eu/esco/skill/8267ecb5-c976-4b6a-809b-4ceecb954967"

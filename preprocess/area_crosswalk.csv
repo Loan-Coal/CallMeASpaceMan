@@ -1,0 +1,33 @@
+esco_code,esco_label,area_key,note
+00,generic programmes and qualifications,personal-development,basic and personal skills
+01,education,social-sciences,Coursera files education under Social Sciences
+02,arts and humanities,arts-and-humanities,
+03,"social sciences, journalism and information",social-sciences,
+04,"business, administration and law",business,
+042,law,social-sciences,law is a social science on Coursera
+05,"natural sciences, mathematics and statistics",physical-science-and-engineering,default for 05; children below override
+051,biological and related sciences,health,life sciences sit with Health on Coursera (REVIEW)
+052,environment,physical-science-and-engineering,
+053,physical sciences,physical-science-and-engineering,
+054,mathematics and statistics,math-and-logic,
+06,information and communication technologies (icts),information-technology,default for 06
+0613,software and applications development and analysis,computer-science,programming is Computer Science (REVIEW)
+07,"engineering, manufacturing and construction",physical-science-and-engineering,
+08,"agriculture, forestry, fisheries and veterinary",physical-science-and-engineering,no closer Coursera category (REVIEW)
+09,health and welfare,health,
+10,services,business,no closer Coursera category (REVIEW)
+L,language skills and knowledge,arts-and-humanities,languages are humanities on Coursera
+S1,"communication, collaboration and creativity",personal-development,
+S2,information skills,social-sciences,research and investigation; children below override
+S2.5,measuring physical properties,physical-science-and-engineering,
+S2.6,calculating and estimating,math-and-logic,
+S2.7,analysing and evaluating information and data,data-science,
+S3,assisting and caring,health,
+S4,management skills,business,
+S5,working with computers,information-technology,
+S5.1,programming computer systems,computer-science,
+S5.5,accessing and analysing digital data,data-science,
+S6,handling and moving,physical-science-and-engineering,manual/technical (REVIEW)
+S7,constructing,physical-science-and-engineering,
+S8,working with machinery and specialised equipment,physical-science-and-engineering,
+T,transversal skills and competences,personal-development,all T1-T6

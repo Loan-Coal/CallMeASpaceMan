@@ -102,7 +102,7 @@ def build(graph: list[dict]) -> dict[str, list[dict]]:
         for n in by_kind["skill"]
     ]
     groups = [
-        {"uri": n["uri"], "label": labels(n, "preferredLabel")[0],
+        {"uri": n["uri"], "code": str(n.get("notation", "")), "label": labels(n, "preferredLabel")[0],
          "broader": keep(n.get("broader"), hierarchy_uris)}
         for n in by_kind["group"]
     ]
