@@ -1,11 +1,13 @@
 """Skill areas = the top concepts of our skill thesaurus.
 
-Areas are OUR concepts, named after Coursera's 10 categories. Each source reaches them differently:
-- Coursera skill -> the majority category of the courses that teach it (ties: all tied areas).
-- ESCO skill     -> walk up ESCO's broader links to the NEAREST group listed in area_crosswalk.csv
-                    (hand-made design table: ESCO group code -> our area). Nearest wins, so a row for
-                    "S5.1 programming" overrides the row for its parent "S5 working with computers".
-A skill known to both sources gets both (SKOS allows several broader concepts: polyhierarchy).
+Areas are OUR concepts, named after Coursera's 10 categories (the COARSEST structure of the two sources).
+Granularity rule (iteration 9): keep the most precise structure, hang the coarse one on its upper nodes.
+- ESCO's 4-level group tree is KEPT (groups become our cmas:SkillGroup concepts); each row of the hand-made
+  area_crosswalk.csv puts one ESCO group under one of our areas (group skos:broader area).
+  A child row (e.g. "S5.1 programming" -> computer-science) adds a second parent next to the inherited one
+  ("S5 working with computers" -> information-technology): SKOS polyhierarchy.
+- Coursera skill -> the majority category of the courses that teach it (ties: all tied areas): a coarse
+  source linked to a coarse parent.
 """
 
 from __future__ import annotations
@@ -47,9 +49,16 @@ def load_crosswalk(path: Path, valid_areas: set[str], known_codes: set[str]) -> 
 
 
 def esco_skill_areas(skills: list[dict], groups: list[dict], crosswalk: dict[str, str]) -> dict[str, set[str]]:
+    """Nearest area(s) of each ESCO skill — used only to CHECK that every skill reaches an area."""
     broader = {n["uri"]: n["broader"] for n in skills + groups}
     area_of_group = {g["uri"]: crosswalk[g["code"]] for g in groups if g["code"] in crosswalk}
     return {s["uri"]: nearest_areas(s["uri"], broader, area_of_group) for s in skills}
+
+
+def group_area_rows(groups: list[dict], crosswalk: dict[str, str], group_key: dict[str, str]) -> list[dict]:
+    """One {key, area} row per crosswalk entry: the ESCO group (our concept) goes under our area."""
+    return [{"key": group_key[g["uri"]], "area": crosswalk[g["code"]]}
+            for g in groups if g["code"] in crosswalk and g["uri"] in group_key]
 
 
 def nearest_areas(start: str, broader: dict[str, list[str]], area_of_group: dict[str, str]) -> set[str]:

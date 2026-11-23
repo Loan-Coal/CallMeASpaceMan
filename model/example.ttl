@@ -11,6 +11,10 @@
 #   - agile management, work management : Coursera only, no ESCO counterpart
 #   - ICT project management methodologies : ESCO only; ESSENTIAL for the job
 #  => the course is relevant for the job through the thesaurus hierarchy (Scrum -> broader).
+#
+#  Granularity (iteration 9): ESCO's precise group tree is kept; Coursera's coarse categories (our areas)
+#  hang on its top: area:business > group 04 > 041 > 0413 > ICT PM methodologies > Scrum.
+#  (v1 of this example linked the ESCO skill straight to area:business — flattening ESCO's tree.)
 # =====================================================================================
 
 @prefix cmas:     <https://w3id.org/callmeaspaceman/def#> .
@@ -19,6 +23,7 @@
 @prefix job:      <https://w3id.org/callmeaspaceman/id/job/> .
 @prefix skill:    <https://w3id.org/callmeaspaceman/id/skill/> .
 @prefix area:     <https://w3id.org/callmeaspaceman/id/area/> .
+@prefix group:    <https://w3id.org/callmeaspaceman/id/skill-group/> .
 @prefix level:    <https://w3id.org/callmeaspaceman/id/level/> .
 @prefix kind:     <https://w3id.org/callmeaspaceman/id/kind/> .
 @prefix source:   <https://w3id.org/callmeaspaceman/id/source/> .
@@ -86,8 +91,21 @@ skill:ict-project-management-methodologies a cmas:Skill ;
     skos:inScheme <https://w3id.org/callmeaspaceman/id/scheme/skills> ;
     skos:prefLabel "ICT project management methodologies"@en ;
     skos:altLabel "Agile"@en , "Scrum"@en ;                 # ESCO's alt labels (kept as data)
-    skos:broader area:business ;                            # via area_crosswalk.csv
+    skos:broader group:0413 ;                               # ESCO's tree, re-keyed to our IRIs
     dct:source source:esco .
+
+# ESCO's group tree (our cmas:SkillGroup concepts, key = ESCO code)
+group:0413 a cmas:SkillGroup ;
+    skos:inScheme <https://w3id.org/callmeaspaceman/id/scheme/skills> ;
+    skos:prefLabel "management and administration"@en , "gestion et administration"@fr ;
+    skos:broader group:041 .
+
+group:041 a cmas:SkillGroup ;
+    skos:broader group:04 .
+
+group:04 a cmas:SkillGroup ;
+    skos:prefLabel "business, administration and law"@en ;
+    skos:broader area:business .                            # area_crosswalk.csv row "04 -> business"
 
 # Coursera only, NARROWER than an ESCO skill (alt-label match, not merged).
 skill:scrum a cmas:Skill ;

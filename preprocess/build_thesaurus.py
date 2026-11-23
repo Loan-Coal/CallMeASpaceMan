@@ -24,7 +24,9 @@ from pathlib import Path
 
 import pandas as pd
 
-from areas import area_table, coursera_skill_areas, esco_skill_areas, load_crosswalk, split_categories, area_key
+from areas import (area_key, area_table, coursera_skill_areas, esco_skill_areas, group_area_rows, load_crosswalk,
+                   split_categories)
+from esco_tree import group_keys, hierarchy_rows
 from labels import coursera_label_rows, esco_label_rows
 from textnorm import normalize, slugify
 
@@ -92,18 +94,24 @@ def long_table(mapping: dict[str, set[str]], cols: tuple[str, str]) -> pd.DataFr
     return pd.DataFrame([{cols[0]: k, cols[1]: v} for k, vs in sorted(mapping.items()) for v in sorted(vs)])
 
 
-def esco_json(esco: dict, esco_key: dict[str, str], areas: dict[str, set[str]]) -> dict:
+def esco_json(esco: dict, esco_key: dict[str, str], crosswalk: dict[str, str]) -> dict:
     jobs_key = unique_keys([o["uri"] for o in esco["occupations"]], [o["label"] for o in esco["occupations"]])
-    skills = [{"id": local_id(s["uri"]), "key": esco_key[s["uri"]], "areas": sorted(areas[s["uri"]])}
-              for s in esco["skills"]]
+    group_key = group_keys(esco["groups"])
+    kept_groups = [g for g in esco["groups"] if g["uri"] in group_key]
+    skills = [{"id": local_id(s["uri"]), "key": esco_key[s["uri"]]} for s in esco["skills"]]
     jobs = [{"key": jobs_key[o["uri"]]} for o in esco["occupations"]]
+    groups = [{"key": group_key[g["uri"]], "code": g["code"]} for g in kept_groups]
     skill_pref, skill_alt = esco_label_rows(esco["skills"], esco_key)
+    group_pref, group_alt = esco_label_rows(kept_groups, group_key)
     job_pref, job_alt = esco_label_rows(esco["occupations"], jobs_key)
 
     def reqs(kind: str) -> list[dict]:
         return [{"job": jobs_key[o["uri"]], "skill_id": local_id(u)} for o in esco["occupations"] for u in o[kind]]
 
     return {"skills": skills, "skillPrefLabels": skill_pref, "skillAltLabels": skill_alt,
+            "groups": groups, "groupPrefLabels": group_pref, "groupAltLabels": group_alt,
+            "groupAreas": group_area_rows(kept_groups, crosswalk, group_key),
+            **hierarchy_rows(esco["skills"], kept_groups, esco_key, group_key),
             "jobs": jobs, "jobPrefLabels": job_pref, "jobAltLabels": job_alt,
             "essential": reqs("essential"), "optional": reqs("optional")}
 
@@ -138,7 +146,7 @@ def main() -> None:
     write_csv(alt, "coursera_skill_alt.csv")
     write_csv(long_table(c_areas, ("skill_key", "area_key")), "coursera_skill_area.csv")
     write_csv(skill_broader, "coursera_skill_broader.csv")
-    (CLEAN / "esco_mapped.json").write_text(json.dumps(esco_json(esco, esco_key, esco_areas), ensure_ascii=False, separators=(",", ":")),
+    (CLEAN / "esco_mapped.json").write_text(json.dumps(esco_json(esco, esco_key, crosswalk), ensure_ascii=False, separators=(",", ":")),
                                             encoding="utf-8")
     report(esco_key, esco_areas, cs, match_kinds, c_areas, pref, alt)
 
