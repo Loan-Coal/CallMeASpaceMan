@@ -33,7 +33,7 @@ SEED = 7
 
 
 def load_esco() -> tuple[dict[str, list[str]], dict[str, str], dict[str, str]]:
-    esco = json.loads((CLEAN / "esco_en.json").read_text(encoding="utf-8"))
+    esco = json.loads((CLEAN / "esco_extract.json").read_text(encoding="utf-8"))
     exact: dict[str, list[str]] = {}
     for row in esco["skillLabels"]:
         exact.setdefault(row["norm"], []).append(row["uri"])

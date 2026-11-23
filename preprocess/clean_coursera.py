@@ -9,6 +9,10 @@ Difficulties addressed (each one is a report line):
    (RML cannot split a cell without FnO).
 4. Duration in hours as a float           -> ISO 8601 duration "PT20H" (Schema.org timeRequired expects a Duration).
 5. Level "Beginner level"                 -> code "beginner" (used in the level IRI).
+7. Courses in many languages (langdetect on title + description) -> keep the 5 thesaurus languages
+   (langs.py), drop the rest; each course keeps its language code (it tags its skill labels).
+8. Bullet-point sentences scraped into the skills column ("•	Practice navigating ...") -> dropped
+   (more than MAX_SKILL_WORDS words, or starting with a bullet).
 6. Course URL -> (kind, name) = ("learn", "fashion-design"): the stable key of the course IRI.
    The dataset mixes 4 kinds (learn / specializations / projects / professional certificates) and the same
    name can exist under two kinds, so the name alone is NOT unique: the IRI uses {kind}/{name}.
@@ -23,6 +27,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from langs import LANGS, detect_lang
 from textnorm import normalize, slugify
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -30,13 +35,15 @@ RAW_ZIP = ROOT / "data" / "raw" / "coursera" / "coursera-kaggle.zip"
 MEMBER = "CourseraDataset-Clean.csv"
 CLEAN = ROOT / "data" / "clean"
 MISSING = "Not specified"
+MAX_SKILL_WORDS = 6
+BULLETS = ("•", "-", "*", "·")
 URL_PATTERN = r"^https://www\.coursera\.org/(?P<kind>[a-z-]+)/(?P<name>[A-Za-z0-9-]+)/?$"
 KIND_CODES = {"learn": "course", "specializations": "specialization", "projects": "project",
               "professional-certificates": "professional-certificate",
               "professional-certificate": "professional-certificate"}
 
 COLUMNS = {
-    "Course Title": "title", "Rating": "rating", "Level": "level_raw", "Skill gain": "skills",
+    "Course Title": "title", "What you will learn": "learn", "Rating": "rating", "Level": "level_raw", "Skill gain": "skills",
     "Offered By": "provider", "Keyword": "category", "Course Url": "url",
     "Duration to complete (Approx.)": "hours", "Number of Review": "reviews",
 }
@@ -72,17 +79,26 @@ def enrich(df: pd.DataFrame) -> pd.DataFrame:
         level=df["level_raw"].str.lower().str.removesuffix(" level"),
         duration=df["hours"].map(iso_duration),
         provider_slug=df["provider"].map(lambda p: slugify(p) if p else ""),
+        lang=[detect_lang(t, d, s) for t, d, s in zip(df["title"], df["learn"], df["skills"])],
     )
+
+
+def is_skill(raw: str) -> bool:
+    return bool(raw) and not raw.startswith(BULLETS) and len(raw.split()) <= MAX_SKILL_WORDS and bool(normalize(raw))
 
 
 def explode_skills(df: pd.DataFrame) -> pd.DataFrame:
     rows = [
-        {"kind": kind, "name": name, "raw_skill": raw, "norm_skill": normalize(raw), "skill_slug": slugify(raw)}
-        for kind, name, cell in zip(df["kind"], df["name"], df["skills"])
+        {"kind": kind, "name": name, "lang": lang, "raw_skill": raw, "norm_skill": normalize(raw)}
+        for kind, name, lang, cell in zip(df["kind"], df["name"], df["lang"], df["skills"])
         for raw in (s.strip() for s in cell.split(","))
-        if raw and normalize(raw)
+        if is_skill(raw)
     ]
     return pd.DataFrame(rows).drop_duplicates(["kind", "name", "norm_skill"])
+
+
+def count_noise(df: pd.DataFrame) -> int:
+    return sum(1 for cell in df["skills"] for raw in (s.strip() for s in cell.split(",")) if raw and not is_skill(raw))
 
 
 def check(df: pd.DataFrame) -> None:
@@ -96,14 +112,17 @@ def check(df: pd.DataFrame) -> None:
 
 def main() -> None:
     raw = load()
-    courses = enrich(dedupe(raw))
-    check(courses)
+    detected = enrich(dedupe(raw))
+    check(detected)
+    courses = detected[detected["lang"].isin(LANGS)]
     skills = explode_skills(courses)
     CLEAN.mkdir(parents=True, exist_ok=True)
-    keep = ["kind", "name", "title", "url", "provider", "provider_slug", "level", "rating", "reviews", "duration", "category"]
+    keep = ["kind", "name", "lang", "title", "url", "provider", "provider_slug", "level", "rating", "reviews", "duration", "category"]
     courses[keep].to_csv(CLEAN / "courses.csv", index=False)
     skills.to_csv(CLEAN / "course_skill_raw.csv", index=False)
-    print(f"raw rows {len(raw):,} -> courses {len(courses):,}")
+    print(f"raw rows {len(raw):,} -> courses {len(detected):,} -> in {LANGS}: {len(courses):,}")
+    print(f"languages detected: {detected['lang'].value_counts().head(8).to_dict()}")
+    print(f"noise skill strings dropped: {count_noise(courses):,}")
     print(f"courses without skills: {(courses['skills'] == '').sum():,}")
     print(f"kinds: {courses['kind'].value_counts().to_dict()}")
     print(f"levels: {courses['level'].replace('', '(missing)').value_counts().to_dict()}")

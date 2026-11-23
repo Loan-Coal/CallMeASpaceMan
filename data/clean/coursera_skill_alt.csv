@@ -1,0 +1,345 @@
+skill_key,label,lang
+accounting,Accounting,en
+accounting,Contabilidad,es
+advertising-techniques,Advertising Techniques,en
+aerospace-engineering,Aerospace Engineering,en
+agroecology,Agroecology,en
+agroforestry,Agroforestry,en
+agronomy,Agronomy,en
+ajax,Ajax (Programming Language),en
+algebra,Algebra,en
+algorithms,Algorithms,en
+allergy-asthma,Allergy/asthma.,en
+animal-welfare,Animal welfare,en
+anthropology,Anthropology,en
+art-history,Art History,en
+asp-dot-net,asp.net,en
+assertiveness,Assertiveness,en
+asset-management,Asset Management,en
+astronomy,Astronomy,en
+augmented-reality,Augmented reality (AR),en
+azure-active-directory,Azure Active Directory(Azure AD),en
+bash-unix-shell,Bash,en
+biology,Biology,en
+biomarkers,Biomarkers,en
+biometrics,Biometrics,en
+biostatistics,Biostatistics,en
+biotechnology,Biotechnology,en
+blockchain,Blockchain,en
+blockchain,Blockchain (Database),en
+blockchain-platforms,Blockchain Platforms,en
+bootstrap,Bootstrap (Front-End Framework),en
+breathing-techniques,Breathing Techniques,en
+building-codes,Building Codes,en
+business-analysis,Business Analysis,en
+business-analytics,Business Analytics,en
+business-communication,Business Communication,en
+business-intelligence,Business Intelligence,en
+business-intelligence,Business Intelligence (BI),en
+business-law,Business Law,en
+c-plus-plus,C++ (Programming Language),en
+c-sharp,C Sharp (C#) (Programming Language),en
+c-sharp,C# programming,en
+cardiovascular-system,Cardiovascular system,en
+cartography,Cartography,en
+chef-tools-for-software-configuration-management,Chef,en
+chemistry,Chemistry,en
+cisco-ios,Cisco-IOS,en
+civil-engineering,Civil Engineering,en
+command-line-interface,Command line interface (CLI),en
+communication,Communication,en
+communication,Comunicación,es
+competition-economics,Competition (Economics),en
+competition-law,Competition Law,en
+computational-biology,Computational Biology,en
+computational-fluid-dynamics,Computational Fluid Dynamics (CFD),en
+computer-forensics,Computer Forensics,en
+computer-graphics,Computer Graphics (CG),en
+computer-programming,Computer Programming,en
+computer-science,Computer Science,en
+computer-vision,Computer Vision,en
+concurrency,Concurrency (Computer Science),en
+conflict-management,Conflict Management,en
+contract-law,Contract Law,en
+control-systems,Control systems,en
+corporate-social-responsibility,Corporate Social Responsibility,en
+corporate-sustainability,Corporate Sustainability,en
+creative-problem-solving,creative problem-solving,en
+crisis-intervention,Crisis Intervention,en
+crowdfunding,Crowdfunding,en
+cryptocurrency,Cryptocurrency,en
+customer-relationship-management,Customer Relationship Management (CRM),en
+customer-service,Customer Service,en
+cyber-security,Ciberseguridad,es
+cyber-security,Cybersécurité,fr
+dashboard,Dashboard (Business),en
+data-ethics,Data Ethics,en
+data-ethics,Éthique des données,fr
+data-informed-decision-making,data-informed decision making,en
+data-mining,Data Mining,en
+data-quality-assessment,Data Quality Assessment,en
+data-science,Data Science,en
+data-science,Ciencia de Datos,es
+data-storage,Data Storage,en
+data-visualization,Data Visualization (DataViz),en
+data-warehouse,Data Warehouse,en
+database,Database (DBMS),en
+database,Database (DBSM),en
+database-db-design,database (DB) design,en
+deep-learning,Deep Learning,en
+depreciation,Depreciation,en
+design-management,Design Management,en
+design-of-experiments,Design of Experiments (DOE),en
+design-thinking,Design Thinking,en
+design-thinking,Design-thinking,en
+devops,Devops,en
+dies,Matrices,en
+digital-image-processing,Digital Image Processing,fr
+digital-media,Digital Media,en
+digitization,Digitalización,es
+distributed-computing,Distributed Computing,en
+diversification-finance,Diversification (Finance),en
+diversity,Diversity (Business),en
+docker,Docker (Software),en
+domain-name-service,Système de noms de domaine (DNS),fr
+eclipse-integrated-development-environment-software,Eclipse (Software),en
+ecology,Ecology,en
+economics,Economics,en
+electrical-engineering,Electrical Engineering,en
+electronics,Electronics,en
+electronics,Electrónica,es
+embedded-systems,Embedded Systems,en
+emergency-medicine,Emergency Medicine,en
+energy,Energy,en
+entomology,Entomology,en
+entrepreneurship,Entrepreneurship,en
+entrepreneurship,Emprendimiento,es
+environmental-economics,Environmental Economics,en
+environmental-policy,Environmental Policy,en
+epidemiology,Epidemiology,en
+ethics,Ethics,en
+ethics,Ética,es
+exploratory-data-analysis,Exploratory Data Analysis (EDA),en
+extended-reality-xr,Extended Reality,en
+financial-analysis,Financial Analysis,en
+financial-engineering,Financial Engineering,en
+financial-management,Financial Management,en
+financial-markets,Financial Markets,en
+fluid-mechanics,Fluid Mechanics,en
+food-science,Food Science,en
+fraud-detection,Fraud Detection,en
+full-stack-development,Full-Stack Development,en
+fundamental-analysis,Fundamental Analysis,en
+game-theory,Game Theory,en
+gender-studies,Gender Studies,en
+generally-accepted-accounting-principles,Generally Accepted Accounting Principles (Gaap),en
+genetics,Genetics,en
+genomics,Genomics,en
+geographic-information-systems,Geographic Information Systems (GIS),en
+geography,Geography,en
+geology,Geology,en
+geometry,Geometry,en
+grammar,Grammar,en
+graphic-design,Graphic Design,en
+green-chemistry,Green Chemistry,en
+health-care-system,Sistema de Salud,es
+health-education,Health Education,en
+health-informatics,Health Informatics,en
+healthcare-administration,Healthcare Administration,en
+history,History,en
+human-computer-interaction,Human Computer Interaction (HCI),en
+human-computer-interaction,human computer interaction,en
+human-resource-management,Gestión de Recursos Humanos,es
+hydraulics,Hydraulics,en
+image-formation,Image Formation,en
+immunology,Immunology,en
+impact-investing,Impact Investing,fr
+infection-control,Infection Control,en
+information-extraction,Information Extraction,en
+intellectual-property-law,Intellectual Property Law,en
+interaction-statistics,Interaction,en
+international-law,International Law,en
+international-trade,International Trade,en
+internet-of-things,Internet Of Things (IOT),en
+java-computer-programming,Java Programming,en
+java-computer-programming,Java,en
+javascript,JavaScript (Programming Language),en
+jenkins-tools-for-software-configuration-management,Jenkins (Software),en
+journalism,Journalism,en
+julia,Julia (Programming Language),en
+k-means-clustering,K Means Clustering,en
+large-language-models,Large Language Models (LLM),en
+leadership-and-management,Leadership & Management,en
+lean-manufacturing,Lean Manufacturing,en
+lean-project-management,Lean Project Management,en
+legal-research,Legal Research,en
+legal-terminology,Legal Terminology,en
+linguistics,Linguistics,en
+linguistics,Linguistique,fr
+literature,Literature,en
+logic,Logic Programming,en
+logic,lógica,en
+logistics,Logistics,en
+long-short-term-memory-lstm,Long Short-Term Memory (ISTM),en
+machine-learning,Machine Learning,en
+machine-translation,Machine Translation,en
+macroeconomics,Macroeconomía,es
+management-consulting,Management Consulting,en
+manufacturing-processes,Manufacturing Processes,en
+marine-biology,Marine Biology,en
+market-analysis,Market Analysis,en
+market-economics,Market,en
+market-economics,Market(Economics),en
+market-research,Market Research,en
+marketing-analytics,Marketing Analytics,en
+marketing-management,Marketing Management,en
+marketing-mix,Marketing Mix,en
+mathematics,Mathematics,en
+matlab,Matlab,en
+mechanical-engineering,Mechanical Engineering,en
+mechanical-systems,Mechanical systems,en
+medical-terminology,Medical Terminology,en
+mergers-and-acquisitions,Mergers And Acquisitions (M&A),en
+microeconomics,Microeconomics,en
+microelectronics,Microelectronics,en
+midi-programming,MIDI,en
+migration,Migration,en
+mlops,MLOps (Machine Learning Operations),en
+mobile-marketing,Mobile Marketing,en
+model-based-system-engineering,Model-Based System Engineering,en
+molecular-biology,Molecular Biology,en
+motivate-employees,Motivate Employees,en
+musical-notation,Musical Notation,es
+nanotechnology,Nanotechnology,en
+natural-language-processing,Natural Language Processing,en
+neuroanatomy,Neuroanatomía,es
+neurology,Neurology,en
+neuroscience,Neuroscience,en
+neuroscience,Neurociencia,es
+nist-risk-management-framework-rmf,NIST Risk Management Framework (RMF),en
+nutrition,Nutrition,en
+operating-systems,Operating Systems,en
+operations-management,Operations Management,en
+oxidation,Oxidation,en
+paleontology,Paleontology,en
+palliative-care,Palliative Care,en
+parasitology,Parasitology,en
+pedagogy,Pedagogy,en
+pensamiento-critico,Pensamiento crítico.,es
+personal-development,Personal Development,en
+personal-development,Desarrollo personal,es
+personal-protective-equipment,personal protective equipment,fr
+personnel-management,Personnel Management,en
+perspective-taking,Perspective-Taking,en
+pharmacokinetics,Pharmacokinetics,en
+pharmacology,Pharmacology,en
+philosophy,Philosophy,en
+photography,Photography,en
+photovoltaic-systems,Photovoltaic (PV) Systems,en
+photovoltaics,Photovoltaics (PV),en
+physics,Physics,en
+plan,Plan,en
+policy-analysis,Policy Analysis,en
+political-science,Political Science,en
+politics,Politics,en
+postgresql,Postgresql,en
+power-and-energy-calculations,Power and Energy Calculations,en
+power-electronics,Power Electronics,en
+pricing-strategies,Pricing Strategies,en
+probability-theory,Probability Theory,en
+program-management,Program Management,en
+project-management,Project Management,en
+project-management,Gestión de proyectos,es
+project-management,Gestion de projets,fr
+psychiatric-disorders,Psychiatric Disorders,en
+psychiatry,Psychiatry,en
+psychological-concepts,Psychological Concepts,en
+psychology,Psychology,en
+public-health,Public Health,en
+public-health,Salud Pública,es
+public-relations,Public Relations,en
+python-computer-programming,Python Programming,en
+quantitative-analysis,Quantitative Analysis,en
+quantum-mechanics,Quantum Mechanics,en
+question-answering,question-answering,en
+r,R Programming,en
+radiology,Radiology,en
+react-web-framework,React,en
+react-web-framework,React (Javascript Library),en
+real-world,Real-World,en
+reforestation,Reforestation,en
+relational-database,Relational Database (RDBMS),en
+relationship-building,Relationship-Building,en
+relaxation-techniques,Relaxation Techniques,en
+renewable-energy,Renewable Energy,en
+reproductive-health,Reproductive Health,en
+research-design,Research Design,en
+rest-apis,"""Rest APIs""",en
+rhetoric,retórica,en
+risk-identification,Risk identification,en
+risk-management,Risk Management,en
+risk-management,Gestión de riesgos,es
+risk-management,Gestion des risques,fr
+robotics,Robotics,en
+rust-programming,Rust (Programming Language),en
+s-c187a5b470,"""مايكروسوفت وورد""",ar
+sampling,Sampling (Statistics),en
+sas-language,SAS Language,en
+scala,Scala Programming,en
+scratch-computer-programming,Scratch (Programming Language),en
+scrum,Scrum (Software Development),en
+search-engine-marketing,Search Engine Marketing (SEM),en
+search-engine-optimisation,Optimización de motores de búsqueda (SEO),es
+security-operations-center-soc,Security Operations Center (SOC),en
+selenium-software,Selenium (Software),en
+self-awareness,Self Awareness,en
+semantics,Semantics,en
+semiconductors,Semiconductors,en
+smart-contract,Smart Contract,en
+snowflake-data-warehouse,Snowflake (Data Warehouse),en
+social-emotional-learning,social-emotional learning,en
+social-entrepreneurship,Social Entrepreneurship,en
+social-justice,Social Justice,en
+social-media-management,Social Media Management,en
+social-network-analysis,Social Network Analysis,en
+sociology,Sociology,en
+software-metrics,Software Metrics,en
+solar-energy,Solar Energy,en
+spectroscopy,Spectroscopy,en
+sql-and-rdbms,SQL and RDBMS,en
+statistical-process-control,Statistical process control (SPC),en
+statistics,Statistics,en
+statistics,Estadística,es
+strategic-planning,Strategic Planning,en
+strategic-planning,Planificación estratégica,es
+surgery,Surgery,en
+sustainability,"""Sustainability",en
+sustainable-development-goals,Sustainable Development Goals,en
+sustainable-development-goals,Objetivos de desarrollo sostenible (ODS),es
+swift-computer-programming,Swift Programming,en
+swift-computer-programming,Swift (Programming Language),en
+systems-development-life-cycle,Systems Development Life Cycle,en
+systems-thinking,Systems Thinking,en
+team-building,Team Building,en
+thermodynamics,Thermodynamics,en
+toxicology,Toxicology,en
+troubleshooting,Troubleshooting (Problem Solving),en
+typescript,Typescript,en
+typography,Typography,en
+unity-digital-game-creation-systems,Unity,en
+unity-digital-game-creation-systems,Unity (User Interface),en
+unreal-engine,Unreal Engine (User Interface),en
+urban-planning,Urban Planning,en
+user-interface-design-ui-design,User Interface design (UI Design),en
+user-interface-design-ui-design,User Interface (UI) Design,en
+valuation-finance,Valuation,en
+video-game-development,Video-game Development,en
+virtual-reality,Virtual reality (VR),en
+virtual-reality,Virtual Reality,en
+visual-basic,Visual Basic (VB),en
+visualization,Visualization (Computer Graphics),en
+warehouse-operations,Warehouse Operations,en
+web-analytics,Web Analytics,en
+web-programming,Web,en
+wind-energy,Wind Energy,en
+wordpress,Wordpress,en
