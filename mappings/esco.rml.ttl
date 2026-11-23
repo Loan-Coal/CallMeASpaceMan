@@ -1,0 +1,148 @@
+# =====================================================================================
+#  RML mapping — ESCO (JSON, ql:JSONPath) -> CMAS graph
+#  Input: data/clean/esco_mapped.json, produced by preprocess/run_all.py from ESCO's JSON-LD dump
+#  read as PLAIN JSON (never as RDF). Arrays are flat {key, ...} records, one per triple pattern,
+#  because JSONPath cannot go back up to a parent object (no "../" in Jayway JSONPath).
+#
+#  Design notes
+#  - All IRIs are ours. ESCO's own ids are exposed by <#EscoSkill> only as a JOIN KEY for
+#    coursera.rml.ttl (Coursera narrower skill -> ESCO skill); they are never output.
+#  - ESCO's group tree is kept (granularity): skill > group > group ... > our area.
+# =====================================================================================
+
+@base <https://w3id.org/callmeaspaceman/mapping/esco> .
+@prefix rr:     <http://www.w3.org/ns/r2rml#> .
+@prefix rml:    <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:     <http://semweb.mmlab.be/ns/ql#> .
+@prefix cmas:   <https://w3id.org/callmeaspaceman/def#> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+
+# ------------------------------------------------------------------------- skills
+# Also the PARENT of the cross-source join in coursera.rml.ttl: it exposes the ESCO id (join key, "id")
+# and our IRI (its subject, used as the object of the child's triple).
+<#EscoSkill>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.skills[*]" ] ;
+    rr:subjectMap [
+        rr:template "https://w3id.org/callmeaspaceman/id/skill/{key}" ;
+        rr:class cmas:Skill ] ;
+    rr:predicateObjectMap [ rr:predicate skos:inScheme ;
+        rr:object <https://w3id.org/callmeaspaceman/id/scheme/skills> ] ;
+    rr:predicateObjectMap [ rr:predicate dct:source ;
+        rr:object <https://w3id.org/callmeaspaceman/id/source/esco> ] .
+
+# Labels in en / fr / es / ar: one record per label, language read from the data.
+<#EscoSkillPrefLabel>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.skillPrefLabels[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "value" ; rml:languageMap [ rml:reference "lang" ] ] ] .
+
+<#EscoSkillAltLabel>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.skillAltLabels[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:altLabel ;
+        rr:objectMap [ rml:reference "value" ; rml:languageMap [ rml:reference "lang" ] ] ] .
+
+# skill -> skill (e.g. "Python (computer programming)" > "computer programming")
+<#EscoSkillBroaderSkill>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.skillBroaderSkill[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:broader ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{broader}" ] ] .
+
+# skill -> group (separate array: the target IRI pattern differs, and a template would encode a "/")
+<#EscoSkillBroaderGroup>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.skillBroaderGroup[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:broader ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill-group/{broader}" ] ] .
+
+# ------------------------------------------------------------------------- skill groups (ESCO's tree)
+<#SkillGroup>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.groups[*]" ] ;
+    rr:subjectMap [
+        rr:template "https://w3id.org/callmeaspaceman/id/skill-group/{key}" ;
+        rr:class cmas:SkillGroup ] ;
+    rr:predicateObjectMap [ rr:predicate skos:notation ; rr:objectMap [ rml:reference "code" ] ] ;
+    rr:predicateObjectMap [ rr:predicate skos:inScheme ;
+        rr:object <https://w3id.org/callmeaspaceman/id/scheme/skills> ] ;
+    rr:predicateObjectMap [ rr:predicate dct:source ;
+        rr:object <https://w3id.org/callmeaspaceman/id/source/esco> ] .
+
+<#SkillGroupPrefLabel>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.groupPrefLabels[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill-group/{key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "value" ; rml:languageMap [ rml:reference "lang" ] ] ] .
+
+<#SkillGroupAltLabel>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.groupAltLabels[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill-group/{key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:altLabel ;
+        rr:objectMap [ rml:reference "value" ; rml:languageMap [ rml:reference "lang" ] ] ] .
+
+<#SkillGroupBroader>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.groupBroader[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill-group/{key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:broader ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill-group/{broader}" ] ] .
+
+# Where the two structures meet: a crosswalk row puts an ESCO group under one of our (Coursera) areas.
+<#SkillGroupInArea>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.groupAreas[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill-group/{key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:broader ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/area/{area}" ] ] .
+
+# ------------------------------------------------------------------------- jobs
+<#Job>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.jobs[*]" ] ;
+    rr:subjectMap [
+        rr:template "https://w3id.org/callmeaspaceman/id/job/{key}" ;
+        rr:class cmas:Job ] ;
+    rr:predicateObjectMap [ rr:predicate dct:source ;
+        rr:object <https://w3id.org/callmeaspaceman/id/source/esco> ] .
+
+<#JobPrefLabel>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.jobPrefLabels[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/job/{key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "value" ; rml:languageMap [ rml:reference "lang" ] ] ] .
+
+<#JobAltLabel>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.jobAltLabels[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/job/{key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:altLabel ;
+        rr:objectMap [ rml:reference "value" ; rml:languageMap [ rml:reference "lang" ] ] ] .
+
+# ------------------------------------------------------------------------- requirements
+# Plain templates: the skill key was resolved in pre-processing. An RML join (child skill_id ->
+# parent <#EscoSkill> id) gave correct links but took ~30 s per 1,000 rows (RMLMapper compares every
+# child with every parent: 126k x 13,939) -> ~1 h. The join is kept where it is cheap: coursera.rml.ttl.
+<#EssentialRequirement>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.essential[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/job/{job}" ] ;
+    rr:predicateObjectMap [ rr:predicate cmas:requiresEssentialSkill ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{skill}" ] ] .
+
+<#OptionalRequirement>
+    rml:logicalSource [ rml:source "data/clean/esco_mapped.json" ;
+        rml:referenceFormulation ql:JSONPath ; rml:iterator "$.optional[*]" ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/job/{job}" ] ;
+    rr:predicateObjectMap [ rr:predicate cmas:requiresOptionalSkill ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{skill}" ] ] .

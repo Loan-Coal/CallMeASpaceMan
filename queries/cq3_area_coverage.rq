@@ -1,0 +1,39 @@
+# CQ3 — INTEGRATION OVERVIEW PER AREA
+# "In each skill area, how many skills do jobs require as essential, how many do courses teach,
+#  how many required skills are covered by at least one course, and how many skills do both
+#  sources know (merged)?"
+#
+# Why interesting: a whole-graph view of the integration rather than one job. It climbs the full
+# thesaurus (skill > groups > area, skos:broader+) where ESCO's tree and Coursera's categories meet
+# (area_crosswalk.csv), and uses provenance (dct:source on both sources = a merged skill).
+# A skill can count in two areas (polyhierarchy), so per-area numbers do not sum to the total.
+# Graph parts: areas, full hierarchy, requirements, cmas:teaches, dct:source.
+
+PREFIX cmas:   <https://w3id.org/callmeaspaceman/def#>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX dct:    <http://purl.org/dc/terms/>
+PREFIX source: <https://w3id.org/callmeaspaceman/id/source/>
+
+SELECT ?area ?required ?taught ?requiredAndCovered
+       (ROUND(100 * ?requiredAndCovered / ?required) AS ?coveragePct)
+       ?mergedSkills
+WHERE {
+  ?a a cmas:SkillArea ; skos:prefLabel ?area .
+  { SELECT ?a (COUNT(DISTINCT ?s) AS ?required)
+    WHERE { ?job cmas:requiresEssentialSkill ?s . ?s skos:broader+ ?a . ?a a cmas:SkillArea . }
+    GROUP BY ?a }
+  { SELECT ?a (COUNT(DISTINCT ?s) AS ?taught)
+    WHERE { ?course cmas:teaches ?s . ?s skos:broader+ ?a . ?a a cmas:SkillArea . }
+    GROUP BY ?a }
+  OPTIONAL {
+    { SELECT ?a (COUNT(DISTINCT ?s) AS ?requiredAndCovered)
+      WHERE { ?job cmas:requiresEssentialSkill ?s .
+              ?course cmas:teaches ?t . ?t skos:broader* ?s .
+              ?s skos:broader+ ?a . ?a a cmas:SkillArea . }
+      GROUP BY ?a } }
+  OPTIONAL {
+    { SELECT ?a (COUNT(DISTINCT ?s) AS ?mergedSkills)
+      WHERE { ?s dct:source source:coursera , source:esco ; skos:broader+ ?a . ?a a cmas:SkillArea . }
+      GROUP BY ?a } }
+}
+ORDER BY DESC(?coveragePct)

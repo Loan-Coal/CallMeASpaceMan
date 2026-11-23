@@ -1,0 +1,135 @@
+# =====================================================================================
+#  RML mapping — Coursera (CSV, ql:CSV) -> CMAS graph
+#  Input: data/clean/*.csv produced by preprocess/run_all.py (paths relative to the repo root).
+#  Legacy RML namespaces (as in the course). @base is REQUIRED by RMLMapper 8 for <#...> names.
+#
+#  Design notes
+#  - Every IRI is OURS (https://w3id.org/callmeaspaceman/id/...). Skills use the key computed by the
+#    pre-processing: a skill known to ESCO too gets the SAME key in esco.rml.ttl, so the two mappings
+#    produce the same node -> the graphs merge by construction. One cross-source join remains (bottom).
+#  - Empty CSV cells produce no triple (verified): missing rating/level simply do not appear.
+#  - Labels carry their language FROM THE DATA (rml:languageMap), not a constant @en.
+# =====================================================================================
+
+@base <https://w3id.org/callmeaspaceman/mapping/coursera> .
+@prefix rr:     <http://www.w3.org/ns/r2rml#> .
+@prefix rml:    <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:     <http://semweb.mmlab.be/ns/ql#> .
+@prefix cmas:   <https://w3id.org/callmeaspaceman/def#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix schema: <http://schema.org/> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+# ------------------------------------------------------------------------- courses
+# One row per course (deduplicated by URL). Subject key = {kind}/{name}: the same name exists under
+# two kinds, so the name alone would merge two different offerings.
+<#Course>
+    rml:logicalSource [ rml:source "data/clean/courses.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [
+        rr:template "https://w3id.org/callmeaspaceman/id/course/{kind}/{name}" ;
+        rr:class cmas:Course ] ;
+    # title, tagged with the course's detected language (en / fr / es / zh / ar)
+    rr:predicateObjectMap [ rr:predicate rdfs:label ;
+        rr:objectMap [ rml:reference "title" ; rml:languageMap [ rml:reference "lang" ] ] ] ;
+    # the Coursera page: a resource, not a string
+    rr:predicateObjectMap [ rr:predicate schema:url ;
+        rr:objectMap [ rml:reference "url" ; rr:termType rr:IRI ] ] ;
+    # code lists -> IRIs defined in ontology/cmas.ttl (queryable, shared, labelled once)
+    rr:predicateObjectMap [ rr:predicate cmas:kind ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/kind/{kind}" ] ] ;
+    rr:predicateObjectMap [ rr:predicate cmas:level ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/level/{level}" ] ] ;
+    rr:predicateObjectMap [ rr:predicate cmas:offeredBy ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/provider/{provider_slug}" ] ] ;
+    # typed literals: numbers and durations are comparable/aggregatable in SPARQL
+    rr:predicateObjectMap [ rr:predicate cmas:rating ;
+        rr:objectMap [ rml:reference "rating" ; rr:datatype xsd:decimal ] ] ;
+    rr:predicateObjectMap [ rr:predicate cmas:reviewCount ;
+        rr:objectMap [ rml:reference "reviews" ; rr:datatype xsd:integer ] ] ;
+    rr:predicateObjectMap [ rr:predicate cmas:duration ;
+        rr:objectMap [ rml:reference "duration" ; rr:datatype xsd:duration ] ] ;
+    rr:predicateObjectMap [ rr:predicate cmas:language ;
+        rr:objectMap [ rml:reference "lang" ; rr:datatype xsd:language ] ] ;
+    # provenance: which source said this
+    rr:predicateObjectMap [ rr:predicate dct:source ;
+        rr:object <https://w3id.org/callmeaspaceman/id/source/coursera> ] .
+
+# Providers: same file, different subject (one node per provider, repeated rows collapse in RDF).
+<#Provider>
+    rml:logicalSource [ rml:source "data/clean/courses.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [
+        rr:template "https://w3id.org/callmeaspaceman/id/provider/{provider_slug}" ;
+        rr:class cmas:Provider ] ;
+    rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "provider" ] ] .
+
+# A course can be listed under several Coursera categories (long table built by the pre-processing,
+# because RML cannot split a multi-valued cell without FnO).
+<#CourseArea>
+    rml:logicalSource [ rml:source "data/clean/course_area.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/course/{kind}/{name}" ] ;
+    rr:predicateObjectMap [ rr:predicate cmas:inArea ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/area/{area_key}" ] ] .
+
+# Course -> skill. skill_key is the thesaurus key: for "Project Management" it is "project-management",
+# the same key esco.rml.ttl gives ESCO's "project management" -> one node.
+<#Teaches>
+    rml:logicalSource [ rml:source "data/clean/course_skill.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/course/{kind}/{name}" ] ;
+    rr:predicateObjectMap [ rr:predicate cmas:teaches ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{skill_key}" ] ] .
+
+# ------------------------------------------------------------------------- thesaurus: areas
+# Our 10 areas = top concepts of the skill thesaurus (named after Coursera's categories).
+<#Area>
+    rml:logicalSource [ rml:source "data/clean/areas.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [
+        rr:template "https://w3id.org/callmeaspaceman/id/area/{area_key}" ;
+        rr:class cmas:SkillArea ] ;
+    rr:predicateObjectMap [ rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "label" ; rr:language "en" ] ] ;
+    rr:predicateObjectMap [ rr:predicate skos:topConceptOf, skos:inScheme ;   # 2 predicates x 1 object
+        rr:object <https://w3id.org/callmeaspaceman/id/scheme/skills> ] .
+
+# ------------------------------------------------------------------------- thesaurus: skills seen in Coursera
+<#CourseraSkill>
+    rml:logicalSource [ rml:source "data/clean/coursera_skill.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [
+        rr:template "https://w3id.org/callmeaspaceman/id/skill/{skill_key}" ;
+        rr:class cmas:Skill ] ;
+    rr:predicateObjectMap [ rr:predicate skos:inScheme ;
+        rr:object <https://w3id.org/callmeaspaceman/id/scheme/skills> ] ;
+    rr:predicateObjectMap [ rr:predicate dct:source ;
+        rr:object <https://w3id.org/callmeaspaceman/id/source/coursera> ] .
+
+# prefLabels only where ESCO has none in that language (decided in pre-processing: <=1 pref per language)
+<#CourseraSkillPrefLabel>
+    rml:logicalSource [ rml:source "data/clean/coursera_skill_pref.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{skill_key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "label" ; rml:languageMap [ rml:reference "lang" ] ] ] .
+
+<#CourseraSkillAltLabel>
+    rml:logicalSource [ rml:source "data/clean/coursera_skill_alt.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{skill_key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:altLabel ;
+        rr:objectMap [ rml:reference "label" ; rml:languageMap [ rml:reference "lang" ] ] ] .
+
+# Coarse source -> coarse parent: a Coursera skill sits under the majority category of its courses.
+<#CourseraSkillInArea>
+    rml:logicalSource [ rml:source "data/clean/coursera_skill_area.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{skill_key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:broader ;
+        rr:objectMap [ rr:template "https://w3id.org/callmeaspaceman/id/area/{area_key}" ] ] .
+
+# A Coursera skill equal to an ESCO ALT label (e.g. "Scrum") is narrower than that ESCO skill.
+# CROSS-SOURCE RML JOIN (CSV child <-> JSON parent): the CSV only knows the ESCO-internal id of the broader
+# skill; the parent triples map <#EscoSkill> (in esco.rml.ttl, same RMLMapper run) finds the record with
+# that id and its SUBJECT (our skill IRI) becomes the object. 220 rows: cheap (a few seconds).
+<#CourseraSkillNarrower>
+    rml:logicalSource [ rml:source "data/clean/coursera_skill_broader.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "https://w3id.org/callmeaspaceman/id/skill/{skill_key}" ] ;
+    rr:predicateObjectMap [ rr:predicate skos:broader ;
+        rr:objectMap [ rr:parentTriplesMap <https://w3id.org/callmeaspaceman/mapping/esco#EscoSkill> ;
+            rr:joinCondition [ rr:child "broader_id" ; rr:parent "id" ] ] ] .

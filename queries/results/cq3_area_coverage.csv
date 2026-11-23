@@ -1,0 +1,11 @@
+area,required,taught,requiredAndCovered,coveragePct,mergedSkills
+Computer Science,205,1197,78,38,79
+Arts and Humanities,229,298,42,18,33
+Math and Logic,140,415,22,16,20
+Information Technology,753,1161,106,14,76
+Data Science,659,1182,50,8,44
+Business,2223,1252,110,5,81
+Health,1480,973,72,5,57
+Physical Science and Engineering,4015,858,111,3,89
+Social Sciences,2287,785,63,3,48
+Personal Development,3689,1084,57,2,41

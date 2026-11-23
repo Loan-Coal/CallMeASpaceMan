@@ -3,3 +3,4 @@ rapidfuzz>=3.9
 rdflib>=7.0
 SPARQLWrapper>=2.0
 langdetect>=1.0.9
+pyoxigraph>=0.4

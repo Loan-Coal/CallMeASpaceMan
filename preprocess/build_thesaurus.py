@@ -13,7 +13,8 @@ same way, so a skill known to both ends up as ONE node in the graph, carrying la
 Matching uses ESCO labels in every thesaurus language (a Spanish Coursera skill can match ESCO's Spanish label).
 Labels: multilingual, one skos:prefLabel per language (see labels.py). Separate pref/alt files, so RML can
 never emit two prefLabels for one concept and language (SKOS integrity rule).
-The ESCO-internal ids stay in the intermediate JSON only: the RML join turns them into our IRIs.
+ESCO-internal ids stay in the intermediate files only: the RML join (Coursera narrower skill -> ESCO skill)
+turns them into our IRIs; they are never output.
 """
 
 from __future__ import annotations
@@ -84,7 +85,8 @@ def resolve_coursera(raw: pd.DataFrame, skills: list[dict], esco_key: dict[str, 
     spelling = raw.groupby("norm_skill")["raw_skill"].agg(lambda s: Counter(s).most_common(1)[0][0])
     own_key = unique_keys(own, [spelling[n] for n in own], taken=set(esco_key.values()))
     key_of = merged | own_key
-    broader = pd.DataFrame([{"skill_key": own_key[n], "broader_key": esco_key[uri]}
+    # broader_id = ESCO-internal id: resolved to our IRI by the RML join in coursera.rml.ttl (CSV <-> JSON)
+    broader = pd.DataFrame([{"skill_key": own_key[n], "broader_id": local_id(uri)}
                             for n, (uri, kind) in results.items() if kind == "alt"])
     out = raw.assign(skill_key=raw["norm_skill"].map(key_of))
     return out, broader, Counter(kind for _, kind in results.values())
@@ -106,7 +108,9 @@ def esco_json(esco: dict, esco_key: dict[str, str], crosswalk: dict[str, str]) -
     job_pref, job_alt = esco_label_rows(esco["occupations"], jobs_key)
 
     def reqs(kind: str) -> list[dict]:
-        return [{"job": jobs_key[o["uri"]], "skill_id": local_id(u)} for o in esco["occupations"] for u in o[kind]]
+        # skill key resolved HERE, not by an RML join: measured 30 s per 1,000 rows (nested loop over
+        # 13,939 skills) -> ~1 h for 126k requirements. See PROJECT.md iteration log #10.
+        return [{"job": jobs_key[o["uri"]], "skill": esco_key[u]} for o in esco["occupations"] for u in o[kind]]
 
     return {"skills": skills, "skillPrefLabels": skill_pref, "skillAltLabels": skill_alt,
             "groups": groups, "groupPrefLabels": group_pref, "groupAltLabels": group_alt,

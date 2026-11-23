@@ -172,7 +172,42 @@ Check each off once I can explain it without notes.
 - **23/11 — Noise:** 502 "skills" that were whole bullet-point sentences were dropped (> 6 words or bullet start).
 - **23/11 — data/clean/ is tracked in git** (so the mappings run without re-running Python). JSON written compact, so each file stays < 50 MB.
 - **Current numbers:** 20,141 thesaurus skills (ESCO 13,939 · Coursera 6,487 · merged 285), 10 areas, 3,039 jobs, 126,051 job→skill requirements, 5,930 courses.
+- **24/11 — Granularity (professor's rule): keep the most precise structure, hang the coarse one on its upper nodes.** ESCO's group tree is kept as our `cmas:SkillGroup` concepts (638 groups, 6,460 skill→skill and 13,723 skill→group links), and our 10 areas (Coursera's categories, the coarse structure) sit on top of it via the crosswalk. Chain: area > group > sub-group > skill > narrower Coursera skill. A crosswalk row on a child group (S5.1) adds a second parent (polyhierarchy).
+- **24/11 — RML join only where it is cheap.** The join from job requirements to ESCO skills gave correct links but took 30 s per 1,000 rows (RMLMapper compares every child with all 13,939 parents), about 1 h for 126k. So requirements are resolved in Python and mapped with a template. The join is kept for the 220 Coursera-narrower links: CSV child → JSON parent across the two mapping files, a few seconds. Full build: 28 s.
+- **24/11 — SPARQL engines:** `scripts/build.py` runs the gold queries with pyoxigraph (fast, standard SPARQL 1.1). They were cross-checked with Corese (`tools/corese-command.jar`, the teacher's engine): identical results. Screenshots: Corese GUI.
 
-## 6. Open questions for the teacher
+## 6. Iteration log (data → schema → check → mismatch → revise)
+
+Each round started from a *measured* mismatch (a count, a sample check or a failed assertion), not a guess. Most fixes landed in pre-processing or the target model, not in the RML: the mappings stay declarative and simple, and the data-dependent logic lives in tested Python.
+
+| # | Trigger (measured) | Change to schema / mapping design | Impact |
+|---|---|---|---|
+| 1 | ESCO = 656 MB JSON-LD, 30 languages, SKOS-XL labels | Read as plain JSON; Python extraction → JSONPath mapping | 2 formats; 656 → 49 MB; ESCO's RDF unused |
+| 2 | ESCO IRIs as the backbone = ESCO-centric (design review) | Own IRIs + own ontology, no links to ESCO | The integration is ours |
+| 3 | Fuzzy match to ESCO groups ≈ 9/20 correct (checkpoint sample) | Fuzzy dropped; no closeMatch link type | No wrong links; a negative result |
+| 4 | Top unmatched skills: "Python Programming", "Database (DBMS)" | Normalization: drop `(…)`, trailing " programming" | Coverage of skill mentions 18.6 → 21.4% |
+| 5 | 8,370 rows / 6,093 URLs; 1,199 non-`/learn/` URLs (fail-fast check) | Dedupe by URL; key `{kind}/{name}`; `cmas:kind` | Unique course IRIs |
+| 6 | "Data Analysis" → statistics, "Bash" → computer programming (spot check) | Alt-label match = own concept + `skos:broader` | 220 narrower links, no false identities |
+| 7 | 18% of courses not in English; short English titles misdetected | Multilingual thesaurus; `rml:languageMap`; pref/alt files | es/fr/ar merge with ESCO (269 → 314 pref matches) |
+| 8 | Keys `x-147` / `computer` / `-2`; rating 0 without reviews; 502 bullet-point sentences | Punctuation-insensitive normalization; label slugs + hashed keys; rating → missing; noise filter | Clean IRIs, honest averages |
+| 9 | ESCO's 4-level tree flattened into 10 areas (granularity rule) | Keep ESCO groups + skill→skill links; areas on top groups; `cmas:SkillGroup` | area > group > skill > narrower Coursera skill |
+| 10 | RML join: 30 s / 1,000 rows (≈ 1 h for 126k) | Requirements resolved in Python; join kept for the 220 cross-source links | Build 28 s; join still demonstrated |
+| 11 | UK vs US spelling suspected ("visualisation") | Measured: +4 merged skills only → rule **not** added | Negative result; ESCO alt labels already cover it |
+| 12 | CQ1 v1: every course tied at 1 essential skill; CQ2 v1: 99 s | CQ1 scores essential×2 + optional×1, job = data analyst; CQ2 split into two subqueries | Meaningful ranking; CQ2 < 1 s |
+| 13 | Build checks (8): example ⊆ graph, SKOS rules, join, counts | All PASS; Corese = pyoxigraph results | Loop closed |
+
+## 7. Ontology — the parts most likely to be revisited or challenged
+
+1. **Skills are SKOS concepts, not OWL classes.** A course teaches *a thing*; synonyms and polyhierarchy come for free. Cost: no inference along the hierarchy, so the queries use `skos:broader*`.
+2. **Identity = equal normalized pref label** (the merge rule). Risk: homonyms across sources ("R", "communication").
+3. **Alt-label match = narrower.** A heuristic: some of ESCO's alt labels are true synonyms, so a few of these links should really be merges.
+4. **Areas = Coursera categories + hand-made crosswalk** (`preprocess/area_crosswalk.csv`). Rows marked REVIEW are judgment calls; this is where the two structures meet.
+5. **Own properties** (`cmas:rating`, `cmas:duration`) **instead of** `schema:aggregateRating` / `schema:timeRequired`. Only the classes are aligned to Schema.org; `rdfs:subPropertyOf` alignments could be added.
+6. **Essential/optional as two subproperties** of `cmas:requiresSkill`, not a requirement node: simple to query, but nothing can be said about the relation itself.
+7. **IRI keys = slugs of labels**: readable, but they change if a label changes.
+8. **Provenance = `dct:source` per node**, not named graphs: you can't tell which triple came from which source.
+9. **`rdfs:label` for courses, `skos:prefLabel` for skills and jobs**: consistent with SKOS, but a mixed convention.
+
+## 8. Open questions for the teacher
 
 - (none yet)
