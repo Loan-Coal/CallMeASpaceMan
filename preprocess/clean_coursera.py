@@ -9,6 +9,8 @@ Difficulties addressed (each one is a report line):
    (RML cannot split a cell without FnO).
 4. Duration in hours as a float           -> ISO 8601 duration "PT20H" (Schema.org timeRequired expects a Duration).
 5. Level "Beginner level"                 -> code "beginner" (used in the level IRI).
+9. Rating "0.0" with 0 reviews             -> missing: a course nobody rated is not rated 0/5
+   (it would drag every average down).
 7. Courses in many languages (langdetect on title + description) -> keep the 5 thesaurus languages
    (langs.py), drop the rest; each course keeps its language code (it tags its skill labels).
 8. Bullet-point sentences scraped into the skills column ("•	Practice navigating ...") -> dropped
@@ -78,6 +80,7 @@ def enrich(df: pd.DataFrame) -> pd.DataFrame:
         name=parts["name"],
         level=df["level_raw"].str.lower().str.removesuffix(" level"),
         duration=df["hours"].map(iso_duration),
+        rating=df["rating"].where(pd.to_numeric(df["reviews"], errors="coerce").fillna(0) > 0, ""),
         provider_slug=df["provider"].map(lambda p: slugify(p) if p else ""),
         lang=[detect_lang(t, d, s) for t, d, s in zip(df["title"], df["learn"], df["skills"])],
     )
