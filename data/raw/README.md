@@ -11,4 +11,3 @@ The scripts read the archives directly (no manual unzip needed).
 - https://esco.ec.europa.eu/en/use-esco/download
 - Version **v1.2.1** · Content: **classification** · Format: **JSON-LD** (one 656 MB file, all languages).
 - We read it as plain JSON (format diversity: Coursera = CSV, ESCO = JSON); our RML builds our own model from it.
-- The ESCO ontology (`model/esco-model.rdf`) is kept in the repo as a reading reference.

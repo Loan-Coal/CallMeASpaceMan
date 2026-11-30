@@ -1,18 +1,16 @@
-"""Step C — measure how Coursera skills align with ESCO (the decision gate). REPORT ONLY: writes nothing.
+"""Matching gate: measure how Coursera skills align with ESCO. REPORT ONLY: writes nothing.
 
-Gate result (23/11): exact kept (21.4% of mentions, ~19/20 correct); fuzzy-to-groups REJECTED (~9/20 correct).
-The numbers printed here go into the report; the actual merge is done by build_thesaurus.py.
+Result (23/11): exact match kept (21.4% of mentions, ~19/20 correct in a 20-pair sample);
+fuzzy match to ESCO skill groups rejected (~9/20 correct). These numbers go into the report.
+The actual merge (pref label = same concept, alt label = narrower) is done by build_thesaurus.py.
 
 Usage:  .venv/Scripts/python preprocess/match_skills.py [--threshold 90]
 
-Matching policy ("precision grows with specificity"):
-- exact   : normalized Coursera skill == normalized ESCO skill pref/alt label  -> link to the specific ESCO skill.
-            (In the RDF this link is produced by the RML join J2, not by this script;
-             the count printed here is the oracle the join must reproduce.)
-- group   : otherwise, fuzzy match (rapidfuzz WRatio >= threshold) against ESCO *skill-group* labels
-            -> a weak "same area" link. A wrong guess on a broad group costs little.
-- none    : kept as our own skill concept.
-Prints coverage + random sample pairs to check by hand.
+Tiers measured:
+- exact : normalized Coursera skill == normalized ESCO skill pref/alt label.
+- group : otherwise, rapidfuzz WRatio >= threshold against ESCO skill-group labels (rejected tier).
+- none  : no match; the skill stays its own concept.
+Prints coverage and random sample pairs to check by hand.
 """
 
 from __future__ import annotations
@@ -74,7 +72,7 @@ def report(cs: pd.DataFrame, labels: dict) -> None:
     print(f"courses with >=1 exact ESCO skill: {len(exact_courses):,}; with >=1 exact-or-group: {len(linked):,}")
     ambiguous = distinct[distinct["exact_uris"].str.contains(" ")]
     print(f"distinct skills matching >1 ESCO skill (ambiguous): {len(ambiguous):,}")
-    print(f"J2 oracle — expected exact links (course, ESCO skill): {cs['exact_uris'].str.split().str.len().fillna(0).sum():,.0f}")
+    print(f"expected exact links (course, ESCO skill): {cs['exact_uris'].str.split().str.len().fillna(0).sum():,.0f}")
     print("\ntop 15 unmatched:", cs[cs["match"] == "none"]["raw_skill"].value_counts().head(15).to_dict())
     for kind in ("exact", "group"):
         sample = distinct[distinct["match"] == kind].sample(min(SAMPLE, (distinct["match"] == kind).sum()), random_state=SEED)

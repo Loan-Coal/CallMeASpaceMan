@@ -87,43 +87,35 @@ Earlier ideas (not decided):
 
 Questions to think about: Which topic actually interests me? Which one has a clean join key? Which one gives interesting modeling work (code lists, hierarchies, links)?
 
-### D2. Concrete sources and access method — `OPEN`
-Exact datasets, URLs, formats, licenses, size. Dump or API? Do I subset the data, and how?
-To check: do they really exist and download? Are they independent? How many rows? What encoding and delimiter?
+### D2. Concrete sources and access method — `DECIDED`
+Coursera: Kaggle `elvinrustam/coursera-dataset`, clean CSV, local dump. ESCO: v1.2.1 JSON-LD dump read as plain JSON. See §5, 23/11.
 
-### D3. Join strategy — `OPEN`
-- Join key: an identifier, a name (fuzzy), coordinates?
-- Mechanism: (a) both mappings generate the **same IRI** for the shared entity, so the graphs merge "by construction"; or (b) an explicit RML join (`rr:parentTriplesMap` + `rr:joinCondition`); or (c) linking after the fact (`owl:sameAs`).
-- To learn: the trade-offs (performance, robustness, what happens when keys don't match).
+### D3. Join strategy — `DECIDED`
+Same IRI by construction: skills merged on their normalized pref label get one key. Alt-label matches become `skos:broader` links through an RML join (220 rows). See §5, 23/11 and 24/11.
 
-### D4. Pre-processing — `OPEN`
-What cleaning does each source need, and why? Tool (Python/pandas?). What belongs in pre-processing and what belongs in the mapping (FnO functions)?
-To learn: where transformation logic *should* live (slides 26–28: SQL query vs. coined URIs + `owl:sameAs` vs. FnO vs. pre-processing).
+### D4. Pre-processing — `DECIDED`
+Python (pandas) in `preprocess/`, no FnO. See §5, 23/11, and §6.
 
-### D5. Vocabularies / ontologies — `OPEN`
-Which existing vocabularies (Schema.org, the INSEE geo ontology, SKOS, Wikidata/DBpedia, LOV, ...)? When is it justified to invent a term?
-To learn: how to read an ontology's documentation (domain, range, the "concept in scheme" style of range seen with NORIA-O).
+### D5. Vocabularies / ontologies — `DECIDED`
+Our own small ontology (`cmas:`) + a SKOS thesaurus; Schema.org alignment on classes only; reused `rdfs:label`, `dct:source`, `schema:url`. See §5 (MODEL v2) and §7.
 
-### D6. IRI naming strategy — `OPEN`
-Base namespace, pattern per entity type, separating instances from vocabulary, stability and uniqueness of keys.
-To learn: what makes a good IRI, and why "make URIs rather than literals".
+### D6. IRI naming strategy — `DECIDED`
+`https://w3id.org/callmeaspaceman/def#` for the vocabulary, `…/id/{type}/{key}` for instances; keys = label slugs (hashed when needed); courses keyed `{kind}/{name}`. See §6, round 8.
 
-### D7. Target RDF example — `OPEN`
-Hand-written Turtle for 1–2 records of each source, written **before** the mapping. It doubles as the test oracle for the mapping output.
+### D7. Target RDF example — `DECIDED`
+`model/example.ttl`; the build checks that all of it is in the graph.
 
-### D8. RML mapping design — `OPEN`
-Triples maps per entity, logical sources, iterators (JSONPath/XPath), templates vs. references vs. constants, datatypes, language tags, joins.
-Decide: legacy RML namespaces (`rml: <http://semweb.mmlab.be/ns/rml#>`, `ql:`, as in the slides) vs. RML2. Default: legacy, consistent with the course.
+### D8. RML mapping design — `DECIDED`
+Legacy RML, 2 mapping files (CSV, JSONPath), language maps from the data, one cross-source join. See §5, 24/11.
 
 ### D9. Triple store — `DECIDED`: Corese
-GUI for screenshots, plus corese-server for the HTTP SPARQL endpoint that Mission 3 needs. Built by the teacher's own lab (Wimmics).
+GUI for screenshots; corese-server is the HTTP SPARQL endpoint of the Mission 3 prototype. Built by the teacher's own lab (Wimmics).
 
-### D10. Competency questions + SPARQL — `OPEN`
-Three questions that each need **both** sources and cover **different parts** of the graph (e.g. an aggregation across the join, a filter on a concept/IRI property, a traversal of a hierarchy or link). Each needs a gold SPARQL query and its expected results.
+### D10. Competency questions + SPARQL — `DECIDED`
+`queries/cq*.rq`, results in `queries/results/`. See §5, 24/11.
 
-### D11. NL→SPARQL method — `OPEN`
-Which LLM? What does the prompt contain (schema extracted from the graph? few-shot examples? entity linking? an execute-and-repair loop)? How are results evaluated (comparison against the gold queries)?
-Idea: build it incrementally (zero-shot → +schema → +examples → +entity linking → +self-repair) and compare the steps. That gives a "method" story for the report.
+### D11. NL→SPARQL method — `DECIDED`
+Ollama qwen2.5:14b, 5 incremental stages scored against the gold queries, run on corese-server. See §5, 30/11.
 
 ### D12. Repo layout & workflow — `DECIDED`
 `data/raw` (git-ignored), `data/clean`, `preprocess/`, `model/`, `mappings/`, `output/`, `queries/`, `nl2sparql/`, `report/`, `tools/` (jars, git-ignored).
@@ -175,6 +167,8 @@ Check each off once I can explain it without notes.
 - **24/11 — Granularity (professor's rule): keep the most precise structure, hang the coarse one on its upper nodes.** ESCO's group tree is kept as our `cmas:SkillGroup` concepts (638 groups, 6,460 skill→skill and 13,723 skill→group links), and our 10 areas (Coursera's categories, the coarse structure) sit on top of it via the crosswalk. Chain: area > group > sub-group > skill > narrower Coursera skill. A crosswalk row on a child group (S5.1) adds a second parent (polyhierarchy).
 - **24/11 — RML join only where it is cheap.** The join from job requirements to ESCO skills gave correct links but took 30 s per 1,000 rows (RMLMapper compares every child with all 13,939 parents), about 1 h for 126k. So requirements are resolved in Python and mapped with a template. The join is kept for the 220 Coursera-narrower links: CSV child → JSON parent across the two mapping files, a few seconds. Full build: 28 s.
 - **24/11 — SPARQL engines:** `scripts/build.py` runs the gold queries with pyoxigraph (fast, standard SPARQL 1.1). They were cross-checked with Corese (`tools/corese-command.jar`, the teacher's engine): identical results. Screenshots: Corese GUI.
+- **30/11 — Cleanup:** removed `profile_sources.py` (profiled raw CSVs; ESCO is JSON now), `model/esco-model.rdf` (unused), unused deps `rdflib` and `SPARQLWrapper`. `match_skills.py` kept as the evidence for the matching gate.
+- **30/11 — Mission 3:** Ollama qwen2.5:14b (local, free, reproducible with temperature 0 and a fixed seed), queried through corese-server. 5 stages: zero-shot → +schema → +few-shot (on other questions, no gold leak) → +entity linking → +repair loop. Scored against the gold results.
 
 ## 6. Iteration log (data → schema → check → mismatch → revise)
 
