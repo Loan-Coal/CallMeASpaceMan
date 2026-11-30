@@ -1,0 +1,31 @@
+{
+  "stage": "S1",
+  "seed": 2,
+  "question": "In each skill area, how many skills do jobs require as essential, how many do courses teach, how many required skills are covered by at least one course, and how many skills do both sources know (merged)?",
+  "mentions": [],
+  "candidates": [],
+  "attempts": [
+    {
+      "prompt": "Translate the question into one SPARQL 1.1 SELECT query over an RDF knowledge graph that integrates\nCoursera courses with ESCO jobs and skills. Answer with the query only, in a ```sparql code block.\n\nQuestion: In each skill area, how many skills do jobs require as essential, how many do courses teach, how many required skills are covered by at least one course, and how many skills do both sources know (merged)?\n",
+      "answer": "```sparql\nPREFIX coursera: <http://example.org/coursera#>\nPREFIX escobo: <http://data.europa.eu/escobo/>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?skillArea (COUNT(DISTINCT ?jobSkill) AS ?requiredSkills) (COUNT(DISTINCT ?courseSkill) AS ?taughtSkills) (COUNT(DISTINCT ?coveredSkill) AS ?coveredSkills) (COUNT(DISTINCT ?mergedSkill) AS ?mergedSkills)\nWHERE {\n  {\n    ?job escobo:requires ?jobSkill .\n    ?jobSkill skos:broader ?skillArea .\n  }\n  UNION\n  {\n    ?course coursera:teaches ?courseSkill .\n    ?courseSkill skos:broader ?skillArea .\n  }\n  UNION\n  {\n    ?job escobo:requires ?jobSkill .\n    ?course coursera:teaches ?courseSkill .\n    ?jobSkill skos:broader ?skillArea .\n    ?courseSkill skos:broader ?skillArea .\n    FILTER(?jobSkill = ?courseSkill)\n    BIND(?jobSkill AS ?mergedSkill)\n  }\n  UNION\n  {\n    ?job escobo:requires ?jobSkill .\n    ?course coursera:teaches ?courseSkill .\n    ?jobSkill skos:broader ?skillArea .\n    ?courseSkill skos:broader ?skillArea .\n    FILTER(?jobSkill != ?courseSkill)\n    FILTER EXISTS {\n      ?courseSkill skos:broader+ ?jobSkill .\n    }\n    BIND(?jobSkill AS ?coveredSkill)\n  }\n}\nGROUP BY ?skillArea\n```",
+      "sparql": "PREFIX coursera: <http://example.org/coursera#>\nPREFIX escobo: <http://data.europa.eu/escobo/>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?skillArea (COUNT(DISTINCT ?jobSkill) AS ?requiredSkills) (COUNT(DISTINCT ?courseSkill) AS ?taughtSkills) (COUNT(DISTINCT ?coveredSkill) AS ?coveredSkills) (COUNT(DISTINCT ?mergedSkill) AS ?mergedSkills)\nWHERE {\n  {\n    ?job escobo:requires ?jobSkill .\n    ?jobSkill skos:broader ?skillArea .\n  }\n  UNION\n  {\n    ?course coursera:teaches ?courseSkill .\n    ?courseSkill skos:broader ?skillArea .\n  }\n  UNION\n  {\n    ?job escobo:requires ?jobSkill .\n    ?course coursera:teaches ?courseSkill .\n    ?jobSkill skos:broader ?skillArea .\n    ?courseSkill skos:broader ?skillArea .\n    FILTER(?jobSkill = ?courseSkill)\n    BIND(?jobSkill AS ?mergedSkill)\n  }\n  UNION\n  {\n    ?job escobo:requires ?jobSkill .\n    ?course coursera:teaches ?courseSkill .\n    ?jobSkill skos:broader ?skillArea .\n    ?courseSkill skos:broader ?skillArea .\n    FILTER(?jobSkill != ?courseSkill)\n    FILTER EXISTS {\n      ?courseSkill skos:broader+ ?jobSkill .\n    }\n    BIND(?jobSkill AS ?coveredSkill)\n  }\n}\nGROUP BY ?skillArea",
+      "ok": true,
+      "rows": 1,
+      "error": "",
+      "seconds": 0.034256696701049805
+    }
+  ],
+  "score": {
+    "stage": "S1",
+    "cq": "cq3",
+    "seed": 2,
+    "parse_ok": true,
+    "rows": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "columns_matched": 0,
+    "columns_gold": 6,
+    "attempts": 1,
+    "seconds": 27
+  }
+}

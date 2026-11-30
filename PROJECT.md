@@ -168,7 +168,7 @@ Check each off once I can explain it without notes.
 - **24/11 — RML join only where it is cheap.** The join from job requirements to ESCO skills gave correct links but took 30 s per 1,000 rows (RMLMapper compares every child with all 13,939 parents), about 1 h for 126k. So requirements are resolved in Python and mapped with a template. The join is kept for the 220 Coursera-narrower links: CSV child → JSON parent across the two mapping files, a few seconds. Full build: 28 s.
 - **24/11 — SPARQL engines:** `scripts/build.py` runs the gold queries with pyoxigraph (fast, standard SPARQL 1.1). They were cross-checked with Corese (`tools/corese-command.jar`, the teacher's engine): identical results. Screenshots: Corese GUI.
 - **30/11 — Cleanup:** removed `profile_sources.py` (profiled raw CSVs; ESCO is JSON now), `model/esco-model.rdf` (unused), unused deps `rdflib` and `SPARQLWrapper`. `match_skills.py` kept as the evidence for the matching gate.
-- **30/11 — Mission 3:** Ollama qwen2.5:14b (local, free, reproducible with temperature 0 and a fixed seed), queried through corese-server. 5 stages: zero-shot → +schema → +few-shot (on other questions, no gold leak) → +entity linking → +repair loop. Scored against the gold results.
+- **30/11 — Mission 3:** Ollama qwen2.5:14b (local, free; temperature 0, but NOT deterministic in practice, so 3 seeds per cell), queried through corese-server 4.5.0 (loaded with `-su` + SPARQL LOAD for the ontology: two `-l` race on a lock). 5 stages: zero-shot → +schema → +few-shot (on other questions, no gold leak) → +entity linking → +repair loop. Scored against the gold results.
 
 ## 6. Iteration log (data → schema → check → mismatch → revise)
 
@@ -189,6 +189,10 @@ Each round started from a *measured* mismatch (a count, a sample check or a fail
 | 11 | UK vs US spelling suspected ("visualisation") | Measured: +4 merged skills only → rule **not** added | Negative result; ESCO alt labels already cover it |
 | 12 | CQ1 v1: every course tied at 1 essential skill; CQ2 v1: 99 s | CQ1 scores essential×2 + optional×1, job = data analyst; CQ2 split into two subqueries | Meaningful ranking; CQ2 < 1 s |
 | 13 | Build checks (8): example ⊆ graph, SKOS rules, join, counts | All PASS; Corese = pyoxigraph results | Loop closed |
+| 14 | M3 round 1: S3–S5 drop PREFIX lines; Corese returns 0 rows for an undefined prefix, no error; repair loop blind | Known prefixes declared automatically; unknown ones reported to the model; linking one-shot + dedupe | Archived in `nl2sparql/runs/round1` |
+| 15 | M3 round 2: same prompt, temp 0, same seed → different answers; scorer gives 0 to right answers returned as IRIs | 3 seeds per cell; IRIs → labels before scoring | Archived in `nl2sparql/runs/round2` |
+| 16 | M3 round 3 (45 runs) | — | Schema needed (S1 invents `coursera:`); few-shot fixes label case but over-applies `lang()`; linking unused by the model; repair fixes CQ1 (R 0.93), blind to wrong non-empty answers |
+| 17 | Code review of `nl2sparql/`: prefix detector missed a prefix after `/` (property path); 1 of 45 runs affected (S2/CQ3 seed 1, failed for that reason) | Regex fixed (paths, comments); per-cell error handling, results saved after each cell; endpoint/linking failures logged, not silent | S2/CQ3 seed 1 re-run: now answers (1 wrong row); other 44 runs unaffected (checked on the logs) |
 
 ## 7. Ontology — the parts most likely to be revisited or challenged
 

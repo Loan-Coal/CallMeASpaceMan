@@ -1,0 +1,31 @@
+{
+  "stage": "S1",
+  "seed": 1,
+  "question": "In each skill area, how many skills do jobs require as essential, how many do courses teach, how many required skills are covered by at least one course, and how many skills do both sources know (merged)?",
+  "mentions": [],
+  "candidates": [],
+  "attempts": [
+    {
+      "prompt": "Translate the question into one SPARQL 1.1 SELECT query over an RDF knowledge graph that integrates\nCoursera courses with ESCO jobs and skills. Answer with the query only, in a ```sparql code block.\n\nQuestion: In each skill area, how many skills do jobs require as essential, how many do courses teach, how many required skills are covered by at least one course, and how many skills do both sources know (merged)?\n",
+      "answer": "```sparql\nPREFIX coursera: <http://example.org/coursera#>\nPREFIX escobo: <http://data.europa.eu/escobo/>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT ?skillArea (COUNT(DISTINCT ?requiredSkill) AS ?essentialSkills) (COUNT(DISTINCT ?taughtSkill) AS ?taughtSkills) (COUNT(DISTINCT ?coveredSkill) AS ?coveredSkills) (COUNT(DISTINCT ?mergedSkill) AS ?mergedSkills)\nWHERE {\n  {\n    ?job escobo:requires ?requiredSkill .\n    ?requiredSkill escobo:skillArea ?skillArea .\n  }\n  UNION\n  {\n    ?course coursera:teaches ?taughtSkill .\n    ?taughtSkill escobo:skillArea ?skillArea .\n  }\n  UNION\n  {\n    ?job escobo:requires ?coveredSkill .\n    ?course coursera:teaches ?coveredSkill .\n  }\n  UNION\n  {\n    ?job escobo:requires ?mergedSkill .\n    ?course coursera:teaches ?mergedSkill .\n  }\n}\nGROUP BY ?skillArea\n```",
+      "sparql": "PREFIX coursera: <http://example.org/coursera#>\nPREFIX escobo: <http://data.europa.eu/escobo/>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT ?skillArea (COUNT(DISTINCT ?requiredSkill) AS ?essentialSkills) (COUNT(DISTINCT ?taughtSkill) AS ?taughtSkills) (COUNT(DISTINCT ?coveredSkill) AS ?coveredSkills) (COUNT(DISTINCT ?mergedSkill) AS ?mergedSkills)\nWHERE {\n  {\n    ?job escobo:requires ?requiredSkill .\n    ?requiredSkill escobo:skillArea ?skillArea .\n  }\n  UNION\n  {\n    ?course coursera:teaches ?taughtSkill .\n    ?taughtSkill escobo:skillArea ?skillArea .\n  }\n  UNION\n  {\n    ?job escobo:requires ?coveredSkill .\n    ?course coursera:teaches ?coveredSkill .\n  }\n  UNION\n  {\n    ?job escobo:requires ?mergedSkill .\n    ?course coursera:teaches ?mergedSkill .\n  }\n}\nGROUP BY ?skillArea",
+      "ok": true,
+      "rows": 1,
+      "error": "",
+      "seconds": 0.019617319107055664
+    }
+  ],
+  "score": {
+    "stage": "S1",
+    "cq": "cq3",
+    "seed": 1,
+    "parse_ok": true,
+    "rows": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "columns_matched": 0,
+    "columns_gold": 6,
+    "attempts": 1,
+    "seconds": 22
+  }
+}

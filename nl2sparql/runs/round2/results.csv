@@ -1,0 +1,16 @@
+stage,cq,parse_ok,rows,precision,recall,columns_matched,columns_gold,attempts,seconds
+S1,cq1,True,0,0.0,0.0,0,7,1,8
+S1,cq2,True,0,0.0,0.0,0,4,1,14
+S1,cq3,True,1,0.0,0.0,0,6,1,30
+S2,cq1,True,0,0.0,0.0,0,7,1,21
+S2,cq2,True,0,0.0,0.0,0,4,1,21
+S2,cq3,False,0,0.0,0.0,0,6,1,28
+S3,cq1,True,0,0.0,0.0,0,7,1,11
+S3,cq2,True,20906,0.0,0.0,0,4,1,12
+S3,cq3,False,0,0.0,0.0,0,6,1,114
+S4,cq1,True,0,0.0,0.0,0,7,1,12
+S4,cq2,True,20906,0.0,0.0,0,4,1,15
+S4,cq3,True,485,0.0,0.0,0,6,1,31
+S5,cq1,True,198,0.08,0.93,0,7,3,46
+S5,cq2,True,20906,0.0,0.0,0,4,1,15
+S5,cq3,True,485,0.0,0.0,0,6,1,33

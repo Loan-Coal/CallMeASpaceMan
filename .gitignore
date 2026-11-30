@@ -18,3 +18,16 @@ __pycache__/
 
 # Dataset archives (too large for GitHub; download per data/raw/README.md)
 *.zip
+
+# Submission zip and LaTeX build files
+dist/
+report/*.aux
+report/*.log
+report/*.out
+report/*.fdb_latexmk
+report/*.fls
+report/*.synctex.gz
+__pycache__/
+
+# corese-server writes its log here
+log/

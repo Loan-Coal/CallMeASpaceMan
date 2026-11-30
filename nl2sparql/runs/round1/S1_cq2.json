@@ -1,0 +1,29 @@
+{
+  "stage": "S1",
+  "question": "Which essential skills of a data analyst does no course teach, and which beginner courses teach something in the same skill group instead?",
+  "mentions": [],
+  "candidates": [],
+  "attempts": [
+    {
+      "prompt": "Translate the question into one SPARQL 1.1 SELECT query over an RDF knowledge graph that integrates\nCoursera courses with ESCO jobs and skills. Answer with the query only, in a ```sparql code block.\n\nQuestion: Which essential skills of a data analyst does no course teach, and which beginner courses teach something in the same skill group instead?\n",
+      "answer": "```sparql\nPREFIX coursera: <http://coursera.org/courses#>\nPREFIX escobo: <http://data.europa.eu/escobo/>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?skill ?alternativeCourse WHERE {\n  ?job escobo:hasEssentialSkill ?skill .\n  ?job skos:prefLabel \"Data Analyst\"@en .\n  FILTER NOT EXISTS {\n    ?course escobo:teaches ?skill .\n  }\n  ?alternativeCourse escobo:teaches ?alternativeSkill .\n  ?alternativeSkill escobo:belongsToSkillGroup ?skillGroup .\n  ?skill skos:broader ?skillGroup .\n  ?alternativeCourse coursera:level \"Beginner\"@en .\n}\n```",
+      "sparql": "PREFIX coursera: <http://coursera.org/courses#>\nPREFIX escobo: <http://data.europa.eu/escobo/>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?skill ?alternativeCourse WHERE {\n  ?job escobo:hasEssentialSkill ?skill .\n  ?job skos:prefLabel \"Data Analyst\"@en .\n  FILTER NOT EXISTS {\n    ?course escobo:teaches ?skill .\n  }\n  ?alternativeCourse escobo:teaches ?alternativeSkill .\n  ?alternativeSkill escobo:belongsToSkillGroup ?skillGroup .\n  ?skill skos:broader ?skillGroup .\n  ?alternativeCourse coursera:level \"Beginner\"@en .\n}",
+      "ok": true,
+      "rows": 0,
+      "error": "",
+      "seconds": 0.07101607322692871
+    }
+  ],
+  "score": {
+    "stage": "S1",
+    "cq": "cq2",
+    "parse_ok": true,
+    "rows": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "columns_matched": 0,
+    "columns_gold": 4,
+    "attempts": 1,
+    "seconds": 15
+  }
+}

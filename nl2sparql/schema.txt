@@ -1,0 +1,58 @@
+Prefixes:
+PREFIX cmas: <https://w3id.org/callmeaspaceman/def#>
+PREFIX level: <https://w3id.org/callmeaspaceman/id/level/>
+PREFIX kind: <https://w3id.org/callmeaspaceman/id/kind/>
+PREFIX source: <https://w3id.org/callmeaspaceman/id/source/>
+PREFIX area: <https://w3id.org/callmeaspaceman/id/area/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX schema: <http://schema.org/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+Classes:
+- cmas:Skill (20,141 instances): A skill or knowledge item of the CMAS skill thesaurus. One concept per skill, whichever source(s) mention it; dct:source says which.
+- cmas:Course (5,930 instances): Any Coursera offering: single course, specialization, guided project or professional certificate (see cmas:kind).
+- cmas:Job (3,039 instances): An occupation someone can aim for (from ESCO occupations).
+- cmas:SkillGroup (638 instances): Intermediate node of the thesaurus (from ESCO's group tree, e.g. 'programming computer systems'). Kept so the most precise source keeps its granularity: area > group > sub-group > skill > narrower skill.
+- cmas:Provider (386 instances): University or company that offers courses.
+- cmas:SkillArea (10 instances): Top concept of the skill thesaurus (10 areas, named after Coursera's categories).
+- cmas:CourseKind (4 instances)
+- cmas:Level (3 instances)
+- cmas:Source (2 instances): A data source the graph was built from (provenance).
+
+Predicates (subject class -> object):
+- skos:altLabel (173,492): cmas:Skill -> "text"@en; cmas:Job -> "text"@en; cmas:Skill -> "text"@es; cmas:Job -> "text"@es  e.g. Business Analytics
+- skos:prefLabel (76,464): cmas:Skill -> "text"@en; cmas:Skill -> "text"@es; cmas:Skill -> "text"@ar; cmas:Skill -> "text"@fr  e.g. Arts and Humanities
+- cmas:requiresEssentialSkill (67,600): cmas:Job -> cmas:Skill  e.g. https://w3id.org/callmeaspaceman/id/skill/computer-graphics
+- cmas:requiresOptionalSkill (58,451): cmas:Job -> cmas:Skill  e.g. https://w3id.org/callmeaspaceman/id/skill/create-animated-na
+- dct:source (30,033): cmas:Skill -> cmas:Source; cmas:Course -> cmas:Source; cmas:Job -> cmas:Source; cmas:SkillGroup -> cmas:Source  e.g. https://w3id.org/callmeaspaceman/id/source/coursera
+- skos:broader (29,871): cmas:Skill -> cmas:SkillGroup; cmas:Skill -> cmas:SkillArea; cmas:Skill -> cmas:Skill; cmas:SkillGroup -> cmas:SkillGroup  e.g. https://w3id.org/callmeaspaceman/id/area/information-technol
+- skos:inScheme (20,789): cmas:Skill -> skos:ConceptScheme; cmas:SkillGroup -> skos:ConceptScheme; cmas:SkillArea -> skos:ConceptScheme  e.g. https://w3id.org/callmeaspaceman/id/scheme/skills
+- cmas:teaches (17,269): cmas:Course -> cmas:Skill  e.g. https://w3id.org/callmeaspaceman/id/skill/cyberattacks
+- cmas:inArea (8,174): cmas:Course -> cmas:SkillArea  e.g. https://w3id.org/callmeaspaceman/id/area/information-technol
+- rdfs:label (6,320): cmas:Course -> "text"@en; cmas:Course -> "text"@es; cmas:Provider -> xsd:string; cmas:Course -> "text"@zh  e.g. Skill area
+- schema:url (5,930): cmas:Course -> IRI  e.g. https://www.coursera.org/learn/-network-security
+- cmas:duration (5,930): cmas:Course -> xsd:duration  e.g. PT8H
+- cmas:kind (5,930): cmas:Course -> cmas:CourseKind  e.g. https://w3id.org/callmeaspaceman/id/kind/course
+- cmas:language (5,930): cmas:Course -> xsd:string  e.g. en
+- cmas:offeredBy (5,930): cmas:Course -> cmas:Provider  e.g. https://w3id.org/callmeaspaceman/id/provider/isc2
+- cmas:reviewCount (5,930): cmas:Course -> xsd:integer  e.g. 96
+- cmas:level (5,091): cmas:Course -> cmas:Level  e.g. https://w3id.org/callmeaspaceman/id/level/beginner
+- cmas:rating (4,900): cmas:Course -> xsd:decimal  e.g. 4.8
+- skos:notation (638): cmas:SkillGroup -> xsd:string  e.g. 00
+- skos:topConceptOf (10): cmas:SkillArea -> skos:ConceptScheme  e.g. https://w3id.org/callmeaspaceman/id/scheme/skills
+
+Code lists (individuals):
+- cmas:CourseKind: kind:course "course", kind:professional-certificate "professional certificate", kind:project "guided project", kind:specialization "specialization"
+- cmas:Level: level:advanced "advanced", level:beginner "beginner", level:intermediate "intermediate"
+- cmas:SkillArea: area:arts-and-humanities "Arts and Humanities", area:business "Business", area:computer-science "Computer Science", area:data-science "Data Science", area:health "Health", area:information-technology "Information Technology", area:math-and-logic "Math and Logic", area:personal-development "Personal Development", area:physical-science-and-engineering "Physical Science and Engineering", area:social-sciences "Social Sciences"
+- cmas:Source: source:coursera "Coursera course catalogue (Kaggle dump)", source:esco "ESCO v1.2.1 classification (JSON)"
+
+Notes:
+- Skills, skill groups and areas form one SKOS hierarchy with skos:broader:
+  skill -> (narrower skill ->) skill -> skill group -> ... -> skill area. Use skos:broader+ / skos:broader*.
+- Labels are language-tagged (en, fr, es, ar, zh). Job and skill names: skos:prefLabel "name"@en. Course titles: rdfs:label.
+- A skill known to both sources has dct:source source:coursera AND dct:source source:esco.
