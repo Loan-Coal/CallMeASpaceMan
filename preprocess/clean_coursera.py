@@ -9,13 +9,13 @@ Difficulties addressed (each one is a report line):
    (RML cannot split a cell without FnO).
 4. Duration in hours as a float           -> ISO 8601 duration "PT20H" (Schema.org timeRequired expects a Duration).
 5. Level "Beginner level"                 -> code "beginner" (used in the level IRI).
-9. Rating "0.0" with 0 reviews             -> missing: a course nobody rated is not rated 0/5
+6. Rating "0.0" with 0 reviews             -> missing: a course nobody rated is not rated 0/5
    (it would drag every average down).
 7. Courses in many languages (langdetect on title + description) -> keep the 5 thesaurus languages
    (langs.py), drop the rest; each course keeps its language code (it tags its skill labels).
 8. Bullet-point sentences scraped into the skills column ("•	Practice navigating ...") -> dropped
    (more than MAX_SKILL_WORDS words, or starting with a bullet).
-6. Course URL -> (kind, name) = ("learn", "fashion-design"): the stable key of the course IRI.
+9. Course URL -> (kind, name) = ("learn", "fashion-design"): the stable key of the course IRI.
    The dataset mixes 4 kinds (learn / specializations / projects / professional certificates) and the same
    name can exist under two kinds, so the name alone is NOT unique: the IRI uses {kind}/{name}.
    (Two separate columns: RML templates percent-encode a "/" inside a value.)

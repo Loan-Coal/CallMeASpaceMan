@@ -1,4 +1,4 @@
-"""Step A2 — reduce ESCO's JSON-LD dump to a small, regular, English-only JSON for RML.
+"""Step A2 — reduce ESCO's JSON-LD dump to a small, regular JSON (thesaurus languages only) for RML.
 
 Usage:  .venv/Scripts/python preprocess/extract_esco.py
 

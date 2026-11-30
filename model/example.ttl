@@ -1,6 +1,6 @@
 # =====================================================================================
 #  TARGET RDF, written by hand BEFORE the mappings, from real rows.
-#  It is the spec of the mappings and their test oracle: scripts/check_example.py
+#  It is the spec of the mappings and their test oracle: scripts/checks.py
 #  verifies that every triple below appears in the generated graph.
 #
 #  Story: the course "Agile with Atlassian Jira" (Coursera) and the job "ICT project
