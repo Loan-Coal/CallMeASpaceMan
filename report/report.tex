@@ -1,0 +1,138 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,booktabs,graphicx,listings,xcolor,enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\setlist{nosep,leftmargin=*}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\lstset{basicstyle=\ttfamily\footnotesize,columns=fullflexible,frame=single,framerule=0.3pt,
+  rulecolor=\color{gray},breaklines=true,commentstyle=\color{gray}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\shot}[1]{\IfFileExists{fig/#1.png}{\includegraphics[width=\linewidth]{fig/#1.png}}%
+  {\fbox{\parbox[c][3cm][c]{0.97\linewidth}{\centering screenshot \code{fig/#1.png} (Corese GUI)}}}}
+
+\title{Which Coursera courses for the job I want?}
+\author{Lohann Colle and Oussama Benout}
+\date{Polytech, S9}
+
+\begin{document}
+\maketitle
+
+\section{Scenario}
+\textbf{Coursera} (Kaggle \code{elvinrustam/coursera-dataset}, CSV, 8,370 rows) gives courses and the skills they teach.
+\textbf{ESCO} v1.2.1 (JSON-LD dump, 656\,MB, read as plain JSON) gives 3,039 jobs and their essential and optional skills.
+Use case: rank courses for a target job, and find the skills of a job no course teaches.
+
+No shared identifier: the join is on \textbf{skill labels}. Both sources compute the same skill key from the normalized label (285 merged skills).
+A Coursera skill equal to an ESCO \emph{alt} label becomes its own concept, \code{skos:broader} that ESCO skill (220 links):
+ESCO's alt labels mix synonyms and narrower terms (``Bash'' is an alt label of ``computer programming'').
+These 220 links are the one RML join: CSV child, JSON parent, across the two mapping files.
+
+\section{Pre-processing}
+Python (pandas), in \code{preprocess/}.
+\begin{center}\small
+\begin{tabular}{@{}p{0.43\linewidth}p{0.53\linewidth}@{}}
+\toprule
+Difficulty & Fix (effect) \\
+\midrule
+ESCO: 656\,MB, 30 languages, SKOS-XL labels, string-or-list fields, \code{type} arrays in random order & Extract to flat JSON records; keep en/fr/es/ar; always lists; test type membership (656 $\to$ 47\,MB) \\
+318 obsolete skills, 475 obsolete groups & Keep \code{released} only \\
+One Coursera row per category (8,370 rows, 6,093 URLs) & Dedupe by URL, categories merged \\
+Same course name under two kinds & IRI key \code{\{kind\}/\{name\}} \\
+Several skills per cell & Long table (no FnO needed) \\
+``Not specified''; rating 0.0 with 0 reviews & Missing value, so no triple \\
+18\% of courses not in English; langdetect misreads short titles & Keep en/fr/es/zh/ar; non-English only if $p\ge0.95$ on $\ge40$ chars (6,093 $\to$ 5,930) \\
+502 ``skills'' that are bullet-point sentences & Dropped ($>6$ words or bullet start) \\
+``Python Programming'' vs ``Python (computer programming)'' & Normalization: lowercase, \code{\&}$\to$and, punctuation, drop \code{(\ldots)} and trailing ``programming'' (mentions matched 18.6 $\to$ 21.4\%) \\
+\bottomrule
+\end{tabular}
+\end{center}
+Rejected after measurement: fuzzy matching to ESCO skill groups (about 9/20 correct on a sample, against 19/20 for exact match);
+a US/UK spelling rule (+4 merged skills only).
+
+\section{RDF modeling}
+\textbf{Vocabulary.} A small own ontology \code{cmas:} (\code{ontology/cmas.ttl}) for the types and properties, and a SKOS thesaurus for the skills.
+Classes are aligned to Schema.org with \code{rdfs:subClassOf} (\code{Course}, \code{Organization}, \code{Occupation}).
+Reused terms: \code{skos:*}, \code{rdfs:label}, \code{dct:source}, \code{schema:url}.
+
+\textbf{Skills are SKOS concepts, not OWL classes.} The hierarchy is walked in the queries (\code{skos:broader*}), not inferred.
+
+\textbf{Granularity.} ESCO's group tree (638 groups) is kept; Coursera's 10 categories, the coarse structure, sit on top through a hand-made crosswalk
+(\code{preprocess/area\_crosswalk.csv}, 33 rows, 5 judgment calls). Chain: area $>$ group $>$ sub-group $>$ skill $>$ narrower Coursera skill.
+Every one of the 20,141 skills reaches an area (checked).
+
+\textbf{Other choices.} Essential/optional are two subproperties of \code{cmas:requiresSkill}, not a requirement node (simple queries, no statements about the link).
+Labels carry the language from the data (\code{rml:languageMap}), at most one \code{skos:prefLabel} per language (checked).
+Provenance is \code{dct:source} per node, not named graphs.
+
+\textbf{IRIs.} Base \code{https://w3id.org/callmeaspaceman/}: vocabulary under \code{def\#}, instances under \code{id/\{type\}/\{key\}}.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Entity & Pattern \\
+\midrule
+Course & \code{id/course/\{kind\}/\{name\}} (from the Coursera URL) \\
+Skill & \code{id/skill/\{slug of label\}}; collision $\to$ \code{-2}; non-Latin label $\to$ \code{s-\{sha1\}} \\
+Job, group, area, provider & \code{id/job/\{slug\}}, \code{id/skill-group/\{slug\}}, \code{id/area/\{slug\}}, \code{id/provider/\{slug\}} \\
+Code lists & \code{id/level/beginner}, \code{id/kind/project}, \code{id/source/esco} \\
+\bottomrule
+\end{tabular}
+\end{center}
+Slugs are readable but change if a label changes. The hand-written target (\code{model/example.ttl}, 70 triples) was written before the mappings;
+the build checks it is contained in the graph.
+
+\textbf{Mapping and build.} Two RML files (legacy namespaces): \code{coursera.rml.ttl} (CSV) and \code{esco.rml.ttl} (JSONPath).
+An RML join from the 126,051 job requirements to ESCO skills was correct but ran at 30\,s per 1,000 rows (about 1\,h):
+RMLMapper compares each child with all 13,939 parents. Requirements are now resolved in Python; the join is kept for the 220 cross-source links.
+Full build: 29\,s, 564,932 triples. \code{scripts/build.py} then runs 8 checks (example included, SKOS label rules, hierarchy, no dangling skill,
+requirement and join counts, merged-skill count); all pass.
+
+\section{Competency questions}
+\begin{enumerate}
+\item \emph{Which courses best prepare me to become a data analyst?}
+  The core use case. Needs both sources and the hierarchy: a course counts for a required skill if it teaches it or a narrower one.
+  Score = 2 per essential skill + 1 per optional skill. Top result: the Arabic Google Data Analytics certificate, found because the thesaurus is multilingual.
+\item \emph{Which essential skills of a data analyst does no course teach, and which beginner courses teach something in the same skill group instead?}
+  Negation plus the precise ESCO tree: ``same group'' is \emph{analysing and evaluating information and data}, not just ``Data Science''.
+\item \emph{In each skill area, how many skills do jobs require as essential, how many do courses teach, how many required skills are covered, and how many skills do both sources know?}
+  A whole-graph view of the integration: full hierarchy, provenance, the crosswalk. Coverage goes from 38\% (Computer Science) to 2\% (Personal Development).
+\end{enumerate}
+
+\section{SPARQL queries}
+Queries in \code{queries/cq*.rq} (listings and screenshots in the appendix). Results are identical in Corese and pyoxigraph.
+CQ1 v1 counted essential skills only: every course tied at 1. CQ2 v1 enumerated every sibling skill (99\,s); split into two subqueries joined on the group, it runs under 1\,s.
+
+\section{NL to SPARQL}
+\input{nl2sparql.tex}
+
+\section{Discussion}
+\textbf{Worked.} Integration by construction through shared keys: no link discovery step, and the merge count is predicted by the pre-processing and checked in the graph.
+Keeping ESCO's tree made CQ2 possible. Matching in every language raised pref-label matches from 269 to 314.
+13 rounds of data $\to$ schema $\to$ check $\to$ revise, each started by a measured mismatch (\code{PROJECT.md} \S6).
+
+\textbf{Did not work.} Fuzzy matching (9/20). The large RML join (1\,h). Exact label matching still leaves most Coursera skills unlinked: 21.4\% of mentions match ESCO.
+NL to SPARQL with a 14B model: no run reproduces a full gold answer; few-shot and linking each fixed one error and introduced another.
+
+\textbf{Risks.} Merging on equal labels can merge homonyms (``R'', ``communication''). Some ESCO alt labels are true synonyms, so some narrower links should be merges.
+The crosswalk is hand-made.
+
+\textbf{Improvements.} Embedding-based skill matching with a reviewed threshold; \code{skos:closeMatch} for uncertain links instead of nothing;
+named graphs per source; \code{rdfs:subPropertyOf} alignment of \code{cmas:rating}/\code{duration} to Schema.org.
+NL to SPARQL: a larger model; examples retrieved by similarity to the question; repair checks on domain/range and on the expected result shape (one row per area), not only on empty results.
+
+\appendix
+\section{Queries and execution}
+\subsection*{CQ1}
+\lstinputlisting[firstline=13]{../queries/cq1_recommend.rq}
+\shot{cq1}
+\subsection*{CQ2}
+\lstinputlisting[firstline=14]{../queries/cq2_same_group.rq}
+\shot{cq2}
+\subsection*{CQ3}
+\lstinputlisting[firstline=12]{../queries/cq3_area_coverage.rq}
+\shot{cq3}
+
+\end{document}
