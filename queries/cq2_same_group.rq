@@ -7,7 +7,9 @@
 # Negation (FILTER NOT EXISTS) finds the gaps; the hierarchy finds the group; Coursera gives the
 # level-filtered courses. A course qualifies if a skill it teaches is linked to a skill below that group.
 # (Iteration: v1 enumerated every sibling skill of the group -> 99 s; v2 climbed from course skills -> 77 s
-#  (bad join order). v3 = two small subqueries joined on the group: same rows, < 1 s.)
+#  (bad join order). v3 = two small subqueries joined on the group: same rows, < 1 s.
+#  v4, combined model: the negation now goes through the J2 links; written from the courses side it took
+#  58 s, written from the gap down 0.1 s, same 21 gaps.)
 # Graph parts: requirements, negation over schema:teaches + J2 links + skos:broader*, ESCO groups, level.
 
 PREFIX schema: <https://schema.org/>
@@ -23,8 +25,9 @@ WHERE {
       ?job a esco:Occupation ; skos:prefLabel "data analyst"@en ;
            esco:relatedEssentialSkill ?gap .
       # a gap: no course teaches the skill, nor anything narrower
-      FILTER NOT EXISTS { ?anyCourse schema:teaches ?t . ?t skos:closeMatch|skos:broadMatch ?e .
-                          ?e skos:broader* ?gap . }
+      # (written from ?gap down: starting from the courses side took 58 s in pyoxigraph, this 0.1 s)
+      FILTER NOT EXISTS { ?e skos:broader* ?gap . ?t skos:closeMatch|skos:broadMatch ?e .
+                          ?anyCourse schema:teaches ?t . }
       ?gap skos:broader ?g .
       ?g skos:inScheme <http://data.europa.eu/esco/concept-scheme/skills-hierarchy> .
   } }

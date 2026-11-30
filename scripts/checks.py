@@ -132,8 +132,13 @@ def one_name_per_provider(store: ox.Store) -> tuple[bool, str]:
 def no_dangling_links(store: ox.Store) -> tuple[bool, str]:
     n = scalar(store, """SELECT (COUNT(DISTINCT ?o) AS ?n) WHERE {
         { ?x schema:teaches ?o . FILTER NOT EXISTS { ?o a skos:Concept } } UNION
-        { ?x skos:closeMatch|skos:broadMatch|esco:relatedEssentialSkill|esco:relatedOptionalSkill ?o .
+        { ?x skos:closeMatch|skos:broadMatch ?o .                    # Coursera skill -> ESCO skill (J2)
+          ?x skos:inScheme <http://example.org/coursera/scheme/skills> .
           FILTER NOT EXISTS { ?o a esco:Skill } } UNION
+        { ?x skos:broadMatch ?o .                                     # ESCO group -> category (crosswalk)
+          ?x skos:inScheme <http://data.europa.eu/esco/concept-scheme/skills-hierarchy> .
+          FILTER NOT EXISTS { ?o skos:inScheme <http://example.org/coursera/scheme/categories> } } UNION
+        { ?x esco:relatedEssentialSkill|esco:relatedOptionalSkill ?o . FILTER NOT EXISTS { ?o a esco:Skill } } UNION
         { ?x skos:relatedMatch ?o . FILTER NOT EXISTS { ?o a skos:Concept } } }""")
     return n == 0, f"{n} link targets not defined in the graph"
 

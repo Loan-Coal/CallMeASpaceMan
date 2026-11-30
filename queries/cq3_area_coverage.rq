@@ -25,9 +25,12 @@ WHERE {
     WHERE { ?course schema:about ?c ; schema:teaches ?t . }
     GROUP BY ?c }
   OPTIONAL {
+    # covered ESCO skills computed once, then kept if some job requires them (joining every requirement
+    # with every taught skill took 73 min in Corese; this form, same numbers: ~1 min in Corese, 2 s in pyoxigraph)
     { SELECT ?c (COUNT(DISTINCT ?s) AS ?requiredAndCovered)
-      WHERE { ?job esco:relatedEssentialSkill ?s .
-              ?course schema:teaches ?t . ?t skos:closeMatch|skos:broadMatch ?e . ?e skos:broader* ?s .
+      WHERE { { SELECT DISTINCT ?s WHERE {
+                  ?course schema:teaches ?t . ?t skos:closeMatch|skos:broadMatch ?e . ?e skos:broader* ?s . } }
+              FILTER EXISTS { ?job esco:relatedEssentialSkill ?s }
               ?s skos:broader+ ?g . ?g skos:broadMatch ?c . }
       GROUP BY ?c } }
   OPTIONAL {

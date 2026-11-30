@@ -15,7 +15,7 @@
   {\fbox{\parbox[c][3cm][c]{0.97\linewidth}{\centering screenshot \code{fig/#1.png} (Corese GUI)}}}}
 
 \title{Which Coursera courses for the job I want?}
-\author{Lohann Colle and Oussama Benout}
+\author{Lohann Colle and Oussama Belhout}
 \date{Polytech, S9}
 
 \begin{document}
@@ -84,12 +84,12 @@ Code lists & \code{level/beginner}, \code{category/data-science} \\
 \bottomrule
 \end{tabular}
 \end{center}
-Slugs are readable but change if a label changes. The hand-written target (\code{model/target-example.ttl}, @@EXAMPLE@@ triples, one link of each type) was written before the mappings;
+Slugs are readable but change if a label changes. The hand-written target (\code{model/target-example.ttl}, 54 triples, one link of each type) was written before the mappings;
 the build checks it is contained in the graph.
 
 \textbf{Mapping and build.} Two RML files (legacy namespaces): \code{coursera.rml.ttl} (CSV) and \code{esco.rml.ttl} (JSONPath).
 J2 runs over all 6,516 Coursera skills; its parents are an index of the ESCO labels that identify one skill only (55,091 pref, 112,311 alt),
-so the join applies the matching rules by itself. RMLMapper compares each child with every parent: the build takes @@RMLTIME@@ (@@TRIPLES@@ triples).
+so the join applies the matching rules by itself. RMLMapper compares each child with every parent: the run takes 32\,min (541,088 triples).
 Computing the links in Python would take seconds; J2 keeps the join logic in the mapping.
 \code{scripts/build.py} then runs 8 checks (example included, 12 counts recomputed from the clean files, J2 links equal to the Python matching as exact sets,
 SKOS label rules, one name per provider, no dangling link, every ESCO skill reaches a category) and recomputes every CQ answer in pandas, without RDF; all pass.
@@ -99,18 +99,18 @@ A course \emph{covers} a required ESCO skill if a skill it teaches is linked to 
 \begin{enumerate}
 \item \emph{Which courses best prepare me to become a data analyst?}
   The core use case: both sources, the links and the hierarchy.
-  Score = 2 per essential skill + 1 per optional skill. @@CQ1@@
+  Score = 2 per essential skill + 1 per optional skill. Top result: the Arabic Google Data Analytics certificate, found because matching runs in every language.
 \item \emph{Which essential skills of a data analyst does no course teach, and which beginner courses teach something in the same skill group instead?}
   Negation plus the precise ESCO tree: ``same group'' is \emph{analysing and evaluating information and data}, not just ``Data Science''.
 \item \emph{In each Coursera category, how many skills do jobs require as essential, how many skills do its courses teach, how many required skills are covered, and how many taught skills are linked to ESCO?}
-  A whole-graph view of the integration: ESCO's tree meets Coursera's categories through the crosswalk. @@CQ3@@
+  A whole-graph view of the integration: ESCO's tree meets Coursera's categories through the crosswalk. Coverage goes from 26\% (Computer Science) to 1\% (Personal Development).
 \item \emph{For which jobs do beginner courses rated at least 4.5 cover the most essential skills?}
-  The reverse direction, over all 3,039 jobs, filtered on two course facts. @@CQ4@@
+  The reverse direction, over all 3,039 jobs, filtered on two course facts. Top: numerical tool and process control programmer (15 of 51 essential skills); no job in the top 10 gets above 39\%.
 \end{enumerate}
 
 \section{SPARQL queries}
 Queries in \code{queries/cq*.rq} (listings and screenshots in the appendix). Results are identical in Corese and pyoxigraph, and equal to the pandas recomputation.
-CQ1 v1 counted essential skills only: every course tied at 1. CQ2 v1 enumerated every sibling skill (99\,s); split into two subqueries joined on the group, it runs under 1\,s.
+CQ1 v1 counted essential skills only: every course tied at 1. CQ2 v1 enumerated every sibling skill (99\,s); split into two subqueries joined on the group, it runs under 1\,s. In the combined model its negation goes through the links: written from the courses side 58\,s, from the gap down 0.1\,s.
 
 \section{NL to SPARQL}
 \input{nl2sparql.tex}
@@ -121,7 +121,7 @@ J2 reproduces the Python matching exactly (checked as sets). Keeping ESCO's tree
 Each round of data $\to$ schema $\to$ check $\to$ revise started from a measured mismatch (\code{PROJECT.md} \S6).
 Two designs were built in parallel (own ontology with merged skills; ESCO ontology with links) and combined: this one keeps ESCO's model and the multilingual matching.
 
-\textbf{Did not work.} Fuzzy matching (9/20). RML joins on large parents (a nested loop: @@RMLTIME@@ for J2). Exact label matching still leaves most Coursera skills unlinked: 21.4\% of mentions match ESCO.
+\textbf{Did not work.} Fuzzy matching (9/20). RML joins on large parents (a nested loop: 32\,min for J2). Exact label matching still leaves most Coursera skills unlinked: 21.4\% of mentions match ESCO.
 NL to SPARQL with a 14B model: no run reproduces a full gold answer; few-shot and linking each fixed one error and introduced another.
 
 \textbf{Risks.} Equal labels can be homonyms (``R'', ``communication''). Some ESCO alt labels are true synonyms, so some \code{broadMatch} links should be \code{closeMatch};
@@ -134,16 +134,16 @@ NL to SPARQL: a larger model; examples retrieved by similarity to the question; 
 \appendix
 \section{Queries and execution}
 \subsection*{CQ1}
-\lstinputlisting[firstline=13]{../queries/cq1_recommend.rq}
+\lstinputlisting[firstline=14]{../queries/cq1_recommend.rq}
 \shot{cq1}
 \subsection*{CQ2}
-\lstinputlisting[firstline=14]{../queries/cq2_same_group.rq}
+\lstinputlisting[firstline=15]{../queries/cq2_same_group.rq}
 \shot{cq2}
 \subsection*{CQ3}
 \lstinputlisting[firstline=12]{../queries/cq3_area_coverage.rq}
 \shot{cq3}
 \subsection*{CQ4}
-\lstinputlisting[firstline=14]{../queries/cq4_beginner_jobs.rq}
+\lstinputlisting[firstline=12]{../queries/cq4_beginner_jobs.rq}
 \shot{cq4}
 
 \end{document}

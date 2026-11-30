@@ -16,7 +16,7 @@ from endpoint import query
 
 JAR = ROOT / "tools" / "corese-server.jar"
 GRAPH = ROOT / "output" / "graph.ttl"
-EXPECTED_TRIPLES = None   # set after the first build (printed by scripts/build.py)
+EXPECTED_TRIPLES = 541_088
 STARTUP_TIMEOUT_S = 300
 
 
