@@ -12,7 +12,7 @@ from config import MAX_REPAIRS
 from endpoint import Result, query
 from llm import extract_sparql, generate
 
-CMAS_TERM = re.compile(r"\bcmas:(\w+)")
+VOCAB_TERM = re.compile(r"\b((?:schema|esco):\w+)")   # terms of the vocabularies the graph uses
 USED_PREFIX = re.compile(r"(?<![\w<\"'#:.-])([A-Za-z][\w-]*):(?=[A-Za-z_])")   # "/" allowed: a/b paths
 DECLARED_PREFIX = re.compile(r"PREFIX\s+([\w-]*):", re.IGNORECASE)
 IRI_OR_STRING = re.compile(r"<[^>\s]*>|\"[^\"]*\"|'[^']*'")
@@ -49,9 +49,9 @@ def problem_of(sparql: str, result: Result, known_terms: set[str]) -> str:
     unknown_prefixes = sorted(undeclared(sparql))
     if unknown_prefixes:
         return f"undefined prefixes (the endpoint ignores them silently): {', '.join(unknown_prefixes)}"
-    unknown = sorted(set(CMAS_TERM.findall(sparql)) - known_terms)
+    unknown = sorted(set(VOCAB_TERM.findall(sparql)) - known_terms)
     if unknown:
-        return f"these terms do not exist in the graph: {', '.join('cmas:' + t for t in unknown)}"
+        return f"these terms do not exist in the graph: {', '.join(unknown)}"
     if not result.rows:
         return "the query returned no rows; check the IRIs, labels, language tags and property paths against the schema"
     return ""
@@ -62,7 +62,7 @@ def run(stage: prompts.Stage, question: str, seed: int) -> dict:
     mentions, candidates = linking.link(question, seed) if stage.linking else ([], [])
     base = prompts.build(stage, question, schema_text, linking.describe(candidates))
     prompt = base
-    known_terms = set(CMAS_TERM.findall(schema_text))
+    known_terms = set(VOCAB_TERM.findall(schema_text))
     attempts: list[Attempt] = []
     for _ in range(1 + (MAX_REPAIRS if stage.repair else 0)):
         answer = generate(prompt, seed)

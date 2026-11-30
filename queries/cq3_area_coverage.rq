@@ -1,39 +1,38 @@
-# CQ3 — INTEGRATION OVERVIEW PER AREA
-# "In each skill area, how many skills do jobs require as essential, how many do courses teach,
-#  how many required skills are covered by at least one course, and how many skills do both
-#  sources know (merged)?"
+# CQ3 — INTEGRATION OVERVIEW PER COURSERA CATEGORY
+# "In each Coursera category, how many skills do jobs require as essential, how many skills do its courses
+#  teach, how many required skills are covered by at least one course, and how many taught skills are
+#  linked to an ESCO skill?"
 #
-# Why interesting: a whole-graph view of the integration rather than one job. It climbs the full
-# thesaurus (skill > groups > area, skos:broader+) where ESCO's tree and Coursera's categories meet
-# (area_crosswalk.csv), and uses provenance (dct:source on both sources = a merged skill).
-# A skill can count in two areas (polyhierarchy), so per-area numbers do not sum to the total.
-# Graph parts: areas, full hierarchy, requirements, cmas:teaches, dct:source.
+# Why interesting: a whole-graph view of the integration rather than one job. ESCO skills reach a category by
+# climbing ESCO's tree (skos:broader+) up to a group that the crosswalk maps to the category (skos:broadMatch):
+# the place where ESCO's precise tree and Coursera's coarse categories meet.
+# A skill can count in two categories (polyhierarchy), so per-category numbers do not sum to the total.
+# Graph parts: categories, crosswalk, ESCO hierarchy, requirements, schema:teaches, schema:about, J2 links.
 
-PREFIX cmas:   <https://w3id.org/callmeaspaceman/def#>
+PREFIX schema: <https://schema.org/>
 PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
-PREFIX dct:    <http://purl.org/dc/terms/>
-PREFIX source: <https://w3id.org/callmeaspaceman/id/source/>
+PREFIX esco:   <http://data.europa.eu/esco/model#>
 
-SELECT ?area ?required ?taught ?requiredAndCovered
+SELECT ?category ?required ?taught ?requiredAndCovered
        (ROUND(100 * ?requiredAndCovered / ?required) AS ?coveragePct)
-       ?mergedSkills
+       ?linkedSkills
 WHERE {
-  ?a a cmas:SkillArea ; skos:prefLabel ?area .
-  { SELECT ?a (COUNT(DISTINCT ?s) AS ?required)
-    WHERE { ?job cmas:requiresEssentialSkill ?s . ?s skos:broader+ ?a . ?a a cmas:SkillArea . }
-    GROUP BY ?a }
-  { SELECT ?a (COUNT(DISTINCT ?s) AS ?taught)
-    WHERE { ?course cmas:teaches ?s . ?s skos:broader+ ?a . ?a a cmas:SkillArea . }
-    GROUP BY ?a }
+  ?c skos:inScheme <http://example.org/coursera/scheme/categories> ; skos:prefLabel ?category .
+  { SELECT ?c (COUNT(DISTINCT ?s) AS ?required)
+    WHERE { ?job esco:relatedEssentialSkill ?s . ?s skos:broader+ ?g . ?g skos:broadMatch ?c . }
+    GROUP BY ?c }
+  { SELECT ?c (COUNT(DISTINCT ?t) AS ?taught)
+    WHERE { ?course schema:about ?c ; schema:teaches ?t . }
+    GROUP BY ?c }
   OPTIONAL {
-    { SELECT ?a (COUNT(DISTINCT ?s) AS ?requiredAndCovered)
-      WHERE { ?job cmas:requiresEssentialSkill ?s .
-              ?course cmas:teaches ?t . ?t skos:broader* ?s .
-              ?s skos:broader+ ?a . ?a a cmas:SkillArea . }
-      GROUP BY ?a } }
+    { SELECT ?c (COUNT(DISTINCT ?s) AS ?requiredAndCovered)
+      WHERE { ?job esco:relatedEssentialSkill ?s .
+              ?course schema:teaches ?t . ?t skos:closeMatch|skos:broadMatch ?e . ?e skos:broader* ?s .
+              ?s skos:broader+ ?g . ?g skos:broadMatch ?c . }
+      GROUP BY ?c } }
   OPTIONAL {
-    { SELECT ?a (COUNT(DISTINCT ?s) AS ?mergedSkills)
-      WHERE { ?s dct:source source:coursera , source:esco ; skos:broader+ ?a . ?a a cmas:SkillArea . }
-      GROUP BY ?a } }
+    { SELECT ?c (COUNT(DISTINCT ?t) AS ?linkedSkills)
+      WHERE { ?course schema:about ?c ; schema:teaches ?t . ?t skos:closeMatch|skos:broadMatch ?e . }
+      GROUP BY ?c } }
 }
 ORDER BY DESC(?coveragePct)

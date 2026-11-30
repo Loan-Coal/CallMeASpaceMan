@@ -2,17 +2,18 @@
 # "Which courses best prepare me to become a data analyst?"
 #
 # Why interesting: the core use case, and it needs BOTH sources — the job and its essential/optional
-# skills come from ESCO, the courses and the skills they teach from Coursera; they meet in OUR thesaurus.
-# - A course covers a required skill if it teaches it OR a narrower one (skos:broader*), e.g. a course
-#   teaching "Scrum" covers "ICT project management methodologies" although no label is shared.
-# - Score = 2 x essential skills covered + 1 x optional skills covered (ESCO's distinction, kept in our model).
-# - Multilingual thesaurus: courses in Arabic, Spanish, French... are ranked too.
+# skills come from ESCO, the courses and the skills they teach from Coursera; they meet through the links.
+# - A course COVERS a required skill if a skill it teaches is linked to it (skos:closeMatch) or to a narrower
+#   ESCO skill (skos:broadMatch, then skos:broader*), e.g. a course teaching "Scrum" covers
+#   "ICT project management methodologies" although no label is shared. Fuzzy links (relatedMatch) never count.
+# - Score = 2 x essential skills covered + 1 x optional skills covered (ESCO's distinction).
+# - Multilingual labels: courses in Arabic, Spanish, French... are ranked too.
 # (Iteration: v1 counted essential skills only -> every course for "ICT project manager" tied at 1.)
-# Graph parts: cmas:Job, both requirement properties, cmas:teaches, skos:broader (thesaurus), course facts.
+# Graph parts: esco:Occupation, both requirement properties, schema:teaches, J2 links, ESCO hierarchy, course facts.
 
-PREFIX cmas: <https://w3id.org/callmeaspaceman/def#>
-PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX esco:   <http://data.europa.eu/esco/model#>
 
 SELECT ?title ?language ?level ?rating ?score ?essentialCovered ?optionalCovered
 WHERE {
@@ -22,20 +23,21 @@ WHERE {
            (SUM(IF(?weight = 1, 1, 0)) AS ?optionalCovered)
     WHERE {
       { SELECT DISTINCT ?course ?required ?weight WHERE {
-          ?job a cmas:Job ; skos:prefLabel "data analyst"@en .
-          { ?job cmas:requiresEssentialSkill ?required . BIND (2 AS ?weight) }
+          ?job a esco:Occupation ; skos:prefLabel "data analyst"@en .
+          { ?job esco:relatedEssentialSkill ?required . BIND (2 AS ?weight) }
           UNION
-          { ?job cmas:requiresOptionalSkill ?required . BIND (1 AS ?weight) }
-          ?course cmas:teaches ?taught .
-          ?taught skos:broader* ?required .          # the skill itself, or a narrower one
+          { ?job esco:relatedOptionalSkill ?required . BIND (1 AS ?weight) }
+          ?course schema:teaches ?taught .
+          ?taught skos:closeMatch|skos:broadMatch ?escoSkill .
+          ?escoSkill skos:broader* ?required .        # the skill itself, or a narrower one
       } }
     }
     GROUP BY ?course
   }
-  ?course rdfs:label ?title ;
-          cmas:language ?language .
-  OPTIONAL { ?course cmas:level/skos:prefLabel ?level }
-  OPTIONAL { ?course cmas:rating ?rating }
+  ?course schema:name ?title ;
+          schema:inLanguage ?language .
+  OPTIONAL { ?course schema:educationalLevel/skos:prefLabel ?level }
+  OPTIONAL { ?course schema:aggregateRating/schema:ratingValue ?rating }
 }
 ORDER BY DESC(?score) DESC(?rating)
 LIMIT 15

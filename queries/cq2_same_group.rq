@@ -2,19 +2,17 @@
 # "Which essential skills of a data analyst does NO course teach, and which beginner courses
 #  teach something in the same skill group instead?"
 #
-# Why interesting: it uses the GRANULARITY we kept. ESCO's group tree (our cmas:SkillGroup concepts)
-# is finer than Coursera's 10 categories, so "same area" means the same specific group
-# (e.g. "analysing and evaluating information and data"), not just "Data Science".
-# Negation (FILTER NOT EXISTS) finds the gaps; the thesaurus finds the group; Coursera gives the
-# level-filtered courses. A course qualifies if it teaches any skill below that group (skos:broader+).
+# Why interesting: it uses ESCO's group tree, finer than Coursera's 10 categories, so "same area" means
+# the same specific group (e.g. "analysing and evaluating information and data"), not just "Data Science".
+# Negation (FILTER NOT EXISTS) finds the gaps; the hierarchy finds the group; Coursera gives the
+# level-filtered courses. A course qualifies if a skill it teaches is linked to a skill below that group.
 # (Iteration: v1 enumerated every sibling skill of the group -> 99 s; v2 climbed from course skills -> 77 s
-#  (bad join order). v3 = two small subqueries joined on the group: same 18 rows, < 1 s.)
-# Graph parts: requirements, negation over cmas:teaches + skos:broader*, cmas:SkillGroup, cmas:level.
+#  (bad join order). v3 = two small subqueries joined on the group: same rows, < 1 s.)
+# Graph parts: requirements, negation over schema:teaches + J2 links + skos:broader*, ESCO groups, level.
 
-PREFIX cmas:  <https://w3id.org/callmeaspaceman/def#>
-PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
-PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX level: <https://w3id.org/callmeaspaceman/id/level/>
+PREFIX schema: <https://schema.org/>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX esco:   <http://data.europa.eu/esco/model#>
 
 SELECT ?gapSkill ?group
        (COUNT(DISTINCT ?course) AS ?beginnerCourses)
@@ -22,22 +20,24 @@ SELECT ?gapSkill ?group
 WHERE {
   # (1) the gaps of the job and their immediate group
   { SELECT ?gap ?g WHERE {
-      ?job a cmas:Job ; skos:prefLabel "data analyst"@en ;
-           cmas:requiresEssentialSkill ?gap .
+      ?job a esco:Occupation ; skos:prefLabel "data analyst"@en ;
+           esco:relatedEssentialSkill ?gap .
       # a gap: no course teaches the skill, nor anything narrower
-      FILTER NOT EXISTS { ?anyCourse cmas:teaches ?t . ?t skos:broader* ?gap . }
+      FILTER NOT EXISTS { ?anyCourse schema:teaches ?t . ?t skos:closeMatch|skos:broadMatch ?e .
+                          ?e skos:broader* ?gap . }
       ?gap skos:broader ?g .
-      ?g a cmas:SkillGroup .
+      ?g skos:inScheme <http://data.europa.eu/esco/concept-scheme/skills-hierarchy> .
   } }
   # (2) beginner courses and every group above the skills they teach
   { SELECT DISTINCT ?course ?g WHERE {
-      ?course cmas:level level:beginner ;
-              cmas:teaches ?taught .
-      ?taught skos:broader+ ?g .
-      ?g a cmas:SkillGroup .
+      ?course schema:educationalLevel <http://example.org/coursera/level/beginner> ;
+              schema:teaches ?taught .
+      ?taught skos:closeMatch|skos:broadMatch ?e .
+      ?e skos:broader+ ?g .
+      ?g skos:inScheme <http://data.europa.eu/esco/concept-scheme/skills-hierarchy> .
   } }
   # joined on ?g: the course teaches something in the gap's group
-  ?course rdfs:label ?title .
+  ?course schema:name ?title .
   ?gap skos:prefLabel ?gapSkill .  FILTER (lang(?gapSkill) = "en")
   ?g   skos:prefLabel ?group .     FILTER (lang(?group) = "en")
 }

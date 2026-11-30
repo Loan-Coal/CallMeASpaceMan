@@ -33,6 +33,7 @@ access-structure,Access Structure,en
 accessibility,Accessibility,en
 accommodations-and-modifications,accommodations and modifications,en
 accomodation,accomodation,en
+accounting,Accounting,en
 accounting-analysis,Accounting Analysis,en
 accounting-concepts-and-measurement,Accounting Concepts and Measurement,en
 accounting-cycle,Accounting Cycle,en
@@ -79,7 +80,9 @@ administracion-de-rrhh,Administración de RRHH,es
 administracion-del-negocio,Administración del negocio,es
 administration-of-justice,administration of justice.,en
 administrative-controls,administrative controls,en
+adobe-illustrator,Adobe Illustrator,en
 adobe-indesign,Adobe Indesign,en
+adobe-photoshop,Adobe Photoshop,en
 adobe-spark,Adobe Spark,en
 adobe-xd,Adobe XD,en
 adoption,Adoption,en
@@ -97,10 +100,12 @@ advertising,Advertising,en
 advertising-campaign,Advertising Campaign,en
 advertising-effectiveness-evaluation,Advertising Effectiveness Evaluation,en
 advertising-strategy,Advertising Strategy,en
+advertising-techniques,Advertising Techniques,en
 advice-for-model-development,Advice for Model Development,en
 advocacy,Advocacy,en
 aeronautics,Aeronautics,en
 aerospace,Aerospace,en
+aerospace-engineering,Aerospace Engineering,en
 affordable-care-act,Affordable Care Act,en
 africa,Africa,en
 agent-based-model,Agent-Based Model,en
@@ -117,6 +122,9 @@ agility,Agility,en
 agregacion-de-datos,Agregación de datos,es
 agregation-des-donnees,Agrégation des données,fr
 agriculture-and-food-security,agriculture and food security,en
+agroecology,Agroecology,en
+agroforestry,Agroforestry,en
+agronomy,Agronomy,en
 agua,agua,es
 agua-y-saneamiento,agua y saneamiento,es
 ai-as-a-thought-partner,AI as a thought-partner,en
@@ -145,12 +153,15 @@ aids,AIDS,en
 air-quality-monitoring,Air Quality Monitoring,en
 airflow-web,Airflow web,en
 airplane-conception-and-validation,Airplane conception and validation,en
+ajax-programming-language,Ajax (Programming Language),en
 alcatel-business-communications,Alcatel Business Communications,en
 alerts,alerts,en
+algebra,Algebra,en
 algorithm-design,Algorithm Design,en
 algorithmes-et-techniques-de-chiffrement,Algorithmes et techniques de chiffrement,fr
 algorithmic-bias,Algorithmic Bias,en
 algorithmic-trading,Algorithmic Trading,en
+algorithms,Algorithms,en
 algorithms-on-strings,Algorithms On Strings,en
 allergy-asthma,Allergy/asthma,en
 almacenamiento-de-datos-no-tradicionales,almacenamiento de datos no tradicionales,es
@@ -176,6 +187,7 @@ analisis-criti,Análisis críti,es
 analisis-critico,Análisis crítico,es
 analisis-de-amenazas,Análisis de amenazas,es
 analisis-de-circuitos,Análisis de Circuitos,es
+analisis-de-datos,análisis de datos,es
 analisis-de-evidencia-digital-y-computo-u202fforense,Análisis de evidencia digital y computo\u202fforense,es
 analisis-de-obras-de-arte,Análisis de obras de arte,es
 analisis-de-problemas,Análisis de problemas,es
@@ -229,10 +241,13 @@ angular-momentum,angular momentum,en
 angularjs,Angularjs,en
 animal,Animal,en
 animal-behavior,Animal Behavior,en
+animal-welfare,Animal welfare,en
 animation,Animation,en
 anomaly-detection,Anomaly Detection,en
+ansible,Ansible,en
 ansible-modules,Ansible Modules,en
 ansible-roles,Ansible Roles,en
+anthropology,Anthropology,en
 anti-pattern,Anti-Pattern,ar
 anti-racism,anti-racism,en
 anti-racism-terms,Anti-Racism Terms,en
@@ -309,6 +324,7 @@ arbitration,Arbitration,en
 arcgis,arcgis,en
 arcgis-pro,arcgis pro,en
 archaeological-techniques,archaeological techniques,en
+archaeology,archaeology,en
 architecting,Architecting,en
 architecting-on-aws,Architecting on AWS,en
 architectural-compliance,Architectural Compliance,en
@@ -327,6 +343,7 @@ arranging,arranging,en
 arrays,Arrays,en
 art,Art,en
 art-direction,Art Direction,en
+art-history,Art History,en
 artes-visuales,Artes visuales,es
 artifical-intelligence,Artifical Intelligence,en
 artificial-intelligence-ai,Artificial Intelligence (AI),en
@@ -342,12 +359,14 @@ asian-american-identity,Asian-American Identity,en
 asking-effective-questions,Asking Effective Questions,en
 asking-questions,Asking Questions,en
 asking-the-right-questions,Asking the right questions,en
+asp-dot-net,asp.net,en
 asp-dot-net-core,Asp.Net Core,en
 asp-dot-net-fundamentals,ASP.NET Fundamentals,en
 assembling-a-successful-team,Assembling a successful team,en
 assembly-language,Assembly Language,en
 assembly-languages,Assembly Languages,en
 assembly-methods,Assembly Methods,en
+assertiveness,Assertiveness,en
 assessing-writing,Assessing Writing,en
 assessing-your-balance,Assessing your balance,en
 assessment,assessment,en
@@ -356,10 +375,12 @@ asset,Asset,en
 asset-accounting,Asset Accounting,en
 asset-allocation,Asset Allocation,en
 asset-classification,asset classification,en
+asset-management,Asset Management,en
 assigning-a-devil-s-advocate,Assigning a devil’s advocate,en
 association,association,en
 astrobiology,Astrobiology,en
 astronauts,Astronauts,en
+astronomy,Astronomy,en
 astrophysics,Astrophysics,en
 asymmetric-multi-core-processing,Asymmetric Multi-core Processing,en
 ataques-historicos-a-la-ciberseguridad,Ataques históricos a la ciberseguridad,es
@@ -388,6 +409,7 @@ audit-system,Audit System,en
 auditing,Auditing,en
 augmentation,Augmentation,en
 augmented-intelligence,Augmented Intelligence,en
+augmented-reality-ar,Augmented reality (AR),en
 augur,Augur,en
 aunt,aunt,en
 aurally-identify-chords,Aurally identify chords,en
@@ -581,6 +603,7 @@ bastion,Bastion,en
 batteries,Batteries,en
 battery-charging,battery charging,en
 battery-health,Battery Health,en
+battery-management-systems,battery management systems,en
 battery-technology,Battery Technology,en
 battery-types,battery types,en
 bayes-theorem,"""Bayes Theorem""",en
@@ -637,10 +660,15 @@ bioinformatics,Bioinformatics,en
 bioinformatics-algorithms,Bioinformatics Algorithms,en
 bioinformatics-analysis,Bioinformatics Analysis,en
 biological-neuron-model,Biological Neuron Model,en
+biology,Biology,en
 biomanufacturing,biomanufacturing,en
+biomarkers,Biomarkers,en
 biometria-y-metricas,biometría y metricas,es
+biometrics,Biometrics,en
 bioprocess-engineering,bioprocess engineering,en
 biopython,Biopython,en
+biostatistics,Biostatistics,en
+biotechnology,Biotechnology,en
 bit,.bit,en
 bitbucket,Bitbucket,en
 bitcoin,Bitcoin,en
@@ -650,10 +678,12 @@ black-hole,Black Hole,en
 black-scholes-model,black scholes model,en
 blender,Blender,en
 blob-storage-replication,Blob Storage Replication,en
+blockchain,Blockchain,en
 blockchain-and-artificial-intelligence,blockchain and artificial intelligence,en
 blockchain-and-cryptocurrency,Blockchain and Cryptocurrency,en
 blockchain-as-a-business-solution,blockchain as a business solution,en
 blockchain-mechanics,Blockchain Mechanics,en
+blockchain-platforms,Blockchain Platforms,en
 blockchain-technology-implementation,Blockchain Technology Implementation,en
 blockchain-y-la-inteligencia-artificial,blockchain y la inteligencia artificial,es
 blockchains,Blockchains,en
@@ -691,6 +721,7 @@ breast-cancer,Breast Cancer,en
 breastfeeding,Breastfeeding,en
 breastfeeding-promotion,Breastfeeding promotion,en
 breathing,breathing,en
+breathing-techniques,Breathing Techniques,en
 brevity,Brevity,en
 broadcast,Broadcast,en
 budget,Budget,en
@@ -707,6 +738,7 @@ building-a-coalition,Building a coalition,en
 building-a-response-repertoire,Building a response repertoire,en
 building-a-solution,Building a Solution,en
 building-bonds-rooted-in-growth,Building bonds rooted in growth,en
+building-codes,Building Codes,en
 building-community,building community,en
 building-computers,Building Computers,en
 building-customer-loyalty,Building customer loyalty,en
@@ -726,9 +758,11 @@ business-accounting,business accounting,en
 business-accumen,Business Accumen,en
 business-acumen,business acumen,en
 business-administration,Business Administration,en
+business-analysis,Business Analysis,en
 business-analysis-methodology,Business Analysis Methodology,en
 business-analysis-planning,Business Analysis Planning,en
 business-analysis-skills-and-knowledge,Business analysis skills and knowledge,en
+business-analytics,Business Analytics,en
 business-and-accounting-analysis,معرفة Business & Accounting Analysis,ar
 business-and-process-analysis,Business and process analysis,en
 business-applications,Business Applications,en
@@ -736,6 +770,7 @@ business-background,Business background,en
 business-case,Business Case,en
 business-case-analysis,Business Case Analysis,zh
 business-case-development,Business Case Development,en
+business-communication,Business Communication,en
 business-competition,business competition,en
 business-continuity,Business Continuity,en
 business-copyright-law,Business Copyright Law,en
@@ -749,7 +784,9 @@ business-ethics,Business Ethics,en
 business-focus,business focus,en
 business-forecasting,Business Forecasting,en
 business-hypothesis-testing,Business hypothesis testing,en
+business-intelligence,Business Intelligence,en
 business-intelligence-tools,Business Intelligence Tools,en
+business-law,Business Law,en
 business-manager,Business Manager,en
 business-marketing,Business Marketing,en
 business-model,Business Model,en
@@ -784,6 +821,7 @@ business-writing,Business Writing,en
 bussiness,Bussiness,en
 c-c-plus-plus,C/C++,en
 c-dynamic-memory-allocation,C Dynamic Memory Allocation,en
+c-plus-plus,C++,en
 c-plus-plus-11,C++11,en
 c-plus-plus-conditional,C++ conditional,en
 c-plus-plus-containers-in-the-stl,C++ Containers in the STL,en
@@ -794,7 +832,8 @@ c-plus-plus-i-o,C++ I/O,en
 c-plus-plus-nested-decision-constructs,C++ nested decision constructs,en
 c-plus-plus-switch,C++ switch,en
 c-programming,C Programming,en
-c-sharp-c-sharp-programming-language,C sharp (C#) Programming Language,en
+c-sharp-c-sharp-programming-language,C Sharp (C#) (Programming Language),en
+c-sharp-c-sharp-programming-language-2,C sharp (C#) Programming Language,en
 c-sharp-object-oriented-programming,C# object-oriented programming,en
 c-sharp-vuforia,C# Vuforia,en
 cadre-de-cybersecurite-csf-du-nist,Cadre de cybersécurité (CSF) du NIST,fr
@@ -841,6 +880,7 @@ capitals-assessment,capitals assessment,en
 carbon-footprint,Carbon Footprint,en
 carbon-footprint-data,Carbon Footprint Data,en
 cardiorespiratory,Cardiorespiratory,en
+cardiovascular-system,Cardiovascular system,en
 cardiovascular-understanding,Cardiovascular understanding,en
 care,care,en
 career,Career,en
@@ -855,6 +895,7 @@ caregiver-support,Caregiver Support,en
 caregiving,caregiving,en
 cargo,Cargo,en
 carnet-de-voyage,Carnet de voyage,fr
+cartography,Cartography,en
 cascading-style-sheets-css,Cascading Style Sheets (CSS),en
 case-control-study,Case-Control Study,en
 case-management,Case Management,en
@@ -901,8 +942,10 @@ chatgpt,ChatGPT,en
 chatgpt-advanced-data-analysis,ChatGPT Advanced Data Analysis,en
 chatterbot,Chatterbot,en
 checklists,Checklists,en
+chef,Chef,en
 chemical-classification,Chemical Classification,en
 chemical-engineering,Chemical Engineering,en
+chemistry,Chemistry,en
 child,child,ar
 child-care,Child Care,en
 child-guidance,Child Guidance,en
@@ -922,8 +965,10 @@ church-administration,church administration,en
 ci-cd,CI/CD,en
 ci-cd-pipeline,CI/CD Pipeline,en
 ci-cd-pipelines,CI/CD Pipelines,en
+ciberseguridad,Ciberseguridad,es
 ciberserguridad,ciberserguridad,es
 cicd-pipeline,CICD Pipeline,en
+ciencia-de-datos,Ciencia de Datos,es
 circuit-design,Circuit Design,en
 circuitos-trifasicos,Circuitos trifásicos,es
 circuits,circuits,en
@@ -940,6 +985,7 @@ city-planning,City Planning,en
 ciudadania,Ciudadanía,es
 ciudadania-digital,Ciudadanía digital,es
 civic-engagement,Civic Engagement,en
+civil-engineering,Civil Engineering,en
 clapping,Clapping,en
 clarificacion-de-actitudes,Clarificación de actitudes,es
 clarity,Clarity,en
@@ -1087,6 +1133,7 @@ communicating-results,Communicating Results,en
 communicating-scientific-ideas,Communicating scientific ideas,en
 communicating-scientific-information,Communicating scientific information,en
 communicating-with-others-in-person,Communicating with others in person,en
+communication,Communication,en
 communication-and-collaboration,Communication & Collaboration,en
 communication-and-engagement,Communication and Engagement,en
 communication-design,Communication Design,en
@@ -1115,6 +1162,7 @@ compete-on-the-internal-market,Compete on the Internal Market,en
 competence-human-resources,Competence (Human Resources),en
 competencias-ciudadanas,competencias ciudadanas,es
 competition-economics,Competition,en
+competition-law,Competition Law,en
 competitive-analysis,Competitive Analysis,en
 competitive-lifecycle,Competitive Lifecycle,en
 competitive-position,Competitive Position,en
@@ -1148,7 +1196,9 @@ comptia-a-plus,CompTIA A+,en
 comptia-certifications,CompTIA Certifications,en
 comptia-itf-plus,CompTIA ITF+,en
 computation,Computation,en
+computational-biology,Computational Biology,en
 computational-creativity,Computational Creativity,en
+computational-fluid-dynamics-cfd,Computational Fluid Dynamics (CFD),en
 computational-neuroscience,Computational Neuroscience,en
 computational-phenotyping,Computational Phenotyping,en
 computational-thinking,Computational Thinking,en
@@ -1160,6 +1210,8 @@ computer-aided-manufaturing,Computer-aided manufaturing,en
 computer-animation,Computer Animation,en
 computer-architecture,Computer Architecture,en
 computer-coding,Computer Coding,en
+computer-forensics,Computer Forensics,en
+computer-graphics-cg,Computer Graphics (CG),en
 computer-hardware,Computer Hardware,en
 computer-language,Computer Language,en
 computer-literacy,Computer literacy,en
@@ -1167,15 +1219,19 @@ computer-memory,Computer Memory,es
 computer-network,Computer Network,en
 computer-networks,Computer Networks,en
 computer-program,Computer Program,en
+computer-programming,Computer Programming,en
 computer-programming-tools,Computer Programming Tools,en
 computer-programs-algorithms,computer programs/algorithms,en
+computer-science,Computer Science,en
 computer-science-fundamentals,computer science fundamentals,en
 computer-security-incident-management,Computer Security Incident Management,en
 computer-software,Computer Software,en
 computer-troubleshooting,Computer Troubleshooting,en
+computer-vision,Computer Vision,en
 computing,computing,en
 computing-ethics,Computing Ethics,en
 computing-frameworks,Computing Frameworks,en
+comunicacion,Comunicación,es
 comunicacion-asertiva,Comunicación asertiva,es
 comunicacion-efectiva,Comunicación efectiva,es
 concatenation,Concatenation,en
@@ -1213,6 +1269,7 @@ configuring-amazon-aurora-global-databases,Configuring Amazon Aurora Global Data
 configuring-and-managing-azure-virtual-networks,Configuring and Managing Azure Virtual Networks,en
 configuring-aws-for-elastic-container-service,Configuring AWS for Elastic Container Service,en
 configuring-devices,Configuring devices,en
+conflict-management,Conflict Management,en
 conflict-resolution,conflict resolution,en
 conformal-mapping,Conformal Mapping,en
 confounding,Confounding,en
@@ -1242,6 +1299,7 @@ consulting,Consulting,en
 consumer-behaviour,Consumer Behaviour,en
 consumer-network,Consumer Network,en
 consumer-neuroscience,Consumer Neuroscience,en
+contabilidad,Contabilidad,es
 contact-management,Contact management,en
 contact-tracing,Contact Tracing,en
 container,container,en
@@ -1258,6 +1316,7 @@ continuous-delivery,Continuous Delivery,en
 continuous-development,Continuous Development,en
 continuous-integration,Continuous Integration,en
 continuous-random-variables,continuous random variables,en
+contract-law,Contract Law,en
 contract-negotiation,Contract Negotiation,en
 contract-negotiations,Contract Negotiations,en
 contractile-properties-of-motor-units,Contractile properties of motor units,en
@@ -1271,6 +1330,7 @@ control-of-locomotion,Control of locomotion,en
 control-of-movement-by-the-brain,Control of movement by the brain,en
 control-of-muscle-force,Control of muscle force,en
 control-of-nonlinear-attitude,control of nonlinear attitude,en
+control-systems,Control systems,en
 controllable-generation,Controllable Generation,en
 controlling,controlling,en
 conversational-ai-solutions,Conversational AI Solutions,en
@@ -1295,7 +1355,9 @@ corporate-finance,Corporate Finance,en
 corporate-governance,Corporate Governance,en
 corporate-innovation,corporate innovation,en
 corporate-investments,Corporate Investments,en
+corporate-social-responsibility,Corporate Social Responsibility,en
 corporate-strategy,Corporate strategy,en
+corporate-sustainability,Corporate Sustainability,en
 correlation-and-dependence,Correlation And Dependence,en
 corruption,Corruption,en
 cortex-m,Cortex-M,en
@@ -1379,6 +1441,7 @@ crisis,Crisis,en
 crisis-communication,Crisis Communication,en
 crisis-control,Crisis Control,en
 crisis-epilepsia,crisis epilepsia,es
+crisis-intervention,Crisis Intervention,en
 crisis-leadership,Crisis leadership,en
 crisis-management,Crisis Management,en
 crisp-dm,CRISP-DM,en
@@ -1392,8 +1455,10 @@ cross-cultural-communication,Cross-Cultural Communication,en
 cross-cultural-skills,Cross-Cultural Skills,en
 cross-functional-team-dynamics,Cross-Functional Team Dynamics,en
 cross-site-scripting,Cross-Site Scripting,en
+crowdfunding,Crowdfunding,en
 crowdsourcing,crowdsourcing,en
 crt0,Crt0,en
+cryptocurrency,Cryptocurrency,en
 cryptographic-attacks,Cryptographic Attacks,en
 cryptographic-hardware,Cryptographic Hardware,en
 cryptographic-hash-function-crhf,Cryptographic Hash Function (CRHF),en
@@ -1451,9 +1516,11 @@ customer-outreach,Customer Outreach,en
 customer-persona-development,Customer Persona Development,en
 customer-psychology,Customer Psychology,en
 customer-readiness,Customer Readiness,en
+customer-relationship-management-crm,Customer Relationship Management (CRM),en
 customer-retention,Customer Retention,en
 customer-satisfaction,Customer Satisfaction,en
 customer-segmentation-analysis,customer segmentation analysis,en
+customer-service,Customer Service,en
 customer-support,Customer Support,en
 customer-value-based-pricing,Customer Value-based Pricing,en
 customer-willingness-to-pay,Customer Willingness to Pay,en
@@ -1470,6 +1537,7 @@ cyber-security-regulation,Cyber-Security Regulation,en
 cyberattacks,Cyberattacks,en
 cybercrime,Cybercrime,en
 cybergis,CyberGIS,en
+cybersecurite,Cybersécurité,fr
 cybersecurity,Cybersecurity,en
 cybersecurity-analyst,cybersecurity analyst,en
 cybersecurity-careers,Cybersecurity Careers,en
@@ -1536,6 +1604,7 @@ data-driven-decisions,Data-driven decisions,en
 data-driven-innovation,Data-Driven Innovation,en
 data-encodings-and-autoencoders,data encodings and autoencoders,en
 data-engineer,Data Engineer,en
+data-ethics,Data Ethics,en
 data-evaluation,Data Evaluation,en
 data-extraction,Data Extraction,en
 data-factory,Data Factory,en
@@ -1555,6 +1624,7 @@ data-management,Data Management,en
 data-management-plan,Data Management Plan,en
 data-manipulation,Data Manipulation,en
 data-migration,Data Migration,en
+data-mining,Data Mining,en
 data-mining-for-clustering-and-association,Data Mining for Clustering and Association,en
 data-mining-for-prediction-and-explanation,Data Mining for Prediction and Explanation,en
 data-mining-project-design-and-implementation,data mining project design and implementation,en
@@ -1567,6 +1637,7 @@ data-preparation,Data Preparation,en
 data-preperation,data preperation,en
 data-processing,Data Processing,en
 data-quality,Data Quality,en
+data-quality-assessment,Data Quality Assessment,en
 data-quality-framework,Data Quality Framework,en
 data-quality-management,Data Quality Management,en
 data-querying,data querying,en
@@ -1574,10 +1645,12 @@ data-recovery,Data Recovery,en
 data-reporting,Data Reporting,en
 data-restructuring,Data Restructuring,en
 data-scien,Data Scien,en
+data-science,Data Science,en
 data-science-methodology,Data Science Methodology,en
 data-scientist,Data scientist,en
 data-scraping,Data Scraping,en
 data-security,Data Security,en
+data-storage,Data Storage,en
 data-store,Data Store,en
 data-storytelling,Data storytelling,en
 data-structure,Data Structure,en
@@ -1595,6 +1668,7 @@ data-visualization-fundamentals,Data Visualization Fundamentals,en
 data-visualization-software,Data Visualization Software,en
 data-visualization-tools,Data visualization tools,en
 data-visualizations,data visualizations,en
+data-warehouse,Data Warehouse,en
 data-warehouse-processing,Data Warehouse Processing,en
 data-warehousing,Data Warehousing,en
 data-wrangling,Data Wrangling,en
@@ -1603,6 +1677,7 @@ database-architecture,Database Architecture,en
 database-backup,database backup,en
 database-basics,Database basics,en
 database-db-design,Database (DB) Design,en
+database-dbms,Database (DBMS),en
 database-diagramming,Database Diagramming,en
 database-management,database management,en
 database-optimization,Database Optimization,en
@@ -1616,6 +1691,7 @@ dataflow,Dataflow,en
 dataset,dataset,en
 dataviz,مؤثرات عرض البيانات (DataViz),ar
 dax,DAX,en
+db2,DB2,en
 dbeaver,dbeaver,en
 dc-dc-converters,DC-DC converters,en
 dc-fast-charging,DC fast charging,en
@@ -1641,6 +1717,7 @@ decision-tree,Decision Tree,en
 decision-trees,Decision Trees,en
 declines-during-healthy-aging,Declines during healthy aging,en
 decontamination,Decontamination,en
+deep-learning,Deep Learning,en
 deep-learning-and-validation,deep learning and validation,en
 defeating-procrastination,Defeating Procrastination,en
 defeatism,defeatism,es
@@ -1682,6 +1759,7 @@ deploying-bots-to-automate-business-processes,Deploying Bots to automate busines
 deploying-vpns-and-ssl-ssh-encryption,Deploying VPNs and SSL/SSH encryption,en
 deployment-and-resource-provisioning,Deployment and resource provisioning,en
 deployment-pipelines,Deployment Pipelines,en
+depreciation,Depreciation,en
 derechos-de-autor,Derechos de autor,es
 derivation-of-ols-parameters,Derivation of OLS parameters,en
 derivative,Derivative,en
@@ -1696,6 +1774,7 @@ desarrollo-de-pensamiento-critico,Desarrollo de pensamiento crítico,es
 desarrollo-de-pensamiento-sistemico,Desarrollo de pensamiento sistémico.,es
 desarrollo-humano,Desarrollo humano,es
 desarrollo-infantil-temprano,Desarrollo infantil temprano,es
+desarrollo-personal,Desarrollo personal,es
 desarrollo-profesional,desarrollo profesional,es
 desarrollo-sostenible,Desarrollo sostenible,es
 desastres,Desastres,es
@@ -1719,6 +1798,7 @@ design-heuristics,Design Heuristics,en
 design-highly-available-secure-networks,Design highly available secure networks,en
 design-lasers,design lasers,en
 design-leadership,Design Leadership,en
+design-management,Design Management,en
 design-of-autonomous-electric-vehicles,Design of Autonomous Electric Vehicles,en
 design-of-experiments,design of experiments,en
 design-of-sensor-systems,Design of Sensor Systems,en
@@ -1727,6 +1807,7 @@ design-reports,Design Reports,en
 design-research,design research,en
 design-technique,design technique,en
 design-theory,Design Theory,en
+design-thinking,Design Thinking,en
 design-value-based-payment-models,design value based payment models,en
 design-visioning,Design Visioning,en
 designing-a-stress-test,Designing a Stress Test,en
@@ -1763,6 +1844,7 @@ device-analysis,device analysis,en
 device-modeling,Device modeling,en
 device-programming,Device Programming,en
 device-simulation,Device simulation,en
+devops,Devops,en
 devops-admin,DevOps admin,en
 devsecops,DevSecOps,en
 dia,Dia,en
@@ -1809,10 +1891,12 @@ digital-fashion-design,Digital Fashion Design,en
 digital-footprint,Digital Footprint,en
 digital-forensics,Digital Forensics,en
 digital-health,Digital Health,en
+digital-image-processing,Digital Image Processing,fr
 digital-leadership,Digital Leadership,en
 digital-literacy,digital literacy,en
 digital-marketing,Digital Marketing,en
 digital-marketing-kpis,Digital marketing KPIs,en
+digital-media,Digital Media,en
 digital-network-architecture,Digital Network Architecture,en
 digital-research,Digital Research,en
 digital-signature,digital signature,en
@@ -1824,6 +1908,7 @@ digital-transformation-in-fashion,Digital Transformation in Fashion,en
 digital-transformation-of-law,digital transformation of law,en
 digital-trends,Digital Trends,en
 digital-twins,Digital Twins,en
+digitalizacion,Digitalización,es
 digitalizacion-de-gobierno,Digitalización de gobierno,es
 digitalization-in-fashion,Digitalization in Fashion,en
 digitizing,Digitizing,es
@@ -1871,6 +1956,7 @@ disruptive-innovation,Disruptive Innovation,en
 dissection,Dissection,en
 distinguish-between-leadership-and-management,Distinguish between leadership and management,en
 distributed-algorithm,Distributed Algorithm,en
+distributed-computing,Distributed Computing,en
 distributed-version-control-drcs,Distributed Version Control (DRCS),en
 distributed-version-control-systems-dvcs,Distributed Version Control Systems (DVCS),en
 distribution-strategies,Distribution Strategies,en
@@ -1947,12 +2033,15 @@ earth-economics,Earth Economics,en
 easing-pain-and-suffering,Easing Pain and Suffering,en
 ec2,EC2,en
 ecc-error-correction-code,ECC (Error Correction Code),en
+eclipse-software,Eclipse (Software),en
+ecology,Ecology,en
 econometric-model,Econometric Model,en
 econometrics,Econometrics,en
 economic-analysis,Economic Analysis,en
 economic-growth,Economic Growth,en
 economic-policy,Economic Policy,en
 economic-systems,Economic Systems,en
+economics,Economics,en
 economics-of-cybersecurity,economics of cybersecurity,en
 economie-et-management-des-medias,Economie et management des médias,fr
 economy,Economy,en
@@ -1999,6 +2088,7 @@ electric-vehicles,Electric Vehicles,en
 electrical-activation-signals,Electrical activation signals,en
 electrical-commissioning,Electrical Commissioning,en
 electrical-design,Electrical Design,en
+electrical-engineering,Electrical Engineering,en
 electrical-field,Electrical Field,en
 electrical-properties-of-excitable-membranes,Electrical properties of excitable membranes,en
 electrical-protection-and-equipments,Electrical Protection and Equipments,en
@@ -2010,6 +2100,8 @@ electronic-device-design,electronic device design,en
 electronic-digital-instrument,Electronic Digital Instrument,en
 electronic-health-records,Electronic Health Records,en
 electronic-packaging,Electronic Packaging,en
+electronica,Electrónica,es
+electronics,Electronics,en
 elementary-algebra,Elementary Algebra,en
 elementary-mathematics,Elementary Mathematics,en
 elementary-teaching,elementary teaching,en
@@ -2032,6 +2124,7 @@ embedded-memory-systems,Embedded Memory Systems,en
 embedded-software,Embedded Software,en
 embedded-system-design,Embedded System Design,en
 embedded-system-development,Embedded System Development,en
+embedded-systems,Embedded Systems,en
 embedded-systems-engineering,Embedded Systems Engineering,en
 embedding-and-linking-content,Embedding and Linking Content,en
 emergency,emergency,en
@@ -2039,6 +2132,7 @@ emergency-care,Emergency care,en
 emergency-critical-care,emergency/critical care,en
 emergency-management,Emergency Management,en
 emergency-medical-technician,Emergency Medical Technician,en
+emergency-medicine,Emergency Medicine,en
 emergent-phenomena,Emergent phenomena,en
 emerging-technologies,emerging technologies,en
 emotional-engagement,Emotional Engagement,en
@@ -2059,12 +2153,14 @@ employee-reviews,Employee Reviews,en
 employment,Employment,en
 empowered-teacher,empowered teacher,en
 empreendedorismo-no-comercio-internacional,Empreendedorismo no comércio internacional,en
+emprendimiento,Emprendimiento,es
 emt,EMT,en
 encadrement,Encadrement,fr
 encryption-algorithms-and-techniques,Encryption Algorithms and Techniques,en
 encryption-techniques,Encryption techniques,en
 endocrine-system,Endocrine system,en
 energia,Energia,es
+energy,Energy,en
 energy-accounting,Energy Accounting,en
 energy-analysis,Energy Analysis,en
 energy-audits,Energy Audits,en
@@ -2112,13 +2208,16 @@ enterprise-software,Enterprise Software,en
 enterprise-system,Enterprise System,en
 enterprise-value,Enterprise Value,en
 entity-relationship-e-r-model,Entity–Relationship (E-R) Model,en
+entomology,Entomology,en
 entrepreneurial-finance,Entrepreneurial Finance,en
+entrepreneurship,Entrepreneurship,en
 entropy-and-free-energy,Entropy and free energy,en
 entropy-information-theory,Entropy (Information Theory),en
 environment,environment,en
 environment-management,Environment management,en
 environment-variable-env-var,Environment Variable (Env Var),en
 environmental-data-analysis,Environmental Data Analysis,en
+environmental-economics,Environmental Economics,en
 environmental-health,Environmental Health,en
 environmental-impact-assessment,Environmental Impact Assessment,en
 environmental-impacts,Environmental Impacts,en
@@ -2126,11 +2225,13 @@ environmental-impacts-of-design,Environmental Impacts of Design,en
 environmental-justice,Environmental justice,en
 environmental-law,Environmental Law,en
 environmental-monitoring,Environmental Monitoring,en
+environmental-policy,Environmental Policy,en
 environmental-protection,Environmental Protection,en
 environmental-science,environmental science,en
 environmental-studies,Environmental Studies,en
 environmental-systems,Environmental Systems,en
 epidemic-analysis,epidemic analysis,en
+epidemiology,Epidemiology,en
 epilepsia-ninos-jovenes-y-adultos,epilepsia niños jóvenes y adultos,es
 equation-solving,Equation Solving,en
 equipotential-line,Equipotential Line,en
@@ -2158,6 +2259,7 @@ establish-connection,Establish connection,en
 establishing-needs,Establishing Needs,en
 establishing-policies-and-procedures,establishing policies and procedures,en
 establishing-trust,establishing trust,en
+estadistica,Estadística,es
 estate-planning,Estate Planning,en
 estatuto-del-proyecto,Estatuto del proyecto,es
 estimacion-de-tareas,Estimación de tareas,es
@@ -2189,6 +2291,7 @@ ethical-issues-of-artificial-intelligence,Ethical issues of artificial intellige
 ethical-leadership,Ethical Leadership,en
 ethical-methods,Ethical Methods,en
 ethical-theories-and-frameworks,Ethical Theories and Frameworks,en
+ethics,Ethics,en
 ethics-in-cybersecurity,Ethics in cybersecurity,en
 ethics-in-decision-making-and-leadership,Ethics in Decision-Making and Leadership,en
 ethics-in-generative-ai,Ethics in Generative AI,en
@@ -2199,6 +2302,8 @@ ethics-of-biotechnology,Ethics of Biotechnology,en
 ethics-of-communication,Ethics of Communication,en
 ethics-of-robotics,Ethics of Robotics,en
 ethics-of-technology,Ethics of Technology,en
+ethique-des-donnees,Éthique des données,fr
+etica,Ética,es
 etica-de-datos,Ética de datos,es
 etica-en-los-negocios,Ética en los negocios,es
 etl-and-data-pipelines,ETL & Data Pipelines,en
@@ -2349,11 +2454,15 @@ finance-and-accounting-skills-and-knowledge,Finance and accounting skills and kn
 financial-accounting,Financial Accounting,en
 financial-adviser,Financial Adviser,en
 financial-aid-management,Financial Aid Management,en
+financial-analysis,Financial Analysis,en
 financial-auditing,Financial Auditing,en
 financial-basics,Financial Basics,en
 financial-crisis,Financial Crisis,en
 financial-data-analysis,Financial Data Analysis,en
+financial-engineering,Financial Engineering,en
 financial-forecast,Financial Forecast,en
+financial-management,Financial Management,en
+financial-markets,Financial Markets,en
 financial-mismanagement,Financial Mismanagement,en
 financial-modeling,Financial Modeling,en
 financial-planning-business,Financial Planning (Business),en
@@ -2380,6 +2489,7 @@ firearm-policy,Firearm Policy,en
 firestore-database-creation,Firestore database creation,en
 firewall-computing,Firewall (Computing),en
 firma-digital,firma digital,es
+firmware,firmware,en
 fit-and-apply-logistic-regression,Fit and apply logistic regression,en
 fitness-and-nutrition,Fitness And Nutrition,en
 fixed-income,Fixed Income,en
@@ -2391,6 +2501,7 @@ flourishing,Flourishing,en
 flow-network,Flow Network,en
 flow-of-fluids,Flow of fluids,en
 flowcharts-and-decision-making,Flowcharts and Decision Making,en
+fluid-mechanics,Fluid Mechanics,en
 foam-chemistry,Foam chemistry,en
 foam-measurement,Foam measurement,en
 foam-physics,Foam physics,en
@@ -2408,6 +2519,7 @@ food-portioning-and-portion-control,Food Portioning and Portion Control,en
 food-production-economics,Food Production Economics,en
 food-restrictive-dieting,Food Restrictive Dieting,en
 food-safety,Food Safety,en
+food-science,Food Science,en
 food-systems,Food Systems,en
 for-loop,For Loop,en
 force-fields,Force Fields,en
@@ -2444,6 +2556,7 @@ fracture-localization,Fracture localization,en
 fracture-treatment,Fracture Treatment,en
 frameworks,Frameworks,en
 framing,Framing,en
+fraud-detection,Fraud Detection,en
 fraud-investigation,Fraud Investigation,en
 fraud-prevention,Fraud Prevention,en
 freelance-work,Freelance Work,en
@@ -2468,6 +2581,7 @@ functional-api,Functional API,en
 functional-programming,Functional Programming,en
 functional-testing,Functional Testing,en
 functions,Functions,en
+fundamental-analysis,Fundamental Analysis,en
 fundamental-concepts-of-computer-science,Fundamental Concepts of Computer Science,en
 fundamental-programming-concepts,Fundamental Programming Concepts,en
 fundraising,Fundraising,en
@@ -2485,6 +2599,7 @@ game-engine,Game Engine,es
 game-engines,Game Engines,en
 game-making,Game Making,en
 game-programming,Game Programming,en
+game-theory,Game Theory,en
 gameplay,Gameplay,en
 gamification,Gamification,en
 gaming,Gaming,en
@@ -2500,6 +2615,7 @@ gated-recurrent-unit-gru,Gated Recurrent Unit (GRU),en
 gcp-ace-certification,GCP ACE Certification,en
 gcp-infrastructure,GCP Infrastructure,en
 gender-based-analysis,Gender Based Analysis,en
+gender-studies,Gender Studies,en
 general-data-protection-regulation-gdpr,General Data Protection Regulation (GDPR),en
 general-statistics,General Statistics,en
 generally-accepted-accounting-principles,Generally Accepted Accounting Principles,en
@@ -2527,13 +2643,19 @@ genetic-counseling,Genetic Counseling,en
 genetic-technology-mapping,Genetic Technology Mapping,en
 genetica-y-epigenetica,Genética y epigenética,es
 genetically-modified-organisms-gmos,Genetically Modified Organisms (GMOs),en
+genetics,Genetics,en
 genome,Genome,en
 genome-annotation,Genome Annotation,en
 genome-assembly,Genome Assembly,en
+genomics,Genomics,en
 geographic-information-system-gis,Geographic Information System (GIS),en
+geographic-information-systems-gis,Geographic Information Systems (GIS),en
+geography,Geography,en
 geologic-history-of-the-rocky-mountains,Geologic History of the Rocky Mountains,en
 geological-methods,Geological Methods,en
+geology,Geology,en
 geometrical-optics,Geometrical Optics,en
+geometry,Geometry,en
 geophysical-data,Geophysical Data,en
 geoprocessing-analysis,geoprocessing analysis,en
 geospatial-analysis,Geospatial Analysis,en
@@ -2554,13 +2676,18 @@ gestion-de-los-interesados,Gestión de los interesados,es
 gestion-de-marcas,Gestión de marcas,es
 gestion-de-perfil-digital,Gestión de perfil digital,es
 gestion-de-projet,Gestion de projet,fr
+gestion-de-projets,Gestion de projets,fr
+gestion-de-proyectos,Gestión de proyectos,es
 gestion-de-proyectos-de-desarrollo,Gestion de Proyectos de Desarrollo,es
 gestion-de-recursos,Gestión de recursos,es
+gestion-de-recursos-humanos,Gestión de Recursos Humanos,es
 gestion-de-redes-sociales,Gestión de redes sociales,es
+gestion-de-riesgos,Gestión de riesgos,es
 gestion-del-fraude,Gestión del Fraude,es
 gestion-del-talento,Gestión del talento,es
 gestion-des-partenaires,Gestion des partenaires,fr
 gestion-des-parties-prenantes,Gestion des parties prenantes,fr
+gestion-des-risques,Gestion des risques,fr
 gestion-du-changement,Gestion du changement,fr
 gestion-en-negocios,Gestión en negocios,es
 gestion-estrategica,Gestión estratégica,es
@@ -2626,12 +2753,14 @@ gpu,GPU,en
 gradient-descent,Gradient Descent,en
 gradienttape-for-optimization,GradientTape for Optimization,en
 graficar-perfiles-de-velocidad,Gráficar perfiles de velocidad,es
+grammar,Grammar,en
 grant-writing,Grant Writing,en
 graph-algorithms,Graph Algorithms,en
 graph-database,Graph Database,en
 graph-drawing,Graph Drawing,en
 graph-theory,Graph Theory,en
 graphic-arts,Graphic Arts,en
+graphic-design,Graphic Design,en
 graphical-model,Graphical Model,en
 graphics,Graphics,en
 graphs,Graphs,en
@@ -2645,6 +2774,7 @@ greedy-algorithm,Greedy Algorithm,en
 greek-mythology,Greek Mythology,en
 green-assets,Green Assets,en
 green-building-design,Green building design,en
+green-chemistry,Green Chemistry,en
 green-design,Green Design,en
 green-economy,Green Economy,es
 green-strategy,Green Strategy,en
@@ -2692,10 +2822,12 @@ health-care,Health Care,en
 health-coaching,health coaching,en
 health-communication,Health Communication,en
 health-economics,Health Economics,en
+health-education,Health Education,en
 health-equity,Health Equity,en
 health-equity-research,health equity research,en
 health-governance-and-management,Health governance and management,en
 health-indicator,Health Indicator,en
+health-informatics,Health Informatics,en
 health-information-technology,Health Information Technology,en
 health-insurance,Health Insurance,en
 health-law,Health Law,en
@@ -2703,6 +2835,7 @@ health-management,Health Management,en
 health-policy,Health Policy,en
 health-policy-analysis,Health Policy Analysis,en
 health-practices,health practices,en
+health-psychology,health psychology,en
 health-records,Health records,en
 health-research,Health Research,en
 health-system,health system,en
@@ -2712,6 +2845,7 @@ health-systems-thinking,Health Systems Thinking,en
 health-transparency-and-disclosures,Health Transparency and Disclosures,en
 healthcare,healthcare,en
 healthcare-access,Healthcare access,en
+healthcare-administration,Healthcare Administration,en
 healthcare-bias,healthcare bias,en
 healthcare-crisis-management,Healthcare Crisis Management,en
 healthcare-data,healthcare data,en
@@ -2757,6 +2891,7 @@ hiring,Hiring,en
 hiring-manager-certification,Hiring Manager Certification,en
 hiring-manager-training,Hiring Manager Training,en
 historical-attacks,Historical Attacks,en
+history,History,en
 history-of-advertising,History Of Advertising,en
 history-of-cannabis,History of cannabis,en
 history-of-race-and-racism,History of Race and Racism,en
@@ -2791,10 +2926,12 @@ html-and-css,HTML and CSS,en
 html-css,HTML/CSS,en
 html-scripting,HTML Scripting,en
 html5,Html5,en
+human-anatomy,human anatomy,en
 human-behavioral-ecology,Human Behavioral Ecology,en
 human-centered-coaching,Human-centered coaching,en
 human-centric-design,Human Centric Design,en
 human-communication,Human Communication,en
+human-computer-interaction,Human Computer Interaction (HCI),en
 human-development,Human Development,es
 human-learning,Human Learning,ar
 human-level-performance-hlp,Human-level Performance (HLP),en
@@ -2808,6 +2945,7 @@ humanitarian,Humanitarian,en
 humanities,Humanities,en
 hybrid-multicloud,Hybrid Multicloud,en
 hybrid-vehicle-manufacturing,Hybrid Vehicle Manufacturing,en
+hydraulics,Hydraulics,en
 hydrogen,Hydrogen,en
 hydrogen-atom,hydrogen atom,en
 hyperledger,Hyperledger,en
@@ -2862,6 +3000,7 @@ image-analysis,Image Analysis,en
 image-classification,image classification,en
 image-compression,Image Compression,en
 image-filtering,image filtering,en
+image-formation,Image Formation,en
 image-processing,Image Processing,en
 image-registration,Image Registration,en
 image-restoration,Image Restoration,en
@@ -2875,9 +3014,11 @@ immigration-issues,Immigration Issues,en
 immune-deficiency,Immune Deficiency,en
 immune-system,immune system,en
 immunization,immunization,en
+immunology,Immunology,en
 immutable-data-types,Immutable Data Types,en
 impact-and-dependency-identification,Impact and dependency identification,en
 impact-assessment,Impact Assessment,en
+impact-investing,Impact Investing,fr
 impact-of-generative-ai,Impact of Generative AI,en
 implement-azure-security,Implement Azure security,en
 implement-responsible-machine-learning,Implement responsible machine learning,en
@@ -2931,6 +3072,7 @@ industry-structure,Industry Structure,en
 industry-transformation,Industry Transformation,en
 inequities,Inequities,en
 infant,infant,en
+infection-control,Infection Control,en
 infection-prevention,infection prevention,en
 infections,infections,en
 infectious-diseases,Infectious Diseases,en
@@ -2948,6 +3090,7 @@ information-assurance,Information Assurance,en
 information-bias,Information bias,en
 information-engineering,Information Engineering,en
 information-ethics,information ethics,en
+information-extraction,Information Extraction,en
 information-literacy,information literacy,en
 information-privacy,Information Privacy,en
 information-retrieval-ir,Information Retrieval (IR),en
@@ -3025,6 +3168,7 @@ intellectual-capital,Intellectual Capital,en
 intellectual-disability-education,Intellectual Disability Education,en
 intellectual-property,Intellectual Property,en
 intellectual-property-integration,Intellectual Property Integration,en
+intellectual-property-law,Intellectual Property Law,en
 intellectual-property-rights,Intellectual Property Rights,en
 intelligent-automation,intelligent automation,en
 intelligent-enterprise,Intelligent Enterprise,en
@@ -3062,16 +3206,19 @@ international-economics,International Economics,en
 international-finance,International Finance,en
 international-human-resources,International human resources,en
 international-humanitarian-law,International Humanitarian Law,en
+international-law,International Law,en
 international-living,International Living,en
 international-logisitics,International Logisitics,en
 international-logistics,International Logistics,en
 international-relations,International Relations,en
 international-supply-chains,International supply chains,en
+international-trade,International Trade,en
 international-trade-laws,International Trade Laws,en
 international-transfers-of-personal-data,International Transfers of Personal Data,en
 international-transportation,International transportation,en
 internet,Internet,en
 internet-architecture,Internet Architecture,en
+internet-of-things-iot,Internet Of Things (IOT),en
 internet-protocol-ip-suite,Internet Protocol (IP) Suite,en
 internet-security,Internet Security,en
 interoceptive-techniques,interoceptive techniques,en
@@ -3104,6 +3251,7 @@ introduction-to-python-for-cybersecurity,introduction to python for cybersecurit
 intrusion-detection-system,Intrusion Detection System,en
 intrusion-detection-systems-ids,Intrusion Detection Systems (IDS),en
 intrusion-prevention-and-detection-software,Intrusion Prevention and Detection Software,en
+intubation,intubation,fr
 inventory,Inventory,en
 inventory-analysis,Inventory Analysis,en
 inventory-costing-methods,Inventory costing methods,en
@@ -3155,15 +3303,18 @@ java-database-connectivity-jdbc,Java Database Connectivity (JDBC),en
 java-hashmap,Java HashMap,en
 java-linkedlist,Java LinkedList,en
 java-object-oriented-programming,Java Object-Oriented Programming,en
+java-programming,Java Programming,en
 java-syntax,Java Syntax,en
 java-tools,Java Tools,en
 javafx,Javafx,en
+javascript,JavaScript,en
 javascript-library,javascript library,en
 javascript-syntax,javascript syntax,en
 jax-rs,JAX-RS,en
 jazz,Jazz,en
 jazz-improvisation,Jazz Improvisation,en
 jcl,JCL,en
+jenkins-software,Jenkins (Software),en
 jenkins-tool,Jenkins tool,en
 jgrasp,jgrasp,en
 jinja-template-engine,Jinja (Template Engine),en
@@ -3177,6 +3328,7 @@ job-search,job search,en
 job-search-strategies,Job Search Strategies,en
 jobs,Jobs,en
 join-linkedin-groups,Join LinkedIn groups,en
+journalism,Journalism,en
 jpa,JPA,en
 jquery,Jquery,en
 json,Json,en
@@ -3200,6 +3352,7 @@ key-management,Key Management,en
 keyword-research,Keyword Research,en
 kindness,Kindness,en
 kinematics,kinematics,en
+kinetics,kinetics,en
 knitr,Knitr,en
 knowing-the-buyers-journey,"""Knowing the Buyers Journey""",en
 knowledge-acquisition,Knowledge Acquisition,en
@@ -3257,7 +3410,9 @@ leading-and-managing-change-in-organisation,Leading and managing change in organ
 leading-subordinates-effectively,Leading subordinates effectively,en
 leading-teams,leading teams,en
 lean,Lean,en
+lean-manufacturing,Lean Manufacturing,en
 lean-methods,Lean Methods,en
+lean-project-management,Lean Project Management,en
 lean-six-sigma,Lean Six Sigma,en
 lean-software-development,Lean Software Development,en
 lean-startup,Lean Startup,en
@@ -3285,7 +3440,9 @@ legal-and-institutional-tools-critical-application,legal and institutional tools
 legal-compliance,Legal Compliance,en
 legal-issues-of-artificial-intelligence,Legal issues of artificial intelligence,en
 legal-project-management,Legal Project Management,en
+legal-research,Legal Research,en
 legal-software-prototypes,legal software prototypes,en
+legal-terminology,Legal Terminology,en
 legality-of-cannabis,Legality of cannabis,en
 lenguaje,Lenguaje,es
 lenskit,LensKit,en
@@ -3317,6 +3474,8 @@ linear-model,Linear Model,en
 linear-programming-lp,Linear Programming (LP),en
 linear-regression,Linear Regression,en
 linear-scheduling-method,Linear Scheduling Method,en
+linguistics,Linguistics,en
+linguistique,Linguistique,fr
 linkedin,LinkedIn,en
 linkedin-sap-community,LinkedIn SAP Community,en
 linux,Linux,en
@@ -3338,6 +3497,7 @@ listening-actively-for-interests,Listening actively for interests,en
 listening-comprehension,Listening Comprehension,en
 listening-for-messages-of-identity,Listening for messages of identity,en
 listening-skills,Listening Skills,en
+literature,Literature,en
 live-looping,Live Looping,en
 living-in-the-arctic,Living in the Arctic,en
 llm,LLM,en
@@ -3348,12 +3508,16 @@ locality-sensitive-hashing,Locality-Sensitive Hashing,en
 log-analytics-workspace,Log Analytics Workspace,en
 log-log-plot,Log–Log Plot,en
 logarithmic-integral-function,Logarithmic Integral Function,en
+logging,logging,en
+logic,logic,en
 logic-gate,Logic Gate,en
+logica,lógica,en
 logica-de-negocio,Lógica de negocio,es
 logical-controls,Logical Controls,en
 logiciel-tableau,Logiciel Tableau,fr
 logistic-regression,Logistic Regression,en
 logistic-regression-for-classification,Logistic Regression for Classification,en
+logistics,Logistics,en
 logistics-of-the-organ-donation-process,logistics of the organ donation process,en
 logistics-planning,Logistics Planning,en
 logo,Logo,en
@@ -3365,6 +3529,7 @@ loops,Loops,en
 loops-in-studio,Loops in Studio,en
 low-resource-medicine,Low resource medicine,en
 luxury-goods,Luxury Goods,en
+machine-learning,Machine Learning,en
 machine-learning-applied-to-finance,Machine Learning applied to Finance,en
 machine-learning-classification,Machine Learning Classification,en
 machine-learning-concepts,Machine Learning Concepts,en
@@ -3379,8 +3544,11 @@ machine-learning-operations-mlops,Machine Learning Operations (MLOps),en
 machine-learning-pipelines,Machine Learning Pipelines,en
 machine-learning-regression,Machine Learning Regression,en
 machine-setup,Machine setup,en
+machine-translation,Machine Translation,en
 macro-quantitative-methods,Macro-quantitative methods,en
+macroeconomia,Macroeconomía,es
 macroeconomic-analysis,Macroeconomic analysis,en
+macroeconomics,macroeconomics,en
 macronutrient-compositions,Macronutrient Compositions,en
 mainframe,Mainframe,en
 maintaining-individual-accountability,Maintaining individual accountability,en
@@ -3395,6 +3563,7 @@ manage-azure-resources-for-machine-learning,Manage Azure resources for machine l
 managed-identities,Managed identities,en
 management,Management,en
 management-accounting,Management Accounting,en
+management-consulting,Management Consulting,en
 management-of-hypertension,Management Of Hypertension,en
 management-of-hypertension-programs,Management of Hypertension programs,en
 management-styles,Management Styles,en
@@ -3424,6 +3593,7 @@ manufacturing-ecosystem,Manufacturing Ecosystem,en
 manufacturing-engineer,Manufacturing Engineer,en
 manufacturing-process,Manufacturing process,en
 manufacturing-process-management,Manufacturing Process Management,en
+manufacturing-processes,Manufacturing Processes,en
 manufacturing-techniques-for-semiconductor-packaging,Manufacturing techniques for semiconductor packaging,en
 map,Map,en
 mapeo,Mapeo,es
@@ -3439,16 +3609,20 @@ marcos-y-controles-de-seguridad,Marcos y controles de seguridad,es
 mariadb-configuration,Mariadb Configuration,en
 mariadb-installation,Mariadb installation,en
 marine-agronomy-husbandry,Marine Agronomy husbandry,en
+marine-biology,Marine Biology,en
 markdown,Markdown,en
 marker-detection,marker detection,en
+market-analysis,Market Analysis,en
 market-based-pricing,Market-Based Pricing,en
 market-economics,Market (Economics),en
 market-efficiency,Market Efficiency,en
+market-research,Market Research,en
 market-risk-management,Market Risk Management,en
 market-risk-measurement-and-management,Market Risk Measurement and Management,en
 market-segmentation,Market Segmentation,en
 market-value,Market Value,ar
 marketing,Marketing,en
+marketing-analytics,Marketing Analytics,en
 marketing-by-medium,Marketing By Medium,en
 marketing-channel,Marketing Channel,en
 marketing-communications,Marketing Communications,en
@@ -3459,6 +3633,8 @@ marketing-digital,Marketing digital,es
 marketing-en-redes-sociales,Marketing en redes sociales,es
 marketing-experiments,Marketing Experiments,en
 marketing-intelligence,Marketing Intelligence,en
+marketing-management,Marketing Management,en
+marketing-mix,Marketing Mix,en
 marketing-mix-optimization,Marketing Mix Optimization,en
 marketing-optimization,Marketing Optimization,en
 marketing-performance,Marketing Performance,en
@@ -3495,9 +3671,12 @@ mathematical-induction,Mathematical Induction,en
 mathematical-logic,Mathematical Logic,en
 mathematical-model,Mathematical Model,en
 mathematical-optimization,Mathematical Optimization,en
+mathematics,Mathematics,en
+matlab,Matlab,en
 matlab-and-python,MATLAB and Python,en
 matlab-programming-skills,MATLAB programming skills,en
 matplotlib,Matplotlib,en
+matrices,Matrices,en
 matrix-algebra,Matrix Algebra,en
 matrix-analysis,Matrix Analysis,en
 matrix-diagonalization,matrix diagonalization,en
@@ -3514,8 +3693,11 @@ measurement-uncertainty,Measurement Uncertainty,en
 measuring-customer-preferences,Measuring Customer Preferences,en
 measuring-success,Measuring Success,en
 mechanical-design,Mechanical Design,en
+mechanical-engineering,Mechanical Engineering,en
 mechanical-properties,mechanical properties,en
+mechanical-systems,Mechanical systems,en
 mechanical-systems-analysis-and-mechanical-modelling,Mechanical systems analysis and Mechanical modelling,en
+mechanics,mechanics,en
 media,Media,en
 media-literacy,Media Literacy,en
 media-planning-and-strategies,Media planning and strategies,en
@@ -3534,6 +3716,8 @@ medical-humanities,medical humanities,en
 medical-language,Medical language,en
 medical-research,Medical Research,en
 medical-software,Medical Software,en
+medical-statistics,medical statistics,en
+medical-terminology,Medical Terminology,en
 medical-writing,Medical Writing,en
 medication-compounding-techniques,Medication Compounding Techniques,en
 medication-optimization-strategies,Medication Optimization Strategies,en
@@ -3566,6 +3750,7 @@ menu-bar,Menu Bar,en
 menuitem,MenuItem,en
 mercados,Mercados,es
 merchandising,Merchandising,en
+mergers-and-acquisitions-m-and-a,Mergers And Acquisitions (M&A),en
 mesh-convergence,Mesh Convergence,en
 meshing,Meshing,en
 message,message,en
@@ -3599,11 +3784,14 @@ metodologia,Metodología,es
 metrics-analysis,Metrics Analysis,en
 microbiology,Microbiology,en
 microcontroller,Microcontroller,en
+microeconomics,Microeconomics,en
+microelectronics,Microelectronics,en
 microservice-architecture,Microservice Architecture,en
 microservices,Microservices,en
 microservices-architecture,Microservices Architecture,en
 microsoft,Microsoft,en
 microsoft-365,Microsoft 365,en
+microsoft-access,Microsoft Access,en
 microsoft-azure,Microsoft Azure,en
 microsoft-defender,Microsoft Defender,en
 microsoft-defender-for-cloud,Microsoft Defender for Cloud,en
@@ -3632,6 +3820,7 @@ microstrategy,Microstrategy,en
 middle-east,Middle East,en
 middleware,Middleware,en
 midi-programming,MIDI programming,en
+migration,Migration,en
 migration-and-innovation,Migration and Innovation,en
 mind-map,Mind Map,en
 mindful-eating,mindful eating,en
@@ -3660,12 +3849,14 @@ mmwave,mmWave,en
 mobile-app,Mobile App,en
 mobile-development,Mobile Development,en
 mobile-devices,Mobile Devices,en
+mobile-marketing,Mobile Marketing,en
 mobile-security,Mobile Security,en
 mobility,mobility,en
 mobility-management,Mobility Management,en
 mock-object,Mock Object,en
 mockup,mockup,en
 model-agnostic-and-model-specific-models,model-agnostic and model specific models,en
+model-based-system-engineering,Model-Based System Engineering,en
 model-baseline,Model baseline,en
 model-calibration,model calibration,en
 model-evaluation,model evaluation,en
@@ -3690,6 +3881,7 @@ modelling-and-simulation,Modelling and Simulation,en
 modelo-de-red,Modelo de red,es
 models-of-communication,Models Of Communication,en
 modular-exponentiation,Modular Exponentiation,en
+molecular-biology,Molecular Biology,en
 momentum-based-attitude-control,momentum based attitude control,en
 monetization,Monetization,en
 monetization-strategy,Monetization Strategy,en
@@ -3719,6 +3911,7 @@ motherboard-and-storage-components,Motherboard and Storage Components,en
 motion-detection,Motion Detection,en
 motion-planning,Motion Planning,en
 motivacion,motivación,es
+motivate-employees,Motivate Employees,en
 motivation,Motivation,en
 motivational-interviewing-for-nutrition,Motivational Interviewing for nutrition,en
 motor-design,motor design,en
@@ -3767,9 +3960,11 @@ music-technology,Music technology,en
 music-theory,Music theory,en
 music-therapy,Music Therapy,en
 musical-composition,Musical Composition,es
+musical-notation,Musical Notation,es
 mutual-funds,Mutual Funds,en
 mvc,MVC,en
 mvc5,mvc5,en
+mysql,MySQL,en
 mysql-database-cleaning,MySQL Database Cleaning,en
 mysql-normalization,MySQL Normalization,en
 mysql-regexp,MySQL REGEXP,en
@@ -3779,6 +3974,7 @@ n-gram-language-models,N-gram Language Models,en
 named-entity-recognition,Named-Entity Recognition,en
 nand-flash-wear-leveling,Nand Flash Wear-Leveling,en
 nano-device,Nano-Device,en
+nanotechnology,Nanotechnology,en
 nash-equilibrium,Nash Equilibrium,en
 nat,NAT,en
 native-advertising,Native Advertising,en
@@ -3786,6 +3982,7 @@ nativescript,Nativescript,es
 natural-language-entity-extraction,natural language entity extraction,en
 natural-language-extraction,natural language extraction,en
 natural-language-generation,Natural Language Generation,en
+natural-language-processing,Natural Language Processing,en
 natural-language-toolkit-nltk,Natural Language Toolkit (NLTK),en
 natural-resources,Natural Resources,en
 nature-based-solutions,Nature-based Solutions,en
@@ -3858,13 +4055,17 @@ neural-machine-translation,Neural Machine Translation,en
 neural-network-architecture,Neural Network Architecture,en
 neural-plasticity,Neural plasticity,en
 neural-style-transfer,Neural Style Transfer,en
+neuroanatomia,Neuroanatomía,es
 neurobiology,Neurobiology,en
+neurociencia,Neurociencia,es
 neurodesarrollo-y-neurotransmision,Neurodesarrollo y neurotransmisión,es
 neurodiversity,neurodiversity,en
 neurolinguistics,Neurolinguistics,en
 neurological-disorders,Neurological Disorders,en
+neurology,Neurology,en
 neuromarketing,Neuromarketing,en
 neuromuscular-adaptations-with-aging,Neuromuscular adaptations with aging,en
+neuroscience,Neuroscience,en
 new-business-development,New Business Development,en
 new-product-development,New Product Development,en
 new-radio-nr-interface,New Radio (NR) interface,en
@@ -3899,6 +4100,7 @@ normal-distribution,Normal Distribution,en
 normalization,Normalization,en
 normalizing-disagreement,Normalizing disagreement,en
 northern-geography,Northern Geography,en
+nosql,NoSQL,en
 nosql-and-big-data,NoSQL and Big Data,en
 notation,Notation,en
 notations,Notations,en
@@ -3916,6 +4118,7 @@ numpy,Numpy,en
 nursing,Nursing,en
 nursing-informatics,Nursing Informatics,en
 nursing-skills,Nursing Skills,en
+nutrition,Nutrition,en
 nutrition-coaching,Nutrition Coaching,en
 nutrition-science,Nutrition Science,en
 nutrition-trends,Nutrition Trends,en
@@ -3933,11 +4136,13 @@ object-oriented-python,object oriented python,en
 object-recognition,Object Recognition,en
 object-relational-mapping-orm,Object Relational Mapping (ORM),en
 objects,Objects,en
+objetivos-de-desarrollo-sostenible-ods,Objetivos de desarrollo sostenible (ODS),es
 observability,Observability,en
 observability-and-management-platform-on-oci,Observability and Management platform on OCI,en
 observacion,Observación,es
 observation,Observation,en
 occupational-guidance,Occupational guidance,en
+oceanography,oceanography,en
 oci-best-practices-and-principles,OCI best practices and principles,en
 oci-cloud-storage,OCI Cloud Storage,en
 oci-cloud-storage-options,OCI Cloud Storage Options,en
@@ -3983,9 +4188,11 @@ openshift,Openshift,en
 openstack,Openstack,en
 operating-system,Operating System,en
 operating-system-security,Operating System Security,en
+operating-systems,Operating Systems,en
 operational-excellence,Operational Excellence,en
 operational-risk-management,Operational Risk Management,en
 operational-risk-measurement-and-management,Operational Risk Measurement and Management,en
+operations-management,Operations Management,en
 operations-strategy,Operations Strategy,en
 opiod-addiction-and-abuse-treatment,Opiod Addiction And Abuse Treatment,en
 opioid-crisis,Opioid crisis,en
@@ -3996,6 +4203,7 @@ optical-flow,Optical Flow,en
 optical-system-specification,optical system specification,en
 optics-algorithm,Optics Algorithm,en
 optimism,Optimism,en
+optimizacion-de-motores-de-busqueda-seo,Optimización de motores de búsqueda (SEO),es
 optimization-of-optical-systems,optimization of optical systems,en
 optimizing-flow-and-quality,Optimizing Flow and Quality,en
 options-strategies,Options Strategies,en
@@ -4045,6 +4253,7 @@ outside-sales,Outside Sales,en
 oversampling,Oversampling,en
 owasp-top-ten-risks,OWASP Top Ten Risks,en
 owner-s-equity-and-owner-s-draw,Owner’s Equity and Owner’s Draw,en
+oxidation,Oxidation,en
 oxide,Oxide,en
 oxygen,Oxygen,fr
 p-value,P-Value,en
@@ -4053,6 +4262,8 @@ packet-analyzer,Packet Analyzer,en
 packet-tracer,Packet Tracer,en
 paid-search-advertising,Paid Search Advertising,en
 pain-management,Pain Management,en
+paleontology,Paleontology,en
+palliative-care,Palliative Care,en
 pandas,Pandas,en
 pandemic,Pandemic,en
 pandemic-policy,pandemic policy,en
@@ -4060,6 +4271,7 @@ panels,Panels,en
 paper-prototyping,Paper Prototyping,en
 parallel-computing,Parallel Computing,en
 parametric-statistics,Parametric Statistics,en
+parasitology,Parasitology,en
 parental-engagement,Parental-Engagement,en
 parenting,parenting,ar
 paris-agreement,Paris Agreement,es
@@ -4095,6 +4307,7 @@ pci-dss-basics,PCI-DSS basics,en
 pcr-primer-design,PCR primer design,en
 pearsonvue,PearsonVUE,en
 pedagogical-strategy,Pedagogical strategy,en
+pedagogy,Pedagogy,en
 peer-support,Peer Support,en
 pencadangan,Pencadangan,en
 penetration-test,Penetration Test,en
@@ -4103,6 +4316,7 @@ pensamiento-computacional,Pensamiento computacional,es
 pensamiento-critico,Pensamiento crítico,es
 pensamiento-esbelto,Pensamiento Esbelto,es
 pensamiento-estrategico,Pensamiento estratégico,es
+pensamiento-sistemico,pensamiento sistémico,es
 pentaho,Pentaho,en
 people-development,People Development,en
 people-management,People Management,en
@@ -4137,14 +4351,17 @@ person-centred-conversations,person-centred conversations,en
 persona-user-experience,Persona (User Experience),en
 personal-advertisement,Personal Advertisement,en
 personal-branding,Personal Branding,en
+personal-development,Personal Development,en
 personal-energy,Personal Energy,en
 personal-finance,Personal Finance,en
 personal-identity,Personal Identity,en
 personal-productivity,Personal Productivity,en
+personal-protective-equipment,personal protective equipment,fr
 personal-strategy,personal strategy,en
 personal-wellbeing,Personal Wellbeing,en
 personality-development,Personality Development,en
 personalized-learning,Personalized Learning,en
+personnel-management,Personnel Management,en
 perspectiva-diferencial,Perspectiva diferencial,es
 perspective-taking,Perspective taking,en
 persuasion,Persuasion,en
@@ -4152,11 +4369,16 @@ persuasive-techniques,Persuasive Techniques,en
 perturbation-theory,Perturbation Theory,en
 pest-analysis,Pest Analysis,en
 petri-net,Petri Net,en
+pharmacokinetics,Pharmacokinetics,en
+pharmacology,Pharmacology,en
 pharmacy-healthcare-organization-operations,Pharmacy Healthcare Organization Operations,en
 phase-diagram,Phase Diagram,en
 phases-of-matter,Phases of matter,en
+philosophy,Philosophy,en
 philosophy-of-religion,Philosophy Of Religion,en
 photographer,photographer,en
+photography,Photography,en
+photovoltaic-pv-systems,Photovoltaic (PV) Systems,en
 photovoltaic-system-design,Photovoltaic System Design,en
 photovoltaics,Photovoltaics,en
 phpmyadmin,Phpmyadmin,en
@@ -4168,6 +4390,7 @@ physical-examination,Physical Examination,es
 physical-medicine-and-rehabilitation,Physical Medicine And Rehabilitation,en
 physical-optics,Physical Optics,en
 physical-science,Physical Science,en
+physics,Physics,en
 physics-kinematics,Physics-kinematics,en
 physiological-processes,Physiological Processes,en
 physiology,physiology,en
@@ -4186,6 +4409,7 @@ pivot-charts,Pivot Charts,en
 pivot-table,Pivot Table,en
 pix2pix,Pix2Pix,en
 placemaking,Placemaking,en
+plan,Plan,en
 plan-a-social-media-advertising-strategy,Plan a social media advertising strategy,en
 plan-implementation,Plan Implementation,en
 plane-detection,plane detection,en
@@ -4197,6 +4421,7 @@ planetary-science,Planetary Science,en
 planificacion,Planificación,es
 planificacion-de-clases,Planificación de clases,es
 planificacion-de-proyectos,Planificación de Proyectos,es
+planificacion-estrategica,Planificación estratégica,es
 planification-de-projet,Planification de projet,fr
 planned-change,Planned Change,en
 planning,Planning,en
@@ -4232,6 +4457,7 @@ polars,Polars,en
 polictal-knowledge,Polictal Knowledge,en
 policy,policy,en
 policy-advocacy,Policy Advocacy,en
+policy-analysis,Policy Analysis,en
 policy-design,Policy Design,en
 policy-development,Policy Development,en
 policy-making,policy making,en
@@ -4239,12 +4465,14 @@ policy-program-evalaution,Policy/Program evalaution,en
 policymaking,Policymaking,en
 political-leaders,Political leaders,en
 political-philosophy,Political Philosophy,en
+political-science,Political Science,en
 political-sciences,Political Sciences,en
 political-sociology,Political Sociology,en
 politicas-economicas,Políticas económicas,es
 politicas-educativas,Políticas educativas,es
 politicas-publica,Políticas pública,es
 politicas-publicas,Políticas públicas,es
+politics,Politics,en
 politics-and-ethics,Politics and ethics,en
 polymorphism,Polymorphism,en
 pomodoro-technique,Pomodoro Technique,en
@@ -4269,6 +4497,7 @@ positive-psychology,Positive Psychology,en
 positive-psychology-and-mindfulness,Positive Psychology & Mindfulness,en
 posix-threads,Posix Threads,en
 post-processing-requirements,Post-processing requirements,en
+postgresql,Postgresql,en
 postproduction,Postproduction,en
 posture,Posture,en
 power-and-energy-calculations,Power & energy calculations,en
@@ -4276,6 +4505,7 @@ power-apps,Power Apps,en
 power-automate,Power Automate,en
 power-bi,power bi,en
 power-bi-dashboards,power bi dashboards,en
+power-electronics,Power Electronics,en
 power-electronics-design,Power Electronics Design,en
 power-flow-analysis,Power Flow Analysis,en
 power-query,Power Query,en
@@ -4327,6 +4557,7 @@ price-discrimination,Price Discrimination,en
 price-elasticity-of-demand,Price Elasticity Of Demand,en
 pricing,Pricing,en
 pricing-economics,Pricing Economics,en
+pricing-strategies,Pricing Strategies,en
 primality-test,Primality Test,en
 primaria,primaria,en
 primera-infancia,Primera infancia,es
@@ -4361,6 +4592,7 @@ probabilistic-programming-language-prpl,Probabilistic Programming Language (PRPL
 probability,Probability,en
 probability-and-statistics,Probability And Statistics,en
 probability-distribution,Probability Distribution,en
+probability-theory,Probability Theory,en
 probabilty-and-statistics,Probabilty and Statistics,en
 problem-formulation-for-generative-ai,Problem Formulation for Generative AI,en
 problem-solving,Problem Solving,en
@@ -4429,6 +4661,7 @@ profit-and-loss-calculation,Profit and loss calculation,en
 program-design,Program Design,en
 program-evaluation-and-review-technique-pert,Program Evaluation And Review Technique (PERT),en
 program-improvement,Program improvement,en
+program-management,Program Management,en
 program-methodology,program methodology,en
 programacion,Programación,es
 programacion-basica,Programación básica,es
@@ -4454,6 +4687,7 @@ project-execution,Project Execution,en
 project-feasibility,Project Feasibility,en
 project-finance,project finance,en
 project-initiation,Project initiation,en
+project-management,Project Management,en
 project-management-skills-and-knowledge,Project management skills and knowledge,en
 project-manager,project manager,en
 project-operations,Project Operations,en
@@ -4502,16 +4736,22 @@ proyectos,proyectos,es
 proyectos-de-infraestructura,Proyectos de infraestructura,es
 pruebas-de-usabilidad,Pruebas de usabilidad,es
 pseudocode,Pseudocode,en
+psicologia,psicología,es
 psicologia-del-aprendizaje,Psicología del aprendizaje,es
 psicologia-politica,psicología política,es
 psoc-programming,PSoc Programming,en
+psychiatric-disorders,Psychiatric Disorders,en
+psychiatry,Psychiatry,en
+psychological-concepts,Psychological Concepts,en
 psychological-first-aid,Psychological First Aid,en
 psychological-issues,Psychological Issues,en
 psychological-tools,Psychological Tools,en
+psychology,Psychology,en
 psychology-research,psychology research,en
 psychosocial-support,Psychosocial Support,en
 psychotherapy,Psychotherapy,en
 public-engagement,public engagement,en
+public-health,Public Health,en
 public-health-interventions,Public Health Interventions,en
 public-health-leadership,public health leadership,en
 public-health-research,Public Health Research,en
@@ -4520,6 +4760,7 @@ public-key-cryptography,Public-Key Cryptography,en
 public-key-infrastructure,Public Key Infrastructure,en
 public-participation,Public Participation,en
 public-policy,Public Policy,en
+public-relations,Public Relations,en
 public-speaking,Public Speaking,en
 publications,publications,en
 publicidad-de-rendimiento,Publicidad de rendimiento,es
@@ -4541,6 +4782,7 @@ python-implementations,Python Implementations,es
 python-installation,Python installation,en
 python-libraries,Python Libraries,en
 python-objects,python objects,en
+python-programming,Python Programming,en
 python-programming-skills,Python programming skills,en
 python-script,Python Script,en
 python-scripting,Python Scripting,en
@@ -4567,9 +4809,11 @@ quality-life,Quality Life,en
 quality-management,Quality Management,en
 quality-measures,Quality Measures,en
 quality-of-service,Quality Of Service,en
+quantitative-analysis,Quantitative Analysis,en
 quantitative-qualitative-and-monetary-valuation,Quantitative qualitative and monetary valuation,en
 quantitative-research,quantitative research,en
 quantum-measurement,Quantum Measurement,en
+quantum-mechanics,Quantum Mechanics,en
 quering-databases,Quering Databases,en
 query,Query,en
 query-string,Query String,en
@@ -4577,15 +4821,17 @@ question-answering,Question Answering,en
 questioning,Questioning,en
 questionnement,Questionnement,fr
 queues,Queues,en
-r-2,لغة البرمجة R,ar
+r,لغة البرمجة R,ar
 r-and-rstudio,R and RStudio,en
 r-markdown,R Markdown,en
 r-programmin-language,R Programmin Language,en
+r-programming,R Programming,en
 racket-programming-language,Racket (Programming Language),en
 radar-systems,Radar Systems,en
 radio-access-network,Radio Access Network,en
 radio-frequency-rf,Radio Frequency (RF),en
 radiography,radiography,en
+radiology,Radiology,en
 random-forest,Random Forest,en
 random-sample-consensus-ransac,Random Sample Consensus (Ransac),en
 randomization,Randomization,en
@@ -4676,6 +4922,7 @@ reflexion-pedagogica,reflexión pedagógica,es
 reflexion-strategique,Réflexion stratégique,fr
 reflexividad,Reflexividad,es
 reflexivite,réflexivité,fr
+reforestation,Reforestation,en
 reformer-models,Reformer Models,en
 refraction,Refraction,en
 regaining-power-over-the-future,Regaining power over the future,en
@@ -4717,12 +4964,14 @@ relative-motion-control,Relative motion control,en
 relative-motion-differential-equations,relative motion differential equations,en
 relative-orbit-design,Relative orbit design,en
 relative-orbit-geometries,relative orbit geometries,en
+relaxation-techniques,Relaxation Techniques,en
 reliability,Reliability,en
 reliability-engineering,Reliability Engineering,en
 religion,Religion,en
 remote-sensing,Remote Sensing,en
 remote-user-testing,Remote user testing,en
 remote-work,Remote work,en
+renewable-energy,Renewable Energy,en
 renewable-energy-jobs,Renewable energy jobs,en
 renewable-energy-techologies,Renewable Energy Techologies,en
 renforcement-de-la-securite,Renforcement de la sécurité,fr
@@ -4737,6 +4986,7 @@ representational-state-transfer-rest,Representational State Transfer (REST),en
 reproducibility,Reproducibility,en
 reproducible-research,Reproducible Research,en
 reproduction,Reproduction,en
+reproductive-health,Reproductive Health,en
 reproductive-system,Reproductive system,en
 requirements-analysis,Requirements Analysis,en
 requirements-elicitation,Requirements Elicitation,en
@@ -4749,6 +4999,7 @@ research-and-design,Research And Design,en
 research-and-development-r-and-d,Research And Development (R&D),en
 research-and-information-literacy,Research and Information Literacy,en
 research-data-archiving,Research Data Archiving,en
+research-design,Research Design,en
 research-ethics,research ethics,en
 research-evaluation,research evaluation,en
 research-for-impact,Research for Impact,en
@@ -4809,6 +5060,7 @@ retail-strategy,retail strategy,en
 retain,Retain,es
 retirement,Retirement,en
 retirement-savings,retirement savings,en
+retorica,retórica,en
 revenue-assurance,Revenue Assurance,en
 revenue-management,Revenue Management,en
 revenue-streams,Revenue streams,en
@@ -4829,6 +5081,8 @@ risk-analysis,Risk Analysis,en
 risk-assessment,Risk Assessment,en
 risk-aversion,Risk Aversion,en
 risk-governance,Risk governance,en
+risk-identification,Risk identification,en
+risk-management,Risk Management,en
 risk-treatment,Risk treatment,en
 rituales,Rituales,es
 rnns,RNNs,en
@@ -4836,6 +5090,7 @@ road-construction,Road Construction,en
 robo-advising,robo advising,en
 robot,Robot,en
 robotic-process-automation,robotic process automation,en
+robotics,Robotics,en
 rocket-engines-classification,Rocket engines classification,en
 rocket-mechanics,Rocket Mechanics,en
 rocket-science,Rocket Science,en
@@ -4911,6 +5166,7 @@ s-4b300a1905,مهارات ذكاء النجاح,ar
 s-4d2879177f,الإيجاز في الحديث,ar
 s-4d86f26280,كيفية الاستحواذ على الشركات,ar
 s-4dba146d65,إدارة أجايل,ar
+s-501b6333ec,إدارة الوقت,ar
 s-5148a46a8b,مهارات التعامل مع البيانات الضخمة,ar
 s-5187a9f019,فهم المهارات الخاصة بالفرد,ar
 s-51cecdbb21,فن الإنجاز,ar
@@ -4933,11 +5189,16 @@ s-72964457f2,تنسيق النصوص,ar
 s-73fb929bd0,大觀園,zh
 s-7699b7bb53,الاتصال والتواصل,ar
 s-76f7a4eaec,الاتصال الشخصي,ar
+s-771bdaf82e,إدارة الموارد البشرية,ar
 s-77facbbbae,إتقان مهارات التواصل,ar
+s-77fc01ceb4,إدارة المخاطر,ar
 s-8152e00a7c,التدريب,ar
 s-8314f7ce2a,مبادئ تنمية بشرية,ar
 s-8968f9c105,توظيف التكنولوجيا,ar
+s-8a305c8df8,جمع البيانات,ar
 s-8d7a89c4bd,بيانات في إكسل,ar
+s-91590684f8,تحليل البيانات,ar
+s-92587176ad,حل المشكلات,ar
 s-926cf28901,جدول البيانات,ar
 s-935f8b16e5,مهارات أساسية في الإكسل,ar
 s-936d7ccee1,القدرة على حل النزاعات بطريقة إيجابية,ar
@@ -4959,8 +5220,10 @@ s-a8f9f70a0e,العمليات الحسابية للبيانات,ar
 s-aa154e1ba9,تنسيق الصفحات,ar
 s-ac61da2e6b,التحكم بالضغوط,ar
 s-b95f941f9f,الإدارة,ar
+s-b9dc844d86,التواصل,ar
 s-bb93c0f24a,الإدراك,ar
 s-beda18b39f,الاكسيل,ar
+s-bf1c320f1e,إدارة الجودة,ar
 s-c0e468954a,كيفية النجاح,ar
 s-c187a5b470,مايكروسوفت وورد,ar
 s-c1c340f30a,الحفظ والتذكر,ar
@@ -4980,7 +5243,9 @@ s-df0f5a9f23,قيادة فريق العمل,ar
 s-e3934db428,مهارات العرض والتواصل,ar
 s-e55a3164a1,الإكسل,ar
 s-e5f83a46d6,他者,zh
+s-ec7447c73c,حل المشاكل,ar
 s-ee4ea459df,الفرق بين القائد والمدير,ar
+s-ef9a9ff620,أخلاقيات البيانات,ar
 s-f01a4ceb17,محفظة الوظائف,ar
 s-f08f86bb98,إدارة وتنظيم الفعاليات,ar
 s-f09ff91710,التفكير الإيجابي,ar
@@ -4988,8 +5253,10 @@ s-f2002722a2,فن التفاوض,ar
 s-f3a106d61f,تحليلات البيانات,ar
 s-f4d1ee3890,自我,zh
 s-f5b9046762,التحفيز الذاتي,ar
+s-f63f45eba6,لغة الجسد,ar
 s-f663ef0f2e,معالجة البيانات لعرضها,ar
 s-f6cfdf7be2,التحكم الذاتي,ar
+s-f8d7a1c999,خدمة العملاء,ar
 s-f997c8e436,معرفة أساسيات السعادة في مكان العمل,ar
 s-fada61a664,تقييم نقاط القوة,ar
 s-fb631b39ab,التركيز,ar
@@ -5018,6 +5285,7 @@ salesforce,Salesforce,en
 salesforce-lightning,Salesforce Lightning,en
 salesforce-sales-cloud,Salesforce Sales Cloud,en
 salience,Salience,en
+salud-publica,Salud Pública,es
 sample-collection,Sample Collection,en
 sample-preparation,Sample Preparation,en
 sample-size-determination,Sample Size Determination,en
@@ -5028,6 +5296,7 @@ sap-career-trends,SAP Career Trends,en
 sap-hana,Sap Hana,en
 sap-partner-roles,SAP Partner Roles,en
 sap-platform,SAP Platform,en
+sas-language,SAS Language,en
 sas-programming,SAS Programming,en
 sas-programs,SAS Programs,en
 sas-studio,SAS Studio,en
@@ -5043,6 +5312,7 @@ saving,Saving,en
 saving-money,saving money,en
 savoring,Savoring,en
 scaffolding-lessons,scaffolding lessons,en
+scala-programming,Scala Programming,en
 scaleability,Scaleability,en
 scales,Scales,en
 scaling,Scaling,en
@@ -5070,6 +5340,7 @@ scikit-learn,Scikit-Learn,en
 scipy,Scipy,en
 scipy-and-scikit-learn,SciPy and scikit-learn,en
 scope-project-management,Scope (Project Management),en
+scratch-programming-language,Scratch (Programming Language),en
 screen-scraping,Screen Scraping,en
 screening,Screening,en
 screenwriting,Screenwriting,en
@@ -5143,6 +5414,7 @@ self-marketing,Self-marketing,en
 self-motivation,Self-Motivation,en
 self-reflection,Self-Reflection,en
 self-representation,Self-representation,en
+semantics,Semantics,en
 semiconductior,semiconductior,en
 semiconductor,semiconductor,en
 semiconductor-analysis,semiconductor analysis,en
@@ -5153,6 +5425,7 @@ semiconductor-device-physics,Semiconductor Device Physics,en
 semiconductor-materials,Semiconductor Materials,en
 semiconductor-packaging-assembly-process,Semiconductor Packaging Assembly Process,en
 semiconductor-packaging-design,Semiconductor packaging design,en
+semiconductors,Semiconductors,en
 sending-a-message-with-relatability,Sending a message with relatability,en
 senior-management,Senior Management,en
 sensacion,Sensación,es
@@ -5228,6 +5501,7 @@ singular-value-decomposition-svd,Singular Value Decomposition (SVD),en
 sintesis,Síntesis,es
 siscomex,Siscomex,en
 sistema-de-nombres-de-dominio,Sistema de nombres de dominio,es
+sistema-de-salud,Sistema de Salud,es
 sistema-educativo,Sistema educativo,es
 sistemas-de-archivos-de-linux,Sistemas de archivos de Linux,es
 sistemas-de-deteccion-de-intrusiones-ids,Sistemas de detección de intrusiones (IDS,es
@@ -5252,6 +5526,7 @@ small-business,Small Business,en
 small-business-marketing,Small Business Marketing,en
 smart-charging-technologies,Smart Charging Technologies,en
 smart-city,Smart City,en
+smart-contract,Smart Contract,en
 smart-criteria,Smart Criteria,en
 smart-device,Smart Device,en
 smart-investing,Smart Investing,en
@@ -5266,11 +5541,13 @@ social-determinants,social determinants,en
 social-determinants-of-health,social determinants of health,en
 social-emotional,social emotional,en
 social-emotional-learning,Social Emotional Learning,en
+social-entrepreneurship,Social Entrepreneurship,en
 social-epidemiology,social epidemiology,en
 social-equity,Social Equity,en
 social-geography,Social geography,en
 social-impact,Social impact,es
 social-issues,Social Issues,en
+social-justice,Social Justice,en
 social-justice-and-race,Social justice and race,en
 social-listening,Social Listening,en
 social-marketing,Social Marketing,en
@@ -5279,11 +5556,13 @@ social-media-analytics,Social Media Analytics,en
 social-media-and-email-marketing-strategy,Social Media and Email Marketing Strategy,en
 social-media-bidding,Social Media Bidding,en
 social-media-branding,Social Media Branding,en
+social-media-management,Social Media Management,en
 social-media-marketing,Social Media Marketing,en
 social-media-marketing-strategy,Social Media Marketing Strategy,en
 social-media-platforms,Social Media Platforms,en
 social-media-presence,social media presence,en
 social-network,Social Network,en
+social-network-analysis,Social Network Analysis,en
 social-psychology,Social Psychology,en
 social-return-on-investment-sroi,Social Return On Investment (SROI),en
 social-science,social science,en
@@ -5295,6 +5574,7 @@ society,Society,en
 socio-economics,Socio-economics,en
 sociolinguistique,Sociolinguistique,fr
 sociological-concepts,Sociological concepts,en
+sociology,Sociology,en
 socratic-questioning,socratic questioning,en
 soft-links,Soft Links,en
 soft-skills,Soft skills,en
@@ -5318,6 +5598,7 @@ software-engineer,Software Engineer,en
 software-engineering,Software Engineering,en
 software-framework,Software Framework,en
 software-metric,Software Metric,en
+software-metrics,Software Metrics,en
 software-modeling,software modeling,en
 software-product-management,Software Product Management,en
 software-project-management,Software Project Management,en
@@ -5326,10 +5607,12 @@ software-requirements,Software Requirements,en
 software-testing,Software Testing,en
 solar-cell-manufacturing,Solar Cell Manufacturing,en
 solar-economics,Solar economics,en
+solar-energy,Solar Energy,en
 solar-installation,Solar installation,en
 solar-power,Solar power,en
 solar-systems,Solar Systems,en
 solar-technology,Solar Technology,en
+solidity,Solidity,en
 solids,Solids,en
 solucion-de-problemas,Solución de problemas,es
 soluciones,Soluciones,es
@@ -5375,6 +5658,7 @@ spatial-databases,Spatial Databases,en
 speak-with-confidence-and-connection,Speak with confidence and connection,en
 speak-with-greater-clarity,Speak with greater clarity,en
 special-education,Special Education,en
+spectroscopy,Spectroscopy,en
 speech,Speech,en
 speech-language-pathology,Speech Language Pathology,en
 speech-synthesis,Speech Synthesis,en
@@ -5413,6 +5697,7 @@ springboot,springboot,en
 sprint-backlog,Sprint backlog,en
 sprint-planning,Sprint Planning,en
 sprints,Sprints,en
+sql,SQL,en
 sql-and-python-syntax,SQL and Python syntax,en
 sql-and-rdbms,SQL & RDBMS,en
 sql-commands,Sql Commands,en
@@ -5421,6 +5706,7 @@ sql-fundamentals,SQL Fundamentals,en
 sql-injection,Sql Injection,en
 sql-operations,SQL Operations,en
 sql-overview,SQL Overview,en
+sql-server,SQL Server,en
 sql-server-management-studio-ssms,Sql Server Management Studio (SSMS),en
 sqlite,Sqlite,en
 sqlitestudio,SQLiteStudio,en
@@ -5461,8 +5747,10 @@ statistical-inference,Statistical Inference,en
 statistical-inference-methods,Statistical inference methods,en
 statistical-methods,Statistical Methods,en
 statistical-model,Statistical Model,en
+statistical-process-control-spc,Statistical process control (SPC),en
 statistical-regression,statistical regression,en
 statistical-thinking,Statistical Thinking,en
+statistics,Statistics,en
 statistics-for-marketing,Statistics for Marketing,en
 stereotypes-and-representation,Stereotypes and Representation,en
 stewardship,Stewardship,en
@@ -5487,6 +5775,7 @@ strategic-foresight,Strategic Foresight,en
 strategic-leadership,Strategic Leadership,en
 strategic-management,Strategic Management,en
 strategic-mindset,Strategic Mindset,en
+strategic-planning,Strategic Planning,en
 strategic-thinking,Strategic Thinking,en
 strategies-for-increasing-metabolic-rates,Strategies for Increasing Metabolic Rates,en
 strategies-in-teaching,strategies in teaching,en
@@ -5550,6 +5839,7 @@ support-vector-machine-svm,Support Vector Machine (SVM),en
 supporting-students,supporting students,en
 supportive-care,Supportive Care,en
 supportive-communication,Supportive communication,en
+surgery,Surgery,en
 surveillance,surveillance,en
 survey,Survey,en
 survey-design,Survey Design,en
@@ -5563,6 +5853,7 @@ sustainable-buildings-and-green-construction,sustainable buildings and green con
 sustainable-business,Sustainable Business,en
 sustainable-design,Sustainable Design,en
 sustainable-development,sustainable development,en
+sustainable-development-goals,Sustainable Development Goals,en
 sustainable-eating,sustainable eating,en
 sustainable-energy,Sustainable Energy,en
 sustainable-fashion-production,Sustainable Fashion Production,en
@@ -5575,6 +5866,7 @@ sustaining-engagement,Sustaining Engagement,en
 swagger-ui,Swagger UI,en
 swaps-and-options,Swaps and options,en
 swift-5,Swift 5,en
+swift-programming,Swift Programming,en
 switches,Switches,en
 switching,Switching,en
 swot-analysis,Swot Analysis,en
@@ -5597,6 +5889,7 @@ system-requirements,System Requirements,en
 system-software,System Software,en
 system-testing,System Testing,en
 system-tests,System Tests,en
+systeme-de-noms-de-domaine-dns,Système de noms de domaine (DNS),fr
 systemes-de-detection-dintrusion-ids,"""Systèmes de détection dintrusion (IDS)""",fr
 systemes-de-fichiers-linux,systèmes de fichiers Linux,fr
 systemic-thinking,Systemic thinking,en
@@ -5604,9 +5897,11 @@ systems-analysis,Systems Analysis,en
 systems-and-design-thinking,Systems and Design Thinking,en
 systems-architecture,Systems Architecture,en
 systems-design,Systems Design,en
+systems-development-life-cycle,Systems Development Life Cycle,en
 systems-engineering,Systems Engineering,en
 systems-modeling,Systems Modeling,en
 systems-monitoring,Systems Monitoring,ar
+systems-thinking,Systems Thinking,en
 t5-plus-bert-models,T5+BERT Models,en
 tablature,Tablature,en
 table-design,table design,en
@@ -5658,6 +5953,7 @@ teaching-reluctant-writers,teaching reluctant writers,en
 teaching-revision,Teaching Revision,en
 teaching-strategies,teaching strategies,en
 teaching-tools,Teaching tools,en
+team-building,Team Building,en
 team-dynamics,Team dynamics,en
 team-leadership,Team Leadership,en
 team-management,Team Management,en
@@ -5732,12 +6028,14 @@ the-romantics,The Romantics,en
 the-solar-resource,The Solar Resource,en
 theatre,Theatre,en
 thematic-mapping,Thematic mapping,en
+theology,theology,en
 theories,theories,en
 theory-of-relativity,Theory Of Relativity,en
 thermal-control,Thermal Control,en
 thermal-management,thermal management,en
 thermal-systems,Thermal Systems,en
 thermalization,thermalization,en
+thermodynamics,Thermodynamics,en
 thermoelectric,Thermoelectric,en
 thinking-about-race-and-racism,Thinking about Race and Racism,en
 thinking-creatively-on-your-own,Thinking creatively on your own,en
@@ -5782,6 +6080,7 @@ toponymie-politique,Toponymie politique,fr
 torque-and-speed-sensors,Torque and speed sensors,en
 total-rewards,Total rewards,en
 tour-planning,Tour Planning,en
+toxicology,Toxicology,en
 trabajo-en-equipo,Trabajo en Equipo,es
 trabajo-etico,Trabajo ético,es
 trabajos-de-diseno-de-ux,Trabajos de diseño de UX,es
@@ -5845,9 +6144,12 @@ trust-in-relationships,Trust in relationships,en
 tso,TSO,en
 tumour-immunity,Tumour immunity,en
 tuple,Tuple,en
+turf-management,turf management,en
 twitter,Twitter,en
 twitter-advertising,Twitter Advertising,en
 type-system,Type System,en
+typescript,Typescript,en
+typography,Typography,en
 u-s-securities-and-exchange-commission,U.S. Securities And Exchange Commission,fr
 ui-development,UI development,en
 ui-ux-design,UI/UX design,en
@@ -5887,12 +6189,14 @@ underwriting,Underwriting,en
 unified-modeling-language-uml,Unified Modeling Language (UML),en
 unique-key,Unique Key,en
 unit-testing,Unit Testing,en
+unity,Unity,en
 unity-3d,Unity 3D,en
 univariate-analysis,Univariate Analysis,en
 universality,universality,en
 universities,Universities,en
 unix,Unix,en
 unix-shells,Unix Shells,en
+unreal-engine-user-interface,Unreal Engine (User Interface),en
 unsupervised-learning,Unsupervised Learning,en
 unsupervised-machine-learning,unsupervised machine learning,en
 update-and-delete,Update And Delete,en
@@ -5904,6 +6208,7 @@ uploading-videos-to-youtube,Uploading videos to YouTube,en
 urban-design,Urban design,en
 urban-living-labs,Urban living labs,en
 urban-mobility,Urban Mobility,en
+urban-planning,Urban Planning,en
 urban-research,Urban research,en
 urban-sciences,Urban sciences,en
 urbanism,Urbanism,en
@@ -6034,6 +6339,7 @@ virtual-network-peering,Virtual Network Peering,en
 virtual-networks,Virtual Networks,en
 virtual-private-cloud,Virtual Private Cloud,en
 virtual-private-network-vpn,Virtual Private Network (VPN),en
+virtual-reality-vr,Virtual reality (VR),en
 virtual-server,virtual server,en
 virtual-world,Virtual World,en
 virtualization,virtualization,en
@@ -6049,6 +6355,7 @@ visionary-leadership,Visionary leadership,en
 visme,visme,en
 visual-analytics,Visual Analytics,en
 visual-arts,Visual Arts,en
+visual-basic-vb,Visual Basic (VB),en
 visual-communication,Visual Communication,en
 visual-content,Visual Content,en
 visual-impairment,visual impairment,en
@@ -6075,6 +6382,7 @@ vulnerability-management,Vulnerability Management,en
 w-fi-standards,W-Fi Standards,en
 want,want,en
 warehouse-management,Warehouse Management,en
+warehouse-operations,Warehouse Operations,en
 wastewater-engineering,Wastewater Engineering,en
 water,Water,en
 water-conservation,Water Conservation,en
@@ -6083,8 +6391,10 @@ water-security,water security,en
 watson-ai,Watson AI,en
 wave-motion,Wave Motion,en
 waves,waves,en
+web,Web,en
 web-2-0,Web 2.0,en
 web-accessibility,Web Accessibility,en
+web-analytics,Web Analytics,en
 web-api,Web API,en
 web-application,Web Application,en
 web-application-development,web application development,en
@@ -6126,6 +6436,7 @@ wilderness-first-aid,Wilderness first aid,en
 wilderness-medical-emergency,Wilderness Medical Emergency,en
 wilderness-trauma,Wilderness trauma,en
 win-win-game,Win-Win Game,en
+wind-energy,Wind Energy,en
 wind-energy-engineering,Wind Energy Engineering,en
 wind-power,Wind Power,en
 wind-power-generation-modeling,Wind Power Generation Modeling,en
@@ -6140,6 +6451,7 @@ wireless-core-network,Wireless Core Network,en
 wireless-network,Wireless Network,en
 wireless-networks,Wireless Networks,en
 wireless-security,Wireless Security,en
+wireshark,Wireshark,en
 wireshark-display-filters,Wireshark Display Filters,en
 wlan-architecture,WLAN Architecture,en
 wolfram-language,Wolfram Language,en
@@ -6148,6 +6460,7 @@ word-embeddings,Word Embeddings,en
 word-processing,word processing,en
 word-processing-applications,Word processing applications,en
 word2vec,Word2vec,en
+wordpress,Wordpress,en
 work-breakdown-structure,Work Breakdown Structure,en
 work-flow-design,Work Flow Design,en
 work-management,work management,en
@@ -6186,6 +6499,7 @@ writing-inline-scripts-within-rpa-bots,Writing inline scripts within RPa bots,en
 writing-test-plans,Writing Test Plans,en
 writing-tests,Writing Tests,en
 wxpython,Wxpython,en
+xcode,Xcode,en
 xgboost,Xgboost,en
 xml,Xml,en
 xp,XP,en

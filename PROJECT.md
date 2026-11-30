@@ -90,32 +90,32 @@ Questions to think about: Which topic actually interests me? Which one has a cle
 ### D2. Concrete sources and access method — `DECIDED`
 Coursera: Kaggle `elvinrustam/coursera-dataset`, clean CSV, local dump. ESCO: v1.2.1 JSON-LD dump read as plain JSON. See §5, 23/11.
 
-### D3. Join strategy — `DECIDED`
-Same IRI by construction: skills merged on their normalized pref label get one key. Alt-label matches become `skos:broader` links through an RML join (220 rows). See §5, 23/11 and 24/11.
+### D3. Join strategy — `DECIDED` (revised 30/11, combined with V1_Ouss)
+A Coursera skill is our own concept, **linked** to ESCO (not merged): RML join J2 over all Coursera skills on the normalized label. Pref-label match → `skos:closeMatch` (314), alt-label match → `skos:broadMatch` (220), ambiguous → no link (15). Fuzzy group match → `skos:relatedMatch` (weak, ~9/20 correct). Method A (same template) for all links inside Coursera. Before 30/11: same IRI by construction (merge). See §5, 30/11.
 
 ### D4. Pre-processing — `DECIDED`
 Python (pandas) in `preprocess/`, no FnO. See §5, 23/11, and §6.
 
-### D5. Vocabularies / ontologies — `DECIDED`
-Our own small ontology (`cmas:`) + a SKOS thesaurus; Schema.org alignment on classes only; reused `rdfs:label`, `dct:source`, `schema:url`. See §5 (MODEL v2) and §7.
+### D5. Vocabularies / ontologies — `DECIDED` (revised 30/11)
+V1_Ouss's choice: Schema.org for courses, the ESCO ontology for occupations and skills (official IRIs), SKOS for code lists, hierarchy and links. No invented term. Before 30/11: own `cmas:` ontology (dropped). Open question for the teacher (§8).
 
-### D6. IRI naming strategy — `DECIDED`
-`https://w3id.org/callmeaspaceman/def#` for the vocabulary, `…/id/{type}/{key}` for instances; keys = label slugs (hashed when needed); courses keyed `{kind}/{name}`. See §6, round 8.
+### D6. IRI naming strategy — `DECIDED` (revised 30/11)
+ESCO: official IRIs reused. Ours: `http://example.org/coursera/{course|provider|level|category|skill}/{key}`; courses keyed `{kind}/{name}`, skills and providers by label slug (suffix on collision).
 
 ### D7. Target RDF example — `DECIDED`
-`model/example.ttl`; the build checks that all of it is in the graph.
+`model/target-example.ttl` (V1_Ouss's, extended with a broadMatch, a relatedMatch, multilingual labels and a crosswalk link); the build checks that all of it is in the graph.
 
 ### D8. RML mapping design — `DECIDED`
-Legacy RML, 2 mapping files (CSV, JSONPath), language maps from the data, one cross-source join. See §5, 24/11.
+Legacy RML, 2 mapping files (CSV, JSONPath), language maps from the data, the cross-source join J2 (two parent maps: pref index, alt index).
 
 ### D9. Triple store — `DECIDED`: Corese
 GUI for screenshots; corese-server is the HTTP SPARQL endpoint of the Mission 3 prototype. Built by the teacher's own lab (Wimmics).
 
 ### D10. Competency questions + SPARQL — `DECIDED`
-`queries/cq*.rq`, results in `queries/results/`. See §5, 24/11.
+4 CQs in `queries/cq*.rq` (recommendation, gaps + same group, coverage per category, beginner jobs from V1_Ouss), results in `queries/results/`, recomputed without RDF by `scripts/verify_results.py`.
 
 ### D11. NL→SPARQL method — `DECIDED`
-Ollama qwen2.5:14b, 5 incremental stages scored against the gold queries, run on corese-server. See §5, 30/11.
+Ollama qwen2.5:14b, 5 incremental stages scored against the gold queries (CQ1–3), run on corese-server. See §5, 30/11. Re-run needed on the combined graph.
 
 ### D12. Repo layout & workflow — `DECIDED`
 `data/raw` (git-ignored), `data/clean`, `preprocess/`, `model/`, `mappings/`, `output/`, `queries/`, `nl2sparql/`, `report/`, `tools/` (jars, git-ignored).
@@ -194,18 +194,17 @@ Each round started from a *measured* mismatch (a count, a sample check or a fail
 | 16 | M3 round 3 (45 runs) | — | Schema needed (S1 invents `coursera:`); few-shot fixes label case but over-applies `lang()`; linking unused by the model; repair fixes CQ1 (R 0.93), blind to wrong non-empty answers |
 | 17 | Code review of `nl2sparql/`: prefix detector missed a prefix after `/` (property path); 1 of 45 runs affected (S2/CQ3 seed 1, failed for that reason) | Regex fixed (paths, comments); per-cell error handling, results saved after each cell; endpoint/linking failures logged, not silent | S2/CQ3 seed 1 re-run: now answers (1 wrong row); other 44 runs unaffected (checked on the logs) |
 
-## 7. Ontology — the parts most likely to be revisited or challenged
+## 7. Model — the parts most likely to be revisited or challenged
 
-1. **Skills are SKOS concepts, not OWL classes.** A course teaches *a thing*; synonyms and polyhierarchy come for free. Cost: no inference along the hierarchy, so the queries use `skos:broader*`.
-2. **Identity = equal normalized pref label** (the merge rule). Risk: homonyms across sources ("R", "communication").
-3. **Alt-label match = narrower.** A heuristic: some of ESCO's alt labels are true synonyms, so a few of these links should really be merges.
-4. **Areas = Coursera categories + hand-made crosswalk** (`preprocess/area_crosswalk.csv`). Rows marked REVIEW are judgment calls; this is where the two structures meet.
-5. **Own properties** (`cmas:rating`, `cmas:duration`) **instead of** `schema:aggregateRating` / `schema:timeRequired`. Only the classes are aligned to Schema.org; `rdfs:subPropertyOf` alignments could be added.
-6. **Essential/optional as two subproperties** of `cmas:requiresSkill`, not a requirement node: simple to query, but nothing can be said about the relation itself.
-7. **IRI keys = slugs of labels**: readable, but they change if a label changes.
-8. **Provenance = `dct:source` per node**, not named graphs: you can't tell which triple came from which source.
-9. **`rdfs:label` for courses, `skos:prefLabel` for skills and jobs**: consistent with SKOS, but a mixed convention.
+1. **ESCO's ontology and IRIs, Coursera mapped onto them** (V1_Ouss). Compatible with the official ESCO; the cost is that the integration is ESCO-centric: a Coursera skill without an ESCO label stays outside the job logic.
+2. **Coursera skill = our concept, linked, not merged.** Only ~8% of distinct Coursera skills get an exact link, and a label match is not proof of identity.
+3. **closeMatch, not exactMatch**, for a pref-label match: exactMatch is transitive. Ambiguous labels (15) get no link at all.
+4. **Alt-label match = broadMatch.** A heuristic: some of ESCO's alt labels are true synonyms, so a few of these should be closeMatch; and "mindfulness" lands under "reflexion" (an ESCO alt label that is wrong in context).
+5. **Fuzzy = relatedMatch, ~9/20 correct.** Kept in the graph for completeness, never used by the queries' "covers" logic.
+6. **Categories = Coursera's 10 + hand-made crosswalk** (`preprocess/area_crosswalk.csv`) as ESCO group `skos:broadMatch` category: we never add `skos:broader` to ESCO's concepts. Rows marked REVIEW are judgment calls.
+7. **J2 over all skills** costs a full nested loop in RMLMapper (measured in §6); computing the links in Python would take seconds.
+8. **IRI keys = slugs of labels** for skills and providers: readable, but they change if a label changes.
 
 ## 8. Open questions for the teacher
 
-- (none yet)
+- **ESCO ontology or our own?** We reuse the ESCO ontology and ESCO's IRIs (V1_Ouss) and map Coursera onto it. The alternative was our own small ontology with Coursera and ESCO skills merged into one thesaurus (v1_Lohann, before 30/11). Which one does the course expect?

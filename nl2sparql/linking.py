@@ -9,12 +9,12 @@ from dataclasses import dataclass
 
 from endpoint import query
 from llm import extract_json_list, generate
-from schema import prefix_block, short
+from schema import DATA_CLASSES, prefix_block, short
 
 MAX_CANDIDATES = 5
 
 MENTION_PROMPT = """List the specific named things mentioned in the question below: job titles, skill names,
-course titles, providers, skill areas, course levels. Copy them as written, singular form.
+course titles, providers, course categories, course levels. Copy them as written, singular form.
 Answer with a JSON list of strings only, [] if there are none.
 Example: "Which beginner courses teach Python to a future web developer?" -> ["beginner", "Python", "web developer"]
 
@@ -43,8 +43,8 @@ def lookup(mention: str) -> list[Candidate]:
     for match, test in (("exact", f'lcase(str(?l)) = "{needle}"'), ("contains", f'contains(lcase(str(?l)), "{needle}")')):
         result = query(f"""{prefix_block()}
             SELECT DISTINCT ?e ?c ?l WHERE {{
-              ?e skos:prefLabel|skos:altLabel|rdfs:label ?l . FILTER ({test})
-              ?e a ?c . FILTER (strstarts(str(?c), str(cmas:)))
+              ?e skos:prefLabel|skos:altLabel|schema:name ?l . FILTER ({test})
+              ?e a ?c . VALUES ?c {{ {DATA_CLASSES} }}
             }} LIMIT {MAX_CANDIDATES}""")
         if not result.ok:
             print(f"  warning: label lookup failed for {mention!r}: {result.error[:200]}", file=sys.stderr)

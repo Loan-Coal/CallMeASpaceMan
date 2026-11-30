@@ -1,0 +1,38 @@
+# CQ4 — THE REVERSE DIRECTION (from V1_Ouss)
+# "For which jobs do beginner-level courses rated at least 4.5 cover the most essential skills?"
+#  Top 10 jobs, with the number of essential skills covered, their total number of essential skills,
+#  the percentage covered and the number of courses involved.
+#
+# Why interesting: CQ1 goes job -> courses; this goes courses -> jobs, over ALL 3,039 occupations, with
+# filters on two course facts (level, rating). Finding (V1_Ouss): even the best-covered jobs reach only a
+# minority of their essential skills.
+# "Covers" = same definition as CQ1 (closeMatch, or broadMatch to a narrower ESCO skill, then skos:broader*).
+# Graph parts: level + rating (Coursera) -> skills -> J2 links -> ESCO occupations; two aggregations joined.
+
+PREFIX schema: <https://schema.org/>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX esco:   <http://data.europa.eu/esco/model#>
+
+SELECT ?job ?covered ?essential (ROUND(100 * ?covered / ?essential) AS ?percentCovered) ?courses
+WHERE {
+  {
+    SELECT ?occ (COUNT(DISTINCT ?s) AS ?covered) (COUNT(DISTINCT ?course) AS ?courses)
+    WHERE {
+      { SELECT DISTINCT ?course ?s WHERE {
+          ?course schema:educationalLevel <http://example.org/coursera/level/beginner> ;
+                  schema:aggregateRating/schema:ratingValue ?rating ;
+                  schema:teaches ?t .
+          FILTER (?rating >= 4.5)
+          ?t skos:closeMatch|skos:broadMatch ?e .
+          ?e skos:broader* ?s .
+          ?s a esco:Skill .
+      } }
+      ?occ esco:relatedEssentialSkill ?s .
+    }
+    GROUP BY ?occ
+  }
+  { SELECT ?occ (COUNT(?x) AS ?essential) WHERE { ?occ esco:relatedEssentialSkill ?x } GROUP BY ?occ }
+  ?occ skos:prefLabel ?job . FILTER (lang(?job) = "en")
+}
+ORDER BY DESC(?covered) DESC(?percentCovered) ?job
+LIMIT 10

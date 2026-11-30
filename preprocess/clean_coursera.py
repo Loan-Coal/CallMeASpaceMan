@@ -19,11 +19,14 @@ Difficulties addressed (each one is a report line):
    The dataset mixes 4 kinds (learn / specializations / projects / professional certificates) and the same
    name can exist under two kinds, so the name alone is NOT unique: the IRI uses {kind}/{name}.
    (Two separate columns: RML templates percent-encode a "/" inside a value.)
+10. Provider key: the slug drops non-Latin characters, so a co-provided course ("Fudan University, 上海戏剧学院")
+   collided with its main provider (2 cases, found by V1_Ouss) -> hash suffix on collision.
 Outputs: data/clean/courses.csv, data/clean/course_skill_raw.csv (input of build_thesaurus.py)
 """
 
 from __future__ import annotations
 
+import hashlib
 import zipfile
 from pathlib import Path
 
@@ -73,6 +76,19 @@ def iso_duration(hours: str) -> str:
     return f"PT{value:g}H" if value > 0 else ""
 
 
+def provider_slugs(providers: pd.Series) -> pd.Series:
+    """Provider name -> IRI key. slugify() drops non-Latin characters, so "Fudan University, 上海戏剧学院"
+    (co-provided) and "Fudan University" gave the same key -> one provider with two names.
+    Within a colliding group the shortest name keeps the plain slug, the others get a hash suffix."""
+    names = sorted(set(filter(None, providers)), key=lambda n: (len(n), n))
+    key_of, used = {}, set()
+    for name in names:
+        slug = slugify(name)
+        key_of[name] = slug if slug not in used else f"{slug}-{hashlib.sha1(name.encode('utf-8')).hexdigest()[:6]}"
+        used.add(key_of[name])
+    return providers.map(lambda p: key_of.get(p, ""))
+
+
 def enrich(df: pd.DataFrame) -> pd.DataFrame:
     parts = df["url"].str.extract(URL_PATTERN)
     return df.assign(
@@ -81,7 +97,7 @@ def enrich(df: pd.DataFrame) -> pd.DataFrame:
         level=df["level_raw"].str.lower().str.removesuffix(" level"),
         duration=df["hours"].map(iso_duration),
         rating=df["rating"].where(pd.to_numeric(df["reviews"], errors="coerce").fillna(0) > 0, ""),
-        provider_slug=df["provider"].map(lambda p: slugify(p) if p else ""),
+        provider_slug=provider_slugs(df["provider"]),
         lang=[detect_lang(t, d, s) for t, d, s in zip(df["title"], df["learn"], df["skills"])],
     )
 

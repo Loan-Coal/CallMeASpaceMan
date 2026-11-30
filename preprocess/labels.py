@@ -1,11 +1,10 @@
-"""Multilingual SKOS labels for the thesaurus (and for jobs).
+"""Multilingual SKOS labels.
 
 SKOS integrity rule: at most ONE skos:prefLabel per concept and language, and a pref label is never also an
 alt label in the same language. We guarantee it here, so the RML mappings stay simple:
-- ESCO-known concept: ESCO's pref label is the pref in each language ESCO provides.
-- Coursera spelling: its language = the majority language of the courses using that spelling.
-  It becomes the pref in that language only if ESCO gave none (always true for Coursera-only skills,
-  and for Chinese, which ESCO lacks); otherwise it is an alt label.
+- ESCO concept: ESCO's pref/alt labels in every thesaurus language ESCO provides (en, fr, es, ar).
+- Coursera skill: each spelling's language = the majority language of the courses using it; per language, the
+  most frequent spelling is the pref label, the other spellings are alt labels.
 Rows are flat {key, value, lang}: RML emits them with a language map (rml:languageMap) read from `lang`.
 """
 
@@ -16,13 +15,13 @@ from collections import Counter
 import pandas as pd
 
 
-def esco_label_rows(items: list[dict], key_of: dict[str, str]) -> tuple[list[dict], list[dict]]:
+def esco_label_rows(items: list[dict]) -> tuple[list[dict], list[dict]]:
+    """(pref rows, alt rows) of {uri, value, lang} for ESCO skills, groups or occupations."""
     prefs, alts = [], []
     for item in items:
-        key = key_of[item["uri"]]
         for lang, forms in item["labels"].items():
-            prefs.append({"key": key, "value": forms["pref"], "lang": lang})
-            alts += [{"key": key, "value": a, "lang": lang} for a in forms["alt"]]
+            prefs.append({"uri": item["uri"], "value": forms["pref"], "lang": lang})
+            alts += [{"uri": item["uri"], "value": a, "lang": lang} for a in forms["alt"]]
     return prefs, alts
 
 
@@ -33,14 +32,12 @@ def spelling_languages(cs: pd.DataFrame) -> pd.DataFrame:
         grouped.size().rename("count")).reset_index()
 
 
-def coursera_label_rows(cs: pd.DataFrame, esco_prefs: dict[tuple[str, str], str]) -> tuple[pd.DataFrame, pd.DataFrame]:
+def coursera_label_rows(cs: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     spellings = spelling_languages(cs).sort_values(["skill_key", "lang", "count", "raw_skill"],
                                                    ascending=[True, True, False, True])
     prefs, alts = [], []
     for (key, lang), group in spellings.groupby(["skill_key", "lang"], sort=False):
-        pref = esco_prefs.get((key, lang))
-        if pref is None:
-            pref = group["raw_skill"].iloc[0]
-            prefs.append({"skill_key": key, "label": pref, "lang": lang})
-        alts += [{"skill_key": key, "label": s, "lang": lang} for s in group["raw_skill"] if s != pref]
-    return pd.DataFrame(prefs), pd.DataFrame(alts).drop_duplicates()
+        pref = group["raw_skill"].iloc[0]
+        prefs.append({"skill_key": key, "label": pref, "lang": lang})
+        alts += [{"skill_key": key, "label": s, "lang": lang} for s in group["raw_skill"].iloc[1:]]
+    return pd.DataFrame(prefs), pd.DataFrame(alts, columns=["skill_key", "label", "lang"]).drop_duplicates()

@@ -1,8 +1,8 @@
 """Compact schema summary extracted FROM THE GRAPH (not hand-written), given to the LLM from stage S2 on.
 
-Contents: prefixes; classes with instance counts and ontology comments; every predicate with its
-observed subject class -> object class / datatype / language and one sample; the instances of small
-code lists (levels, kinds, sources, areas), which questions refer to by name.
+Contents: prefixes; classes with instance counts; every predicate with its observed subject class ->
+object class / datatype / language and one sample; the members of the small code lists (Coursera levels and
+categories, SKOS schemes), which questions refer to by name.
 
 Usage:  .venv/Scripts/python nl2sparql/schema.py      (rewrites nl2sparql/schema.txt)
 """
@@ -13,24 +13,19 @@ from config import HERE
 from endpoint import query
 
 SCHEMA_FILE = HERE / "schema.txt"
-CODE_LIST_MAX = 12
 
 PREFIXES = {
-    "cmas": "https://w3id.org/callmeaspaceman/def#",
-    "level": "https://w3id.org/callmeaspaceman/id/level/",
-    "kind": "https://w3id.org/callmeaspaceman/id/kind/",
-    "source": "https://w3id.org/callmeaspaceman/id/source/",
-    "area": "https://w3id.org/callmeaspaceman/id/area/",
+    "schema": "https://schema.org/",
+    "esco": "http://data.europa.eu/esco/model#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
+    "level": "http://example.org/coursera/level/",
+    "category": "http://example.org/coursera/category/",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
-    "dct": "http://purl.org/dc/terms/",
-    "schema": "http://schema.org/",
     "xsd": "http://www.w3.org/2001/XMLSchema#",
-    "owl": "http://www.w3.org/2002/07/owl#",
 }
-DATA_CLASSES = "cmas:Course cmas:Provider cmas:Job cmas:Skill cmas:SkillGroup cmas:SkillArea cmas:Level " \
-               "cmas:CourseKind cmas:Source"
+DATA_CLASSES = "schema:Course schema:Organization schema:AggregateRating esco:Occupation esco:Skill skos:Concept"
+CODE_LISTS = "<http://example.org/coursera/scheme/levels> <http://example.org/coursera/scheme/categories>"
 
 
 def prefix_block() -> str:
@@ -83,20 +78,24 @@ def predicates() -> list[str]:
 
 def code_lists() -> list[str]:
     lines = []
-    for cls, members in rows(f"""SELECT ?c (GROUP_CONCAT(CONCAT(STR(?i), "|", STR(?l)); SEPARATOR="~") AS ?members)
-            WHERE {{ {{ SELECT ?c WHERE {{ VALUES ?c {{ {DATA_CLASSES} }} ?x a ?c }} GROUP BY ?c
-                       HAVING (COUNT(?x) <= {CODE_LIST_MAX}) }}
-                    ?i a ?c . OPTIONAL {{ ?i skos:prefLabel|rdfs:label ?l }} }} GROUP BY ?c"""):
+    for scheme, members in rows(f"""SELECT ?scheme (GROUP_CONCAT(CONCAT(STR(?i), "|", STR(?l)); SEPARATOR="~") AS ?members)
+            WHERE {{ VALUES ?scheme {{ {CODE_LISTS} }} ?i skos:inScheme ?scheme ; skos:prefLabel ?l }}
+            GROUP BY ?scheme"""):
         items = sorted({tuple(m.split("|", 1)) for m in members.split("~")})
-        lines.append(f"- {short(cls)}: " + ", ".join(f"{short(i)} \"{label}\"" for i, label in items))
+        lines.append(f"- skos:inScheme {short(scheme)}: " + ", ".join(f"{short(i)} \"{label}\"" for i, label in items))
     return lines
 
 
 NOTES = """Notes:
-- Skills, skill groups and areas form one SKOS hierarchy with skos:broader:
-  skill -> (narrower skill ->) skill -> skill group -> ... -> skill area. Use skos:broader+ / skos:broader*.
-- Labels are language-tagged (en, fr, es, ar, zh). Job and skill names: skos:prefLabel "name"@en. Course titles: rdfs:label.
-- A skill known to both sources has dct:source source:coursera AND dct:source source:esco."""
+- Courses (Schema.org) and ESCO (official IRIs, esco: ontology) meet through the Coursera skills:
+  ?course schema:teaches ?courseraSkill . ?courseraSkill skos:closeMatch ?escoSkill  (same label)
+  or skos:broadMatch ?escoSkill (the ESCO skill is broader). skos:relatedMatch = weak fuzzy link to an ESCO group.
+- ESCO skills and groups form a hierarchy with skos:broader (several parents possible). Use skos:broader* / +.
+  ESCO groups are skos:Concept in skos:inScheme <http://data.europa.eu/esco/concept-scheme/skills-hierarchy>.
+- Coursera categories: ?course schema:about ?category. ESCO groups map to them with ?group skos:broadMatch ?category.
+- Labels are language-tagged (en, fr, es, ar; Coursera also zh). Job and skill names: skos:prefLabel "name"@en.
+  Course titles: schema:name, tagged with the course language (schema:inLanguage).
+- Rating: ?course schema:aggregateRating/schema:ratingValue (xsd:decimal); unrated courses have none."""
 
 
 def build() -> str:

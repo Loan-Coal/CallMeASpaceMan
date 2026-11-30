@@ -5,11 +5,11 @@ The generated query runs on corese-server over HTTP; the gold query runs on the 
 \textbf{Method.} Five stages, each adding one ingredient (\code{nl2sparql/}):
 \begin{description}
 \item[S1] zero-shot: task and question only.
-\item[S2] + schema extracted \emph{from the graph} by SPARQL, not written by hand (54 lines): prefixes, classes with counts and \code{rdfs:comment},
-  each predicate with its observed subject class, object class or datatype, and a sample; the instances of small code lists (levels, areas, sources).
+\item[S2] + schema extracted \emph{from the graph} by SPARQL, not written by hand: prefixes, classes with counts,
+  each predicate with its observed subject class, object class or datatype, and a sample; the members of the small code lists (levels, categories).
 \item[S3] + 4 few-shot pairs on other questions (no gold query leaked), each verified on the endpoint.
 \item[S4] + entity linking: the LLM lists the named things in the question, a label lookup turns each one into IRIs.
-\item[S5] + execute-and-repair: an endpoint error, an undefined prefix, an unknown \code{cmas:} term or an empty result goes back to the model, at most 3 times.
+\item[S5] + execute-and-repair: an endpoint error, an undefined prefix, an unknown \code{schema:}/\code{esco:} term or an empty result goes back to the model, at most 3 times.
 \end{description}
 \textbf{Scoring}, independent of the variable names the model picks: precision and recall of the gold key column (course titles, gap skills, areas)
 against the generated column that overlaps it most, and the number of gold columns reproduced exactly.
@@ -20,7 +20,7 @@ so the repair loop only saw ``no rows''. Fix: known prefixes are declared automa
 Round 2: the same prompt at temperature 0 with the same seed gave different answers (Ollama). Round 3 runs every cell with 3 seeds.
 The scorer also gave 0 to right answers returned as IRIs; IRIs are now replaced by their label before scoring.
 
-\textbf{Round 3} (rows: runs with at least one row; R, P: mean key recall and precision over 3 seeds, 0 for a run without rows):
+\textbf{Round 3} (TO RE-RUN: measured on the previous graph, own \code{cmas:} ontology; rows: runs with at least one row; R, P: mean key recall and precision over 3 seeds, 0 for a run without rows):
 \input{nl2sparql_results.tex}
 \begin{itemize}
 \item S1 invents the vocabulary (\code{coursera:}, \code{escobo:}). With the schema, S2 answers CQ3 correctly in 2/3 runs (areas and 3 of 6 columns exact),

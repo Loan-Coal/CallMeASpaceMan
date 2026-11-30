@@ -1,13 +1,15 @@
-"""Build the CMAS graph end to end, check it, and run the gold competency queries.
+"""Build the Coursera x ESCO graph end to end, check it, run the gold competency queries, verify their answers.
 
 Usage:  .venv/Scripts/python scripts/build.py [--preprocess]
 
 1. (optional) pre-processing: raw archives -> data/clean/            (preprocess/run_all.py)
 2. RML: java -jar tools/rmlmapper.jar, both mappings in ONE run -> output/graph.ttl
-   (one run, because coursera.rml.ttl joins with a triples map defined in esco.rml.ttl)
-3. checks (scripts/checks.py) on graph + ontology, PASS/FAIL each
+   (one run, because coursera.rml.ttl joins with triples maps defined in esco.rml.ttl; the join J2 over all
+   Coursera skills dominates the run time)
+3. checks (scripts/checks.py), PASS/FAIL each
 4. gold queries queries/cq*.rq -> queries/results/cq*.csv
-Exit code 1 if any check fails or a query returns no rows.
+5. the same answers recomputed WITHOUT RDF, in pandas (scripts/verify_results.py)
+Exit code 1 if any check fails, a query returns no rows, or an answer differs.
 """
 
 from __future__ import annotations
@@ -22,10 +24,10 @@ from pathlib import Path
 import pyoxigraph as ox
 
 from checks import CHECKS, class_counts
+from verify_results import verify
 
 ROOT = Path(__file__).resolve().parent.parent
 GRAPH = ROOT / "output" / "graph.ttl"
-ONTOLOGY = ROOT / "ontology" / "cmas.ttl"
 MAPPINGS = ("mappings/coursera.rml.ttl", "mappings/esco.rml.ttl")
 RESULTS = ROOT / "queries" / "results"
 JAVA_HEAP = "-Xmx8g"
@@ -50,8 +52,7 @@ def run_rml() -> float:
 
 def load_store() -> ox.Store:
     store = ox.Store()
-    for path in (GRAPH, ONTOLOGY):
-        store.bulk_load(path=str(path), format=ox.RdfFormat.TURTLE)
+    store.bulk_load(path=str(GRAPH), format=ox.RdfFormat.TURTLE)
     return store
 
 
@@ -95,12 +96,14 @@ def main() -> None:
     seconds = run_rml()
     print(f"RMLMapper: {seconds:.1f} s -> {GRAPH.relative_to(ROOT)} ({GRAPH.stat().st_size / 1e6:.1f} MB)")
     store = load_store()
-    print(f"triples (graph + ontology): {len(store):,}")
+    print(f"triples: {len(store):,}")
     print("instances per class:", class_counts(store))
     checks_ok = run_checks(store)
     queries_ok = run_queries(store)
-    print("\nBUILD", "OK" if checks_ok and queries_ok else "FAILED")
-    sys.exit(0 if checks_ok and queries_ok else 1)
+    answers_ok = verify()
+    ok = checks_ok and queries_ok and answers_ok
+    print("\nBUILD", "OK" if ok else "FAILED")
+    sys.exit(0 if ok else 1)
 
 
 if __name__ == "__main__":

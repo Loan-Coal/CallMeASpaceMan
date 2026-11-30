@@ -31,3 +31,6 @@ __pycache__/
 
 # corese-server writes its log here
 log/
+
+# Local notes folder (from V1_Ouss)
+Docs/

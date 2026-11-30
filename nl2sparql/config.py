@@ -37,8 +37,8 @@ CQS = (
     CompetencyQuestion("cq2", "Which essential skills of a data analyst does no course teach, and which beginner "
                               "courses teach something in the same skill group instead?",
                        ROOT / "queries" / "cq2_same_group.rq", "gapSkill"),
-    CompetencyQuestion("cq3", "In each skill area, how many skills do jobs require as essential, how many do courses "
-                              "teach, how many required skills are covered by at least one course, and how many "
-                              "skills do both sources know (merged)?",
-                       ROOT / "queries" / "cq3_area_coverage.rq", "area"),
+    CompetencyQuestion("cq3", "In each Coursera category, how many skills do jobs require as essential, how many "
+                              "skills do its courses teach, how many required skills are covered by at least one "
+                              "course, and how many taught skills are linked to an ESCO skill?",
+                       ROOT / "queries" / "cq3_area_coverage.rq", "category"),
 )

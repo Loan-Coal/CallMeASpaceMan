@@ -1,0 +1,103 @@
+# D7 - Target RDF, written BY HAND before the mappings, from real rows of both sources.
+# It is the test oracle: the RMLMapper output must contain every triple below
+# (checked automatically by scripts/checks.py).
+# Model of V1_Ouss (ESCO IRIs + ESCO ontology, Schema.org, SKOS) + multilingual labels and link rules of v1_Lohann.
+#
+# Coursera rows : courses.csv   course,fashion-design,en,Fashion as Design,...,The Museum of Modern Art,beginner,4.8,2813,PT20H
+#                 skills "Art History", "Art", ... ; category "Arts and Humanities"
+#                 skill "Scrum" (taught by the Google Project Management certificate)
+# ESCO rows     : skill "art history" (6c6f0d6e...), occupation "illustrator" (1b949bae...),
+#                 skill "ICT project management methodologies" (bec4359e..., alt label "Scrum"), group ISCED-F 02
+
+@prefix schema: <https://schema.org/> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix esco:   <http://data.europa.eu/esco/model#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------- Coursera side: our own IRIs (http://example.org/coursera/), Schema.org + SKOS ----------
+
+<http://example.org/coursera/course/course/fashion-design>
+    a schema:Course ;
+    schema:name "Fashion as Design"@en ;
+    schema:inLanguage "en" ;
+    schema:url <https://www.coursera.org/learn/fashion-design> ;
+    schema:learningResourceType "course" ;
+    schema:provider <http://example.org/coursera/provider/the-museum-of-modern-art> ;
+    schema:educationalLevel <http://example.org/coursera/level/beginner> ;
+    schema:timeRequired "PT20H"^^xsd:duration ;
+    schema:aggregateRating <http://example.org/coursera/course/course/fashion-design/rating> ;
+    schema:about <http://example.org/coursera/category/arts-and-humanities> ;
+    schema:teaches <http://example.org/coursera/skill/art-history> ,
+                   <http://example.org/coursera/skill/art> .
+
+<http://example.org/coursera/course/course/fashion-design/rating>
+    a schema:AggregateRating ;
+    schema:ratingValue "4.8"^^xsd:decimal ;
+    schema:reviewCount "2813"^^xsd:integer ;
+    schema:itemReviewed <http://example.org/coursera/course/course/fashion-design> .
+
+<http://example.org/coursera/provider/the-museum-of-modern-art>
+    a schema:Organization ;
+    schema:name "The Museum of Modern Art" .
+
+<http://example.org/coursera/level/beginner>
+    a skos:Concept ;
+    skos:prefLabel "beginner"@en ;
+    skos:inScheme <http://example.org/coursera/scheme/levels> .
+
+<http://example.org/coursera/category/arts-and-humanities>
+    a skos:Concept ;
+    skos:prefLabel "Arts and Humanities"@en ;
+    skos:inScheme <http://example.org/coursera/scheme/categories> .
+
+# A Coursera skill is OUR concept. It is linked to ESCO, never merged with it:
+# - closeMatch   : normalized label = PREF label of one ESCO skill (RML join J2)
+# - broadMatch   : normalized label = ALT label of one ESCO skill (RML join J2): the ESCO skill is broader
+# - relatedMatch : no exact label, fuzzy match on an ESCO skill GROUP (pre-processing, weak: ~9/20 correct)
+<http://example.org/coursera/skill/art-history>
+    a skos:Concept ;
+    skos:prefLabel "Art History"@en ;
+    skos:inScheme <http://example.org/coursera/scheme/skills> ;
+    skos:closeMatch <http://data.europa.eu/esco/skill/6c6f0d6e-1f31-4413-b2ee-dabe135b29a7> .
+
+<http://example.org/coursera/skill/art>
+    a skos:Concept ;
+    skos:prefLabel "Art"@en ;
+    skos:inScheme <http://example.org/coursera/scheme/skills> ;
+    skos:relatedMatch <http://data.europa.eu/esco/isced-f/02> .
+
+<http://example.org/coursera/skill/scrum>
+    a skos:Concept ;
+    skos:prefLabel "Scrum"@en ;
+    skos:broadMatch <http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9> .
+
+# ---------- ESCO side: official ESCO IRIs reused, ESCO ontology + SKOS, labels in en/fr/es/ar ----------
+
+<http://data.europa.eu/esco/skill/6c6f0d6e-1f31-4413-b2ee-dabe135b29a7>
+    a esco:Skill ;
+    skos:prefLabel "art history"@en , "histoire de l'art"@fr , "historia del arte"@es ;
+    skos:altLabel "history of art"@en , "arts history"@en ;
+    esco:skillType <http://data.europa.eu/esco/skill-type/knowledge> ;
+    skos:broader <http://data.europa.eu/esco/isced-f/0213> ,
+                 <http://data.europa.eu/esco/skill/2b22f3b1-5de4-43f9-b6d1-b20f65871268> .
+
+<http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9>
+    a esco:Skill ;
+    skos:prefLabel "ICT project management methodologies"@en ;
+    skos:altLabel "Scrum"@en .
+
+<http://data.europa.eu/esco/occupation/1b949bae-882f-40ff-9fe7-3c8ede5e38b5>
+    a esco:Occupation ;
+    skos:prefLabel "illustrator"@en ;
+    esco:relatedEssentialSkill <http://data.europa.eu/esco/skill/6c6f0d6e-1f31-4413-b2ee-dabe135b29a7> .
+
+# The crosswalk: ESCO's group (precise tree, untouched) -> Coursera's category (coarse)
+<http://data.europa.eu/esco/isced-f/02>
+    a skos:Concept ;
+    skos:prefLabel "arts and humanities"@en ;
+    skos:inScheme <http://data.europa.eu/esco/concept-scheme/skills-hierarchy> ;
+    skos:broadMatch <http://example.org/coursera/category/arts-and-humanities> .
+
+# The path that integrates the two sources (used by every competency question):
+#   course --schema:teaches--> Coursera skill --skos:closeMatch|skos:broadMatch--> ESCO skill
+#          --skos:broader*--> ESCO skill <--esco:relatedEssentialSkill-- occupation

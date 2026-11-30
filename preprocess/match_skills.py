@@ -1,14 +1,15 @@
 """Matching gate: measure how Coursera skills align with ESCO. REPORT ONLY: writes nothing.
 
 Result (23/11): exact match kept (21.4% of mentions, ~19/20 correct in a 20-pair sample);
-fuzzy match to ESCO skill groups rejected (~9/20 correct). These numbers go into the report.
+fuzzy match to ESCO skill groups ~9/20 correct: rejected as an identity/hierarchy link; since 30/11 kept
+as a WEAK link only (fuzzy_groups.py, ported from V1_Ouss). These numbers go into the report.
 The actual merge (pref label = same concept, alt label = narrower) is done by build_thesaurus.py.
 
 Usage:  .venv/Scripts/python preprocess/match_skills.py [--threshold 90]
 
 Tiers measured:
 - exact : normalized Coursera skill == normalized ESCO skill pref/alt label.
-- group : otherwise, rapidfuzz WRatio >= threshold against ESCO skill-group labels (rejected tier).
+- group : otherwise, rapidfuzz WRatio >= threshold against ESCO skill-group labels (weak tier).
 - none  : no match; the skill stays its own concept.
 Prints coverage and random sample pairs to check by hand.
 """
@@ -20,9 +21,8 @@ import json
 from pathlib import Path
 
 import pandas as pd
-from rapidfuzz import fuzz, process
 
-from textnorm import normalize
+from fuzzy_groups import THRESHOLD, best_group, group_choices
 
 ROOT = Path(__file__).resolve().parent.parent
 CLEAN = ROOT / "data" / "clean"
@@ -35,23 +35,22 @@ def load_esco() -> tuple[dict[str, list[str]], dict[str, str], dict[str, str]]:
     exact: dict[str, list[str]] = {}
     for row in esco["skillLabels"]:
         exact.setdefault(row["norm"], []).append(row["uri"])
-    group_by_norm = {normalize(g["label"]): g["uri"] for g in esco["groups"]}
+    group_by_norm = group_choices(esco["groups"])
     labels = {s["uri"]: s["label"] for s in esco["skills"]} | {g["uri"]: g["label"] for g in esco["groups"]}
     return exact, group_by_norm, labels
 
 
 def match_distinct(norms: pd.Series, exact: dict, groups: dict, threshold: int) -> pd.DataFrame:
     rows = []
-    group_choices = list(groups)
     for norm in norms.unique():
         uris = exact.get(norm, [])
-        hit = None if uris else process.extractOne(norm, group_choices, scorer=fuzz.WRatio, score_cutoff=threshold)
+        hit = None if uris else best_group(norm, groups, threshold)
         rows.append({
             "norm_skill": norm,
             "exact_uris": " ".join(uris),
-            "group_uri": groups[hit[0]] if hit else "",
-            "group_label": hit[0] if hit else "",
-            "group_score": round(hit[1]) if hit else "",
+            "group_uri": hit[0] if hit else "",
+            "group_label": hit[1] if hit else "",
+            "group_score": hit[2] if hit else "",
         })
     return pd.DataFrame(rows)
 
@@ -84,7 +83,7 @@ def report(cs: pd.DataFrame, labels: dict) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--threshold", type=int, default=90)
+    parser.add_argument("--threshold", type=int, default=THRESHOLD)
     args = parser.parse_args()
     exact, groups, labels = load_esco()
     cs = pd.read_csv(CLEAN / "course_skill_raw.csv", dtype=str, keep_default_na=False)

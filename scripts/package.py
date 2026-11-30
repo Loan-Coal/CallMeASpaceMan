@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "dist" / "CallMeASpaceMan.zip"
-FILES = ("README.md", "requirements.txt", "ontology/cmas.ttl", "model/example.ttl", "output/graph.ttl",
+FILES = ("README.md", "requirements.txt", "model/target-example.ttl", "output/graph.ttl",
          "report/report.pdf", "preprocess/area_crosswalk.csv", "nl2sparql/examples.md", "nl2sparql/schema.txt",
          "nl2sparql/results.csv")
 GLOBS = ("mappings/*.rml.ttl", "preprocess/*.py", "scripts/*.py", "nl2sparql/*.py", "nl2sparql/runs/*.json",
