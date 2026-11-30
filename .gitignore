@@ -18,3 +18,9 @@ __pycache__/
 
 # Dataset archives (too large for GitHub; download per data/raw/README.md)
 *.zip
+
+Docs/
+
+# NL->SPARQL caches (rebuilt from the graph)
+nl2sparql/label_index.json
+nl2sparql/.tmp_query.rq

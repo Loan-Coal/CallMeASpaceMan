@@ -1,0 +1,8 @@
+# What are the optional ESCO skills of a web developer?
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX esco: <http://data.europa.eu/esco/model#>
+SELECT ?skill WHERE {
+  ?job a esco:Occupation ; skos:prefLabel "web developer"@en ;
+       esco:relatedOptionalSkill/skos:prefLabel ?skill .
+}
+ORDER BY ?skill

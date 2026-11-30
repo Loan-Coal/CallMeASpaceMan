@@ -1,0 +1,8 @@
+# Which advanced-level courses does IBM offer?
+PREFIX schema: <https://schema.org/>
+SELECT ?title WHERE {
+  ?course a schema:Course ; schema:name ?title ;
+          schema:provider/schema:name "IBM" ;
+          schema:educationalLevel <http://example.org/coursera/level/advanced> .
+}
+ORDER BY ?title

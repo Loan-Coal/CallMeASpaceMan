@@ -9,15 +9,24 @@ Difficulties addressed (each one is a report line):
    (RML cannot split a cell without FnO).
 4. Duration in hours as a float           -> ISO 8601 duration "PT20H" (Schema.org timeRequired expects a Duration).
 5. Level "Beginner level"                 -> code "beginner" (used in the level IRI).
-6. Course URL -> (kind, name) = ("learn", "fashion-design"): the stable key of the course IRI.
+6. Rating "0.0" with 0 reviews (1,068 courses) means "not rated yet", not "rated 0/5" -> missing.
+   Rated courses go to rating.csv: RML cannot filter rows, and an AggregateRating node must not
+   exist for a course that has no rating.
+7. Several categories per course ("A|B") -> course_category.csv, one row per (course, category),
+   so each category becomes a concept IRI (a category is a code, not free text).
+8. Skill IRI key: the slug alone is not unique ("C++" and "C#" both give "c"; Chinese labels give "")
+   -> skill_id = slug, plus a short hash of the normalized label when the slug is empty or shared.
+   skill.csv lists each distinct skill once (the RML join J2 then runs on 7k rows, not 18k).
+9. Course URL -> (kind, name) = ("learn", "fashion-design"): the stable key of the course IRI.
    The dataset mixes 4 kinds (learn / specializations / projects / professional certificates) and the same
    name can exist under two kinds, so the name alone is NOT unique: the IRI uses {kind}/{name}.
    (Two separate columns: RML templates percent-encode a "/" inside a value.)
-Outputs: data/clean/courses.csv, data/clean/course_skill.csv
+Outputs: data/clean/courses.csv, rating.csv, course_category.csv, skill.csv, course_skill.csv
 """
 
 from __future__ import annotations
 
+import hashlib
 import zipfile
 from pathlib import Path
 
@@ -64,9 +73,15 @@ def iso_duration(hours: str) -> str:
     return f"PT{value:g}H" if value > 0 else ""
 
 
+def unrated(df: pd.DataFrame) -> pd.DataFrame:
+    """Rating 0.0 always comes with 0 reviews: it is a missing rating, not a bad one."""
+    mask = df["reviews"].isin(["0", ""])
+    return df.assign(rating=df["rating"].mask(mask, ""), reviews=df["reviews"].mask(mask, ""))
+
+
 def enrich(df: pd.DataFrame) -> pd.DataFrame:
     parts = df["url"].str.extract(URL_PATTERN)
-    return df.assign(
+    return unrated(df).assign(
         kind=parts["kind"].map(KIND_CODES),
         name=parts["name"],
         level=df["level_raw"].str.lower().str.removesuffix(" level"),
@@ -85,6 +100,24 @@ def explode_skills(df: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows).drop_duplicates(["kind", "name", "norm_skill"])
 
 
+def skill_ids(cs: pd.DataFrame) -> pd.DataFrame:
+    """One row per distinct normalized skill, with a unique IRI key and its most frequent spelling."""
+    skills = (cs.groupby("norm_skill")
+                .agg(label=("raw_skill", lambda r: r.value_counts().index[0]), slug=("skill_slug", "first"))
+                .reset_index())
+    shared = skills["slug"].eq("") | skills["slug"].duplicated(keep=False)
+    digest = skills["norm_skill"].map(lambda n: hashlib.sha1(n.encode("utf-8")).hexdigest()[:8])
+    skills["skill_id"] = skills["slug"].where(~shared, skills["slug"].replace("", "skill") + "-" + digest)
+    assert skills["skill_id"].is_unique
+    return skills[["skill_id", "label", "norm_skill"]]
+
+
+def explode_categories(df: pd.DataFrame) -> pd.DataFrame:
+    rows = [{"kind": k, "name": n, "category": c, "category_slug": slugify(c)}
+            for k, n, cell in zip(df["kind"], df["name"], df["category"]) for c in cell.split("|") if c]
+    return pd.DataFrame(rows)
+
+
 def check(df: pd.DataFrame) -> None:
     """Fail fast if an assumption about the data is wrong."""
     unknown = df[df["kind"].isna() | df["name"].isna()]
@@ -98,16 +131,25 @@ def main() -> None:
     raw = load()
     courses = enrich(dedupe(raw))
     check(courses)
-    skills = explode_skills(courses)
+    mentions = explode_skills(courses)
+    skills = skill_ids(mentions)
+    course_skill = mentions.merge(skills[["norm_skill", "skill_id"]], on="norm_skill")[["kind", "name", "skill_id"]]
+    categories = explode_categories(courses)
     CLEAN.mkdir(parents=True, exist_ok=True)
-    keep = ["kind", "name", "title", "url", "provider", "provider_slug", "level", "rating", "reviews", "duration", "category"]
+    keep = ["kind", "name", "title", "url", "provider", "provider_slug", "level", "duration"]
     courses[keep].to_csv(CLEAN / "courses.csv", index=False)
-    skills.to_csv(CLEAN / "course_skill.csv", index=False)
+    courses.loc[courses["rating"] != "", ["kind", "name", "rating", "reviews"]].to_csv(CLEAN / "rating.csv", index=False)
+    course_skill.to_csv(CLEAN / "course_skill.csv", index=False)
+    skills.to_csv(CLEAN / "skill.csv", index=False)
+    categories.to_csv(CLEAN / "course_category.csv", index=False)
     print(f"raw rows {len(raw):,} -> courses {len(courses):,}")
     print(f"courses without skills: {(courses['skills'] == '').sum():,}")
     print(f"kinds: {courses['kind'].value_counts().to_dict()}")
     print(f"levels: {courses['level'].replace('', '(missing)').value_counts().to_dict()}")
-    print(f"course-skill rows: {len(skills):,}, distinct norm skills: {skills['norm_skill'].nunique():,}")
+    print(f"unrated courses (rating 0.0, 0 reviews): {(courses['rating'] == '').sum():,}")
+    print(f"course-skill rows: {len(course_skill):,}, distinct skills: {len(skills):,} "
+          f"(ids with a hash suffix: {skills['skill_id'].str.contains('-[0-9a-f]{8}$').sum()})")
+    print(f"course-category rows: {len(categories):,}, categories: {categories['category'].nunique()}")
 
 
 if __name__ == "__main__":

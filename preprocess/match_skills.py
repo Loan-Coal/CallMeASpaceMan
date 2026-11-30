@@ -9,7 +9,8 @@ Matching policy ("precision grows with specificity"):
 - group   : otherwise, fuzzy match (rapidfuzz WRatio >= threshold) against ESCO *skill-group* labels
             -> a weak "same area" link. A wrong guess on a broad group costs little.
 - none    : kept as our own skill concept.
-Writes data/clean/course_skill.csv back with: exact_uris, group_uri, group_label, group_score.
+Writes data/clean/skill.csv back (one row per distinct Coursera skill) with: exact_uris, group_uri,
+group_label, group_score. The RML mapping uses group_uri (skos:broadMatch); exact_uris is only the oracle.
 Prints coverage + random sample pairs to check by hand.
 """
 
@@ -60,9 +61,9 @@ def match_type(row: pd.Series) -> str:
     return "exact" if row["exact_uris"] else "group" if row["group_uri"] else "none"
 
 
-def report(cs: pd.DataFrame, labels: dict) -> None:
-    cs = cs.assign(match=cs.apply(match_type, axis=1))
-    distinct = cs.drop_duplicates("norm_skill")
+def report(skills: pd.DataFrame, course_skill: pd.DataFrame, labels: dict) -> None:
+    distinct = skills.assign(match=skills.apply(match_type, axis=1))
+    cs = course_skill.merge(distinct, on="skill_id")
     print("\n=== coverage")
     for name, frame in (("course-skill mentions", cs), ("distinct skills", distinct)):
         shares = frame["match"].value_counts(normalize=True).mul(100).round(1).to_dict()
@@ -72,8 +73,9 @@ def report(cs: pd.DataFrame, labels: dict) -> None:
     print(f"courses with >=1 exact ESCO skill: {len(exact_courses):,}; with >=1 exact-or-group: {len(linked):,}")
     ambiguous = distinct[distinct["exact_uris"].str.contains(" ")]
     print(f"distinct skills matching >1 ESCO skill (ambiguous): {len(ambiguous):,}")
-    print(f"J2 oracle — expected exact links (course, ESCO skill): {cs['exact_uris'].str.split().str.len().fillna(0).sum():,.0f}")
-    print("\ntop 15 unmatched:", cs[cs["match"] == "none"]["raw_skill"].value_counts().head(15).to_dict())
+    print(f"J2 oracle: expected (Coursera skill, ESCO skill) links: {distinct['exact_uris'].str.split().str.len().sum():,}"
+          f"; (course, ESCO skill) links: {cs['exact_uris'].str.split().str.len().sum():,}")
+    print("\ntop 15 unmatched:", cs[cs["match"] == "none"]["label"].value_counts().head(15).to_dict())
     for kind in ("exact", "group"):
         sample = distinct[distinct["match"] == kind].sample(min(SAMPLE, (distinct["match"] == kind).sum()), random_state=SEED)
         print(f"\n=== {len(sample)} random {kind} pairs  (coursera  ->  ESCO)")
@@ -87,13 +89,12 @@ def main() -> None:
     parser.add_argument("--threshold", type=int, default=90)
     args = parser.parse_args()
     exact, groups, labels = load_esco()
-    cs = pd.read_csv(CLEAN / "course_skill.csv", dtype=str, keep_default_na=False)
-    cs = cs[["kind", "name", "raw_skill", "norm_skill", "skill_slug"]]
-    matched = match_distinct(cs["norm_skill"], exact, groups, args.threshold)
-    cs = cs.merge(matched, on="norm_skill", how="left")
-    cs.to_csv(CLEAN / "course_skill.csv", index=False)
+    skills = pd.read_csv(CLEAN / "skill.csv", dtype=str, keep_default_na=False)[["skill_id", "label", "norm_skill"]]
+    course_skill = pd.read_csv(CLEAN / "course_skill.csv", dtype=str, keep_default_na=False)
+    skills = skills.merge(match_distinct(skills["norm_skill"], exact, groups, args.threshold), on="norm_skill", how="left")
+    skills.to_csv(CLEAN / "skill.csv", index=False)
     print(f"fuzzy threshold: {args.threshold}")
-    report(cs, labels)
+    report(skills, course_skill, labels)
 
 
 if __name__ == "__main__":

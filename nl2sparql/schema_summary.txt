@@ -1,0 +1,48 @@
+Prefixes: schema=<https://schema.org/> skos=<http://www.w3.org/2004/02/skos/core#> esco=<http://data.europa.eu/esco/model#> xsd=<http://www.w3.org/2001/XMLSchema#>
+IRI patterns: courses http://example.org/coursera/course/{kind}/{name}; levels http://example.org/coursera/level/{beginner|intermediate|advanced}; ESCO resources keep official IRIs http://data.europa.eu/esco/...
+Class -> property (number of triples) e.g. example value:
+
+http://data.europa.eu/esco/model#Occupation
+  http://data.europa.eu/esco/model#relatedEssentialSkill (67600) e.g. http://data.europa.eu/esco/skill/05bc7677-5a64-4e0c-ade3-0140348d4125
+  http://data.europa.eu/esco/model#relatedOptionalSkill (58451) e.g. http://data.europa.eu/esco/skill/a2dfc063-7b24-4258-a778-d395c41d4966
+  http://www.w3.org/2004/02/skos/core#altLabel (30387) e.g. director of technical arts
+  http://www.w3.org/2004/02/skos/core#prefLabel (3039) e.g. technical director
+
+http://data.europa.eu/esco/model#Skill
+  http://www.w3.org/2004/02/skos/core#altLabel (86454) e.g. arrange rehearsals
+  http://www.w3.org/2004/02/skos/core#broader (20183) e.g. http://data.europa.eu/esco/skill/cfd5ab8f-ef8a-4877-8243-ddf17ac74604
+  http://www.w3.org/2004/02/skos/core#prefLabel (13939) e.g. organise rehearsals
+  http://data.europa.eu/esco/model#skillType (13934) e.g. http://data.europa.eu/esco/skill-type/skill
+
+http://www.w3.org/2004/02/skos/core#Concept
+  http://www.w3.org/2004/02/skos/core#inScheme (7924) e.g. http://data.europa.eu/esco/concept-scheme/skills-hierarchy
+  http://www.w3.org/2004/02/skos/core#prefLabel (7924) e.g. generic programmes and qualifications
+  http://www.w3.org/2004/02/skos/core#broader (636) e.g. http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22
+  http://www.w3.org/2004/02/skos/core#closeMatch (510) e.g. http://data.europa.eu/esco/skill/97965983-0da4-4902-9daf-d5cd2693ef73
+  http://www.w3.org/2004/02/skos/core#broadMatch (442) e.g. http://data.europa.eu/esco/skill/c46fcb45-5c14-4ffa-abed-5a43f104bb22
+
+https://schema.org/AggregateRating
+  https://schema.org/itemReviewed (5025) e.g. http://example.org/coursera/course/course/-network-security
+  https://schema.org/ratingValue (5025) e.g. 4.8
+  https://schema.org/reviewCount (5025) e.g. 96
+
+https://schema.org/Course
+  https://schema.org/teaches (18362) e.g. http://example.org/coursera/skill/cyberattacks
+  https://schema.org/about (8370) e.g. http://example.org/coursera/category/information-technology
+  https://schema.org/learningResourceType (6093) e.g. course
+  https://schema.org/name (6093) e.g. Network Security
+  https://schema.org/provider (6093) e.g. http://example.org/coursera/provider/isc2
+  https://schema.org/timeRequired (6093) e.g. PT8H
+  https://schema.org/url (6093) e.g. https://www.coursera.org/learn/-network-security
+  https://schema.org/educationalLevel (5237) e.g. http://example.org/coursera/level/beginner
+  https://schema.org/aggregateRating (5025) e.g. http://example.org/coursera/course/course/-network-security/rating
+
+https://schema.org/Organization
+  https://schema.org/name (393) e.g. Advancing Women in Tech
+
+Hand-written notes on the model (the 4 lines below are not extracted):
+  course schema:teaches ?courseraSkill . ?courseraSkill skos:closeMatch ?escoSkill (same label as an ESCO skill) or skos:broadMatch ?escoGroup (fuzzy match on an ESCO skill group).
+  ?occupation esco:relatedEssentialSkill|esco:relatedOptionalSkill ?escoSkill .
+  ESCO skills and groups form a hierarchy with skos:broader (several parents possible); the 4 roots have no skos:broader and are in skos:inScheme <http://data.europa.eu/esco/concept-scheme/skills-hierarchy>.
+  ESCO labels are tagged @en; Coursera names and labels have no language tag.
+  course schema:aggregateRating/schema:ratingValue (xsd:decimal); unrated courses have no rating.

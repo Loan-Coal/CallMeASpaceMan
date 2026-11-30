@@ -87,41 +87,50 @@ Earlier ideas (not decided):
 
 Questions to think about: Which topic actually interests me? Which one has a clean join key? Which one gives interesting modeling work (code lists, hierarchies, links)?
 
-### D2. Concrete sources and access method — `OPEN`
+### D2. Concrete sources and access method — `DECIDED` (29/11)
+Coursera Kaggle `CourseraDataset-Clean.csv` (8,370 rows) + ESCO v1.2.1 classification JSON-LD (656 MB), both local dumps, full data (no subset). Details: report/report-notes.md §1.
 Exact datasets, URLs, formats, licenses, size. Dump or API? Do I subset the data, and how?
 To check: do they really exist and download? Are they independent? How many rows? What encoding and delimiter?
 
-### D3. Join strategy — `OPEN`
+### D3. Join strategy — `DECIDED` (29/11)
+Method B: RML join J2 on the normalized skill label (`skill.csv` norm_skill = ESCO `skillLabels` norm) -> `skos:closeMatch`. Method A (same template) for all links inside Coursera. Cost measured: J2 = 10 min vs 9 s without it.
 - Join key: an identifier, a name (fuzzy), coordinates?
 - Mechanism: (a) both mappings generate the **same IRI** for the shared entity, so the graphs merge "by construction"; or (b) an explicit RML join (`rr:parentTriplesMap` + `rr:joinCondition`); or (c) linking after the fact (`owl:sameAs`).
 - To learn: the trade-offs (performance, robustness, what happens when keys don't match).
 
-### D4. Pre-processing — `OPEN`
+### D4. Pre-processing — `DECIDED` (29/11)
+All cleaning in Python before RML (no FnO): see the docstrings of preprocess/*.py and report-notes §2. Added 29/11: unrated courses, unique skill ids, categories and distinct skills as separate CSVs.
 What cleaning does each source need, and why? Tool (Python/pandas?). What belongs in pre-processing and what belongs in the mapping (FnO functions)?
 To learn: where transformation logic *should* live (slides 26–28: SQL query vs. coined URIs + `owl:sameAs` vs. FnO vs. pre-processing).
 
-### D5. Vocabularies / ontologies — `OPEN`
+### D5. Vocabularies / ontologies — `DECIDED` (29/11)
+Schema.org (courses), ESCO ontology (occupations, skills), SKOS (code lists, hierarchy, closeMatch/broadMatch). No invented term.
 Which existing vocabularies (Schema.org, the INSEE geo ontology, SKOS, Wikidata/DBpedia, LOV, ...)? When is it justified to invent a term?
 To learn: how to read an ontology's documentation (domain, range, the "concept in scheme" style of range seen with NORIA-O).
 
-### D6. IRI naming strategy — `OPEN`
+### D6. IRI naming strategy — `DECIDED` (29/11)
+ESCO: official IRIs reused. Ours: `http://example.org/coursera/{course|provider|level|category|skill}/{key}`.
 Base namespace, pattern per entity type, separating instances from vocabulary, stability and uniqueness of keys.
 To learn: what makes a good IRI, and why "make URIs rather than literals".
 
-### D7. Target RDF example — `OPEN`
+### D7. Target RDF example — `DECIDED` (29/11)
+model/target-example.ttl (41 triples, real rows); mappings/check_output.py checks they are all produced.
 Hand-written Turtle for 1–2 records of each source, written **before** the mapping. It doubles as the test oracle for the mapping output.
 
-### D8. RML mapping design — `OPEN`
+### D8. RML mapping design — `DECIDED` (29/11)
+mappings/coursera.rml.ttl (9 triples maps) + mappings/esco.rml.ttl (4 triples maps), legacy rml:/ql: namespaces as in the course.
 Triples maps per entity, logical sources, iterators (JSONPath/XPath), templates vs. references vs. constants, datatypes, language tags, joins.
 Decide: legacy RML namespaces (`rml: <http://semweb.mmlab.be/ns/rml#>`, `ql:`, as in the slides) vs. RML2. Default: legacy, consistent with the course.
 
 ### D9. Triple store — `DECIDED`: Corese
 GUI for screenshots, plus corese-server for the HTTP SPARQL endpoint that Mission 3 needs. Built by the teacher's own lab (Wimmics).
 
-### D10. Competency questions + SPARQL — `OPEN`
+### D10. Competency questions + SPARQL — `DECIDED` (29/11)
+queries/cq1..cq3 (job -> courses; beginner courses -> jobs; coverage of the skills hierarchy), results/ from Corese, cross-checked by queries/verify_results.py.
 Three questions that each need **both** sources and cover **different parts** of the graph (e.g. an aggregation across the join, a filter on a concept/IRI property, a traversal of a hierarchy or link). Each needs a gold SPARQL query and its expected results.
 
-### D11. NL→SPARQL method — `OPEN`
+### D11. NL→SPARQL method — `DECIDED` (29/11)
+nl2sparql/nl2sparql.py: 5 cumulative variants v0..v4 (zero-shot, +schema, +entity linking, +few-shot, +self-repair), scored against the gold queries.
 Which LLM? What does the prompt contain (schema extracted from the graph? few-shot examples? entity linking? an execute-and-repair loop)? How are results evaluated (comparison against the gold queries)?
 Idea: build it incrementally (zero-shot → +schema → +examples → +entity linking → +self-repair) and compare the steps. That gives a "method" story for the report.
 
@@ -163,6 +172,8 @@ Check each off once I can explain it without notes.
 - **16/11 — Skill matching (to validate at the step-2 checkpoint):** exact match (after normalization) at the specific-skill level, fuzzy only at the skill-group level. Rationale: the precision you need grows with how specific the skill is. Unmatched Coursera skills are kept as our own SKOS concepts.
 - **16/11 — Who writes what:** Claude drafts the RML mappings and gold SPARQL with every part explained; I rework them and own them. Before running each mapping, I predict the output of 2–3 of its parts (test practice). I write the hand-written Turtle, the CQ wording and the report.
 - **16/11 — Deadline:** 30/11 (same day as the written test).
+
+- **29/11 — Pipeline completed end to end** (mappings, RDF, CQs, NL→SPARQL code). Skill links use `skos:closeMatch` (not `exactMatch`: transitive, wrong with 31 ambiguous labels). Still to do by me: run nl2sparql with an API key, Corese GUI screenshots, write the report from report/report-notes.md.
 
 ## 6. Open questions for the teacher
 

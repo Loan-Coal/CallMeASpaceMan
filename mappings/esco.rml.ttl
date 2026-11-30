@@ -1,0 +1,72 @@
+# RML mapping, source 2: ESCO v1.2.1 (JSON produced by preprocess/extract_esco.py)
+# ESCO resources keep their official IRIs (field "uri"): we reuse them instead of minting ours,
+# so our graph links to the real ESCO and stays compatible with it.
+# Vocabularies: the ESCO ontology (esco:) for the classes and the occupation-skill relation,
+# SKOS for labels and the hierarchy (what ESCO itself uses).
+
+@prefix rr:     <http://www.w3.org/ns/r2rml#> .
+@prefix rml:    <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:     <http://semweb.mmlab.be/ns/ql#> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix esco:   <http://data.europa.eu/esco/model#> .
+@base           <http://example.org/esco/mapping/> .
+
+# ---------------------------------------------------------------- $.occupations[*]
+<#Occupation> a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source "data/clean/esco_en.json" ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$.occupations[*]"
+  ] ;
+  rr:subjectMap [ rml:reference "uri" ; rr:class esco:Occupation ] ;     # reference in a subject map -> IRI
+  rr:predicateObjectMap [ rr:predicate skos:prefLabel ;
+    rr:objectMap [ rml:reference "label" ; rr:language "en" ] ] ;
+  rr:predicateObjectMap [ rr:predicate skos:altLabel ;                   # one triple per array element
+    rr:objectMap [ rml:reference "altLabels[*]" ; rr:language "en" ] ] ;
+  rr:predicateObjectMap [ rr:predicate esco:relatedEssentialSkill ;
+    rr:objectMap [ rml:reference "essential[*]" ; rr:termType rr:IRI ] ] ;
+  rr:predicateObjectMap [ rr:predicate esco:relatedOptionalSkill ;
+    rr:objectMap [ rml:reference "optional[*]" ; rr:termType rr:IRI ] ] .
+
+# ---------------------------------------------------------------- $.skills[*]
+<#EscoSkill> a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source "data/clean/esco_en.json" ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$.skills[*]"
+  ] ;
+  rr:subjectMap [ rml:reference "uri" ; rr:class esco:Skill ] ;
+  rr:predicateObjectMap [ rr:predicate skos:prefLabel ;
+    rr:objectMap [ rml:reference "label" ; rr:language "en" ] ] ;
+  rr:predicateObjectMap [ rr:predicate skos:altLabel ;
+    rr:objectMap [ rml:reference "altLabels[*]" ; rr:language "en" ] ] ;
+  rr:predicateObjectMap [ rr:predicate esco:skillType ;                  # "skill" | "knowledge" -> ESCO code IRI
+    rr:objectMap [ rr:template "http://data.europa.eu/esco/skill-type/{skillType}" ] ] ;
+  rr:predicateObjectMap [ rr:predicate skos:broader ;                    # 1 to 9 parents
+    rr:objectMap [ rml:reference "broader[*]" ; rr:termType rr:IRI ] ] .
+
+# ---------------------------------------------------------------- $.groups[*] (420 ESCO groups + 220 ISCED-F fields)
+<#SkillGroup> a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source "data/clean/esco_en.json" ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$.groups[*]"
+  ] ;
+  rr:subjectMap [ rml:reference "uri" ; rr:class skos:Concept ] ;
+  rr:predicateObjectMap [ rr:predicate skos:prefLabel ;
+    rr:objectMap [ rml:reference "label" ; rr:language "en" ] ] ;
+  rr:predicateObjectMap [ rr:predicate skos:inScheme ;
+    rr:object <http://data.europa.eu/esco/concept-scheme/skills-hierarchy> ] ;
+  rr:predicateObjectMap [ rr:predicate skos:broader ;
+    rr:objectMap [ rml:reference "broader[*]" ; rr:termType rr:IRI ] ] .
+
+# ---------------------------------------------------------------- $.skillLabels[*]  (join parent only)
+# One element = (ESCO skill IRI, one normalized pref/alt label). It produces no triple by itself:
+# it is the PARENT side of the join J2 in coursera.rml.ttl, which only needs its subject (the skill IRI).
+<#SkillLabel> a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source "data/clean/esco_en.json" ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$.skillLabels[*]"
+  ] ;
+  rr:subjectMap [ rml:reference "uri" ] .

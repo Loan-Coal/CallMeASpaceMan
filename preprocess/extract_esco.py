@@ -10,6 +10,8 @@ our own model from it. Each fix below addresses a concrete difficulty of the raw
 4. a field is a string OR a list    -> always a list, so one JSONPath (`field[*]`) works everywhere.
 5. `type` arrays in random order    -> test membership, never position.
 6. 318 obsolete skills              -> keep `status == released` only; drop links pointing to removed skills.
+7. 5 DigComp skills have no skillType -> null, the honest JSON for "missing" (RMLMapper skips null and "",
+   but an engine that does not skip "" would build the broken IRI .../skill-type/).
 Output: data/clean/esco_en.json
 """
 
@@ -96,7 +98,8 @@ def build(graph: list[dict]) -> dict[str, list[dict]]:
             "uri": n["uri"],
             "label": labels(n, "preferredLabel")[0],
             "altLabels": labels(n, "alternativeLabel"),
-            "skillType": n.get("skillType", "").rsplit("/", 1)[-1],
+            # null (not "") when missing, see point 7
+            "skillType": n["skillType"].rsplit("/", 1)[-1] if n.get("skillType") else None,
             "broader": keep(n.get("broader"), hierarchy_uris),
         }
         for n in by_kind["skill"]

@@ -246809,7 +246809,7 @@
     "information and communication technologies safety",
     "information and communication technology safety"
    ],
-   "skillType": "",
+   "skillType": null,
    "broader": [
     "http://data.europa.eu/esco/skill/185c56ee-098f-46a1-af87-56337085da6f"
    ]
@@ -266324,7 +266324,7 @@
     "electronic communication",
     "paperless communication"
    ],
-   "skillType": "",
+   "skillType": null,
    "broader": [
     "http://data.europa.eu/esco/skill/98fb499f-9155-412d-a8a0-95ba97126fec"
    ]
@@ -276828,7 +276828,7 @@
     "paperless data processing",
     "processing of data digitally"
    ],
-   "skillType": "",
+   "skillType": null,
    "broader": [
     "http://data.europa.eu/esco/skill/4d6a48ae-352e-4823-bc3a-3f3e9e2cae86"
    ]
@@ -302188,7 +302188,7 @@
     "problem-solving with information and communication technologies tools and hardware",
     "resolving issues with ICT tools and hardware"
    ],
-   "skillType": "",
+   "skillType": null,
    "broader": [
     "http://data.europa.eu/esco/skill/98fb499f-9155-412d-a8a0-95ba97126fec"
    ]
@@ -408426,7 +408426,7 @@
     "content-creation with ICT program",
     "content-creation with ICT softwares"
    ],
-   "skillType": "",
+   "skillType": null,
    "broader": [
     "http://data.europa.eu/esco/skill/98fb499f-9155-412d-a8a0-95ba97126fec"
    ]

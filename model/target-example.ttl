@@ -1,0 +1,82 @@
+# D7 - Target RDF, written BY HAND before the mappings, from real rows of both sources.
+# It is the test oracle: the RMLMapper output must contain every triple below
+# (checked automatically by mappings/check_output.py).
+#
+# Coursera rows : courses.csv   course,fashion-design,Fashion as Design,...,The Museum of Modern Art,beginner,PT20H
+#                 rating.csv    course,fashion-design,4.8,2813
+#                 skills "Art History", "Art", ... ; category "Arts and Humanities"
+# ESCO rows     : skill "art history" (6c6f0d6e...), occupation "illustrator" (1b949bae...)
+
+@prefix schema: <https://schema.org/> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix esco:   <http://data.europa.eu/esco/model#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------- Coursera side: our own IRIs (http://example.org/coursera/), Schema.org + SKOS ----------
+
+<http://example.org/coursera/course/course/fashion-design>
+    a schema:Course ;
+    schema:name "Fashion as Design" ;
+    schema:url <https://www.coursera.org/learn/fashion-design> ;
+    schema:learningResourceType "course" ;
+    schema:provider <http://example.org/coursera/provider/the-museum-of-modern-art> ;
+    schema:educationalLevel <http://example.org/coursera/level/beginner> ;
+    schema:timeRequired "PT20H"^^xsd:duration ;
+    schema:aggregateRating <http://example.org/coursera/course/course/fashion-design/rating> ;
+    schema:about <http://example.org/coursera/category/arts-and-humanities> ;
+    schema:teaches <http://example.org/coursera/skill/art-history> ,
+                   <http://example.org/coursera/skill/art> .
+
+<http://example.org/coursera/course/course/fashion-design/rating>
+    a schema:AggregateRating ;
+    schema:ratingValue "4.8"^^xsd:decimal ;
+    schema:reviewCount "2813"^^xsd:integer ;
+    schema:itemReviewed <http://example.org/coursera/course/course/fashion-design> .
+
+<http://example.org/coursera/provider/the-museum-of-modern-art>
+    a schema:Organization ;
+    schema:name "The Museum of Modern Art" .
+
+<http://example.org/coursera/level/beginner>
+    a skos:Concept ;
+    skos:prefLabel "beginner"@en ;
+    skos:inScheme <http://example.org/coursera/scheme/levels> .
+
+<http://example.org/coursera/category/arts-and-humanities>
+    a skos:Concept ;
+    skos:prefLabel "Arts and Humanities"@en ;
+    skos:inScheme <http://example.org/coursera/scheme/categories> .
+
+# A Coursera skill is OUR concept. It is linked to ESCO, never merged with it:
+# - closeMatch : normalized label equal to an ESCO skill label (RML join J2)
+# - broadMatch : no exact label, but a fuzzy match on an ESCO skill GROUP (pre-processing)
+<http://example.org/coursera/skill/art-history>
+    a skos:Concept ;
+    skos:prefLabel "Art History" ;
+    skos:inScheme <http://example.org/coursera/scheme/skills> ;
+    skos:closeMatch <http://data.europa.eu/esco/skill/6c6f0d6e-1f31-4413-b2ee-dabe135b29a7> .
+
+<http://example.org/coursera/skill/art>
+    a skos:Concept ;
+    skos:prefLabel "Art" ;
+    skos:inScheme <http://example.org/coursera/scheme/skills> ;
+    skos:broadMatch <http://data.europa.eu/esco/isced-f/02> .
+
+# ---------- ESCO side: official ESCO IRIs reused, ESCO ontology + SKOS ----------
+
+<http://data.europa.eu/esco/skill/6c6f0d6e-1f31-4413-b2ee-dabe135b29a7>
+    a esco:Skill ;
+    skos:prefLabel "art history"@en ;
+    skos:altLabel "history of art"@en , "arts history"@en ;
+    esco:skillType <http://data.europa.eu/esco/skill-type/knowledge> ;
+    skos:broader <http://data.europa.eu/esco/isced-f/0213> ,
+                 <http://data.europa.eu/esco/skill/2b22f3b1-5de4-43f9-b6d1-b20f65871268> .
+
+<http://data.europa.eu/esco/occupation/1b949bae-882f-40ff-9fe7-3c8ede5e38b5>
+    a esco:Occupation ;
+    skos:prefLabel "illustrator"@en ;
+    esco:relatedEssentialSkill <http://data.europa.eu/esco/skill/6c6f0d6e-1f31-4413-b2ee-dabe135b29a7> .
+
+# The path that integrates the two sources (used by every competency question):
+#   course --schema:teaches--> Coursera skill --skos:closeMatch--> ESCO skill
+#          <--esco:relatedEssentialSkill-- occupation

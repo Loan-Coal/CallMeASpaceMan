@@ -1,0 +1,126 @@
+# RML mapping, source 1: Coursera (CSV files produced by preprocess/clean_coursera.py + match_skills.py)
+# Run from the project root (sources are relative paths):
+#   java -jar tools/rmlmapper-8.1.0-r380-all.jar -m mappings/coursera.rml.ttl mappings/esco.rml.ttl -o output/coursera-esco.ttl -s turtle
+#
+# IRI strategy (our resources only; ESCO resources keep their official IRIs):
+#   http://example.org/coursera/course/{kind}/{name}          kind+name from the course URL (name alone is not unique)
+#   http://example.org/coursera/course/{kind}/{name}/rating   the AggregateRating of that course
+#   http://example.org/coursera/provider/{provider_slug}
+#   http://example.org/coursera/level/{level}                 beginner | intermediate | advanced
+#   http://example.org/coursera/category/{category_slug}
+#   http://example.org/coursera/skill/{skill_id}
+#
+# Links between maps:
+#   method A (same template on both sides): Course -> Provider, Level, Category, Skill, Rating
+#   method B (RML join, J2)               : Coursera skill -> ESCO skill, on the normalized label
+
+@prefix rr:     <http://www.w3.org/ns/r2rml#> .
+@prefix rml:    <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:     <http://semweb.mmlab.be/ns/ql#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@base           <http://example.org/coursera/mapping/> .
+
+# ---------------------------------------------------------------- courses.csv (1 row = 1 course)
+<#Course> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "data/clean/courses.csv" ; rml:referenceFormulation ql:CSV ] ;
+  rr:subjectMap [
+    rr:template "http://example.org/coursera/course/{kind}/{name}" ;
+    rr:class schema:Course
+  ] ;
+  rr:predicateObjectMap [ rr:predicate schema:name ; rr:objectMap [ rml:reference "title" ] ] ;
+  rr:predicateObjectMap [ rr:predicate schema:url ;
+    rr:objectMap [ rml:reference "url" ; rr:termType rr:IRI ] ] ;
+  rr:predicateObjectMap [ rr:predicate schema:learningResourceType ; rr:objectMap [ rml:reference "kind" ] ] ;
+  rr:predicateObjectMap [ rr:predicate schema:provider ;
+    rr:objectMap [ rr:template "http://example.org/coursera/provider/{provider_slug}" ] ] ;
+  rr:predicateObjectMap [ rr:predicate schema:educationalLevel ;          # empty level -> no triple
+    rr:objectMap [ rr:template "http://example.org/coursera/level/{level}" ] ] ;
+  rr:predicateObjectMap [ rr:predicate schema:timeRequired ;
+    rr:objectMap [ rml:reference "duration" ; rr:datatype xsd:duration ] ] .
+
+<#Provider> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "data/clean/courses.csv" ; rml:referenceFormulation ql:CSV ] ;
+  rr:subjectMap [
+    rr:template "http://example.org/coursera/provider/{provider_slug}" ;
+    rr:class schema:Organization
+  ] ;
+  rr:predicateObjectMap [ rr:predicate schema:name ; rr:objectMap [ rml:reference "provider" ] ] .
+
+<#Level> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "data/clean/courses.csv" ; rml:referenceFormulation ql:CSV ] ;
+  rr:subjectMap [
+    rr:template "http://example.org/coursera/level/{level}" ;
+    rr:class skos:Concept
+  ] ;
+  rr:predicateObjectMap [ rr:predicate skos:prefLabel ;
+    rr:objectMap [ rml:reference "level" ; rr:language "en" ] ] ;
+  rr:predicateObjectMap [ rr:predicate skos:inScheme ;
+    rr:object <http://example.org/coursera/scheme/levels> ] .
+
+# ---------------------------------------------------------------- rating.csv (rated courses only)
+<#Rating> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "data/clean/rating.csv" ; rml:referenceFormulation ql:CSV ] ;
+  rr:subjectMap [
+    rr:template "http://example.org/coursera/course/{kind}/{name}/rating" ;
+    rr:class schema:AggregateRating
+  ] ;
+  rr:predicateObjectMap [ rr:predicate schema:ratingValue ;
+    rr:objectMap [ rml:reference "rating" ; rr:datatype xsd:decimal ] ] ;
+  rr:predicateObjectMap [ rr:predicate schema:reviewCount ;
+    rr:objectMap [ rml:reference "reviews" ; rr:datatype xsd:integer ] ] ;
+  rr:predicateObjectMap [ rr:predicate schema:itemReviewed ;
+    rr:objectMap [ rr:template "http://example.org/coursera/course/{kind}/{name}" ] ] .
+
+<#CourseRating> a rr:TriplesMap ;              # the inverse link, course -> rating (method A)
+  rml:logicalSource [ rml:source "data/clean/rating.csv" ; rml:referenceFormulation ql:CSV ] ;
+  rr:subjectMap [ rr:template "http://example.org/coursera/course/{kind}/{name}" ] ;
+  rr:predicateObjectMap [ rr:predicate schema:aggregateRating ;
+    rr:objectMap [ rr:template "http://example.org/coursera/course/{kind}/{name}/rating" ] ] .
+
+# ---------------------------------------------------------------- course_category.csv (1 row = 1 course x 1 category)
+<#Category> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "data/clean/course_category.csv" ; rml:referenceFormulation ql:CSV ] ;
+  rr:subjectMap [
+    rr:template "http://example.org/coursera/category/{category_slug}" ;
+    rr:class skos:Concept
+  ] ;
+  rr:predicateObjectMap [ rr:predicate skos:prefLabel ;
+    rr:objectMap [ rml:reference "category" ; rr:language "en" ] ] ;
+  rr:predicateObjectMap [ rr:predicate skos:inScheme ;
+    rr:object <http://example.org/coursera/scheme/categories> ] .
+
+<#CourseCategory> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "data/clean/course_category.csv" ; rml:referenceFormulation ql:CSV ] ;
+  rr:subjectMap [ rr:template "http://example.org/coursera/course/{kind}/{name}" ] ;
+  rr:predicateObjectMap [ rr:predicate schema:about ;
+    rr:objectMap [ rr:template "http://example.org/coursera/category/{category_slug}" ] ] .
+
+# ---------------------------------------------------------------- course_skill.csv (1 row = 1 course x 1 skill)
+<#CourseSkill> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "data/clean/course_skill.csv" ; rml:referenceFormulation ql:CSV ] ;
+  rr:subjectMap [ rr:template "http://example.org/coursera/course/{kind}/{name}" ] ;
+  rr:predicateObjectMap [ rr:predicate schema:teaches ;
+    rr:objectMap [ rr:template "http://example.org/coursera/skill/{skill_id}" ] ] .
+
+# ---------------------------------------------------------------- skill.csv (1 row = 1 distinct Coursera skill)
+<#Skill> a rr:TriplesMap ;
+  rml:logicalSource [ rml:source "data/clean/skill.csv" ; rml:referenceFormulation ql:CSV ] ;
+  rr:subjectMap [
+    rr:template "http://example.org/coursera/skill/{skill_id}" ;
+    rr:class skos:Concept
+  ] ;
+  rr:predicateObjectMap [ rr:predicate skos:prefLabel ; rr:objectMap [ rml:reference "label" ] ] ;
+  rr:predicateObjectMap [ rr:predicate skos:inScheme ;
+    rr:object <http://example.org/coursera/scheme/skills> ] ;
+  # J2: the join with ESCO. child = our normalized label, parent = ESCO's normalized pref/alt label.
+  # Several ESCO skills can share a label -> several closeMatch links (31 Coursera skills).
+  rr:predicateObjectMap [ rr:predicate skos:closeMatch ;
+    rr:objectMap [
+      rr:parentTriplesMap <http://example.org/esco/mapping/#SkillLabel> ;
+      rr:joinCondition [ rr:child "norm_skill" ; rr:parent "norm" ]
+    ] ] ;
+  # Fuzzy match on an ESCO skill group, computed in pre-processing (only when there is no exact label).
+  rr:predicateObjectMap [ rr:predicate skos:broadMatch ;
+    rr:objectMap [ rml:reference "group_uri" ; rr:termType rr:IRI ] ] .

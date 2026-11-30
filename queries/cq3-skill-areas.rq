@@ -1,0 +1,28 @@
+# CQ3 - Which areas of the ESCO skills hierarchy does Coursera cover best?
+#       For each second-level group of the hierarchy (e.g. "working with computers", ISCED-F "ICTs"),
+#       count the Coursera courses that teach at least one skill below it.
+#       A course counts through an exact label link (closeMatch, then up the hierarchy with broader+)
+#       or through a fuzzy group link (broadMatch, then broader*).
+# Graph parts: Coursera skills -> both link types -> ESCO skill hierarchy (property paths)
+PREFIX schema: <https://schema.org/>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?rootLabel ?areaLabel (COUNT(DISTINCT ?course) AS ?courses)
+WHERE {
+  {
+    # first: which hierarchy area each linked Coursera skill falls under (about 950 skills, not 18k course-skill pairs)
+    SELECT DISTINCT ?courseraSkill ?area WHERE {
+      { ?courseraSkill skos:closeMatch/skos:broader+ ?area }
+      UNION
+      { ?courseraSkill skos:broadMatch/skos:broader* ?area }
+    }
+  }
+  ?root skos:inScheme <http://data.europa.eu/esco/concept-scheme/skills-hierarchy> ;
+        skos:prefLabel ?rootLabel .
+  FILTER NOT EXISTS { ?root skos:broader ?anything }
+  ?area skos:broader ?root ; skos:prefLabel ?areaLabel .
+  ?course schema:teaches ?courseraSkill .
+}
+GROUP BY ?rootLabel ?areaLabel
+ORDER BY DESC(?courses)
+LIMIT 15

@@ -1,0 +1,25 @@
+# CQ2 - For which jobs do beginner-level, well-rated (>= 4.5) Coursera courses teach the most
+#       essential skills? Rank ESCO occupations (top 10) and give the share of their essential skills covered.
+# Graph parts: course level + rating (Coursera) -> skills -> ESCO occupations (the reverse direction of CQ1)
+PREFIX schema: <https://schema.org/>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX esco:   <http://data.europa.eu/esco/model#>
+PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?job ?covered ?essential (ROUND(100 * ?covered / ?essential) AS ?percentCovered) ?courses
+WHERE {
+  {
+    SELECT ?occ ?job (COUNT(DISTINCT ?escoSkill) AS ?covered) (COUNT(DISTINCT ?course) AS ?courses)
+    WHERE {
+      ?course schema:educationalLevel <http://example.org/coursera/level/beginner> ;
+              schema:aggregateRating/schema:ratingValue ?rating ;
+              schema:teaches/skos:closeMatch ?escoSkill .
+      FILTER (?rating >= 4.5)
+      ?occ esco:relatedEssentialSkill ?escoSkill ; skos:prefLabel ?job .
+    }
+    GROUP BY ?occ ?job
+  }
+  { SELECT ?occ (COUNT(?s) AS ?essential) WHERE { ?occ esco:relatedEssentialSkill ?s } GROUP BY ?occ }
+}
+ORDER BY DESC(?covered) DESC(?percentCovered)
+LIMIT 10

@@ -1,0 +1,24 @@
+# CQ1 - Which Coursera courses best prepare for the job "data analyst"?
+#       Rank courses by how many of the job's ESSENTIAL ESCO skills they teach (top 10),
+#       and show their provider, level and rating.
+# Graph parts: ESCO occupation -> ESCO skill <- Coursera skill (join J2) <- course -> provider, level, rating
+PREFIX schema: <https://schema.org/>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX esco:   <http://data.europa.eu/esco/model#>
+
+SELECT ?title ?provider ?level ?rating (COUNT(DISTINCT ?escoSkill) AS ?essentialSkillsTaught)
+       (GROUP_CONCAT(DISTINCT ?skillLabel; separator=", ") AS ?skills)
+WHERE {
+  ?job a esco:Occupation ; skos:prefLabel "data analyst"@en ;
+       esco:relatedEssentialSkill ?escoSkill .
+  ?escoSkill skos:prefLabel ?skillLabel .
+  ?courseraSkill skos:closeMatch ?escoSkill .
+  ?course schema:teaches ?courseraSkill ;
+          schema:name ?title ;
+          schema:provider/schema:name ?provider .
+  OPTIONAL { ?course schema:educationalLevel/skos:prefLabel ?level }
+  OPTIONAL { ?course schema:aggregateRating/schema:ratingValue ?rating }
+}
+GROUP BY ?course ?title ?provider ?level ?rating
+ORDER BY DESC(?essentialSkillsTaught) DESC(?rating)
+LIMIT 10

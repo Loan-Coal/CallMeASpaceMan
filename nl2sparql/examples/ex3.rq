@@ -1,0 +1,7 @@
+# How many Coursera courses teach a skill linked to the ESCO skill "statistics"?
+PREFIX schema: <https://schema.org/>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+SELECT (COUNT(DISTINCT ?course) AS ?courses) WHERE {
+  ?escoSkill a <http://data.europa.eu/esco/model#Skill> ; skos:prefLabel "statistics"@en .
+  ?course schema:teaches/skos:closeMatch ?escoSkill .
+}
